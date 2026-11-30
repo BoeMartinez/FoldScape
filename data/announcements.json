@@ -1,5 +1,260 @@
 [
   {
+    "url": "https://arxiv.org/abs/2611.22230",
+    "title": "Discovery of new antiviral agents through artificial intelligence: in vitro and in vivo results",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2611.22230v2 Announce Type: replace Abstract: In this research, we employed a deep reinforcement learning (RL)-based molecule design platform to generate a diverse set of compounds targeting the neuraminidase (NA) of influenza A and B viruses. A total of 60291 compounds were generated, of which 86.5% displayed superior physicochemical properties compared to oseltamivir. After narrowing down the selection through computational filters, nine compounds with non-sialic acid-like structures were selected for in vitro experiments. We identified two compounds, DS-22-inf-009 and DS-22-inf-021 th",
+    "published": "2026-11-30T05:00:00+00:00",
+    "matched": [
+      "amino acid",
+      "molecular dynamics",
+      "residue"
+    ],
+    "first_seen": "2026-11-18T15:22:49.647645+00:00",
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2610.24144",
+    "title": "LiveCoMS Roundtable: Discussing Markov state models after two decades of development v1.0",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2610.24144v2 Announce Type: replace Abstract: Markov state models (MSMs) play a central role in the analysis of molecular dynamics (MD) simulations for biomolecules, and MSM methodologies have been under continual development since their introduction to the field in the early 2000s. MSMs take MD trajectory data as input and produce a more compact, i.e., coarse-grained, and interpretable representation of the system in terms of conformational states and quantitative observables such as the equilibrium populations of states and the timescales of interconverting between states. Numerous str",
+    "published": "2026-11-30T05:00:00+00:00",
+    "matched": [
+      "molecular dynamics"
+    ],
+    "first_seen": "2026-10-20T11:10:37.864155+00:00",
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2611.34973",
+    "title": "Guiding Where the Antibody Binds: Amortised Cross-Subsample Particle Steering for Antibody--Antigen Co-Folding",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2611.34973v1 Announce Type: new Abstract: Co-folding models have advanced antibody-antigen structure prediction, but a dominant failure mode persists. They often dock the antibody onto the wrong epitope. Docking has two problems. A sampler must produce an acceptable complex at the correct interface, and a verifier must then rank it above the alternatives. We address the first, site coverage, since a verifier cannot select an epitope the sampler never proposed. Drawing more seeds or samples adds variety around the pose the model already favours, but does not relocate it. We introduce CAST",
+    "published": "2026-11-30T05:00:00+00:00",
+    "matched": [
+      "antibody",
+      "docking",
+      "epitope",
+      "folding",
+      "structure prediction"
+    ],
+    "first_seen": "2026-11-30T18:45:33.637503+00:00",
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2611.35055",
+    "title": "Triangles Are All You Need: Subcubic Protein Structure Prediction with TriHyena",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2611.35055v1 Announce Type: cross Abstract: Triangle attention (TriAttn) and triangle multiplication (TriMul) are core operations in protein structure models, but their cubic scaling limits training and inference on large biomolecules. We introduce TriHyena, a gated FFT-based triangle mixer with O(L^2 logL) compute complexity. At sequence length 2048, TriHyena trains 3.2 - 7.0x faster than TriAttn and 1.5 - 1.7x faster than TriMul across NVIDIA B300, B200, H200, H100, and A100 GPUs, with further gains at wider pair representations. In reduced-scale RoseTTAFold3 (RF3) ablations, replacing",
+    "published": "2026-11-30T05:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein structure",
+      "rosetta",
+      "sequence",
+      "structure prediction"
+    ],
+    "first_seen": "2026-11-30T18:45:33.637503+00:00",
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2605.13789",
+    "title": "ENSEMBITS: an alphabet of protein conformational ensembles",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2605.13789v3 Announce Type: replace-cross Abstract: Protein structure tokenizers (PSTs) are workhorses in protein language modeling, function prediction, and evolutionary analysis. However, existing PSTs encode local geometry of static structures and miss the correlated motions and alternative conformational states revealed by protein ensembles. Here we introduce ENSEMBITS, the first learned tokenizer that maps a conformational ensemble to a single token per residue. ENSEMBITS addresses challenges inherent to tokenizing dynamics: deriving informative geometric descriptors across conforma",
+    "published": "2026-11-30T05:00:00+00:00",
+    "matched": [
+      "molecular dynamics",
+      "protein",
+      "protein language model",
+      "protein structure",
+      "residue",
+      "structure prediction"
+    ],
+    "first_seen": "2026-11-30T18:45:33.637503+00:00",
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769658v1?rss=1",
+    "title": "SIMBA: Sequence based prediction of protein binding affinity and mutation effects via interface memory",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Predicting protein-protein binding affinity from sequence information alone remains a significant challenge for large-scale affinity screening. While structure-based approaches generally achieve high accuracy, they are often difficult to scale when complex structural data is unavailable. Here, we introduce SIMBA: Sequence-Informed Model for Binding Affinity Prediction, which combines a frozen protein language model representation with fixed-size partner memory and a lightweight Pairformer, refining residue-memory interactions before energy regression. The model demonstrates consistent generali",
+    "published": "2026-11-30T00:00:00+00:00",
+    "matched": [
+      "binding affinity",
+      "protein",
+      "protein language model",
+      "residue",
+      "sequence"
+    ],
+    "first_seen": "2026-11-30T18:45:33.637503+00:00",
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.769011v1?rss=1",
+    "title": "Default template search through the ColabFold server supplies OpenFold3 benchmark targets with their own structures: frequency and bounds on the accuracy effect",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Protein structure prediction models are tested on structures released after their training data, but at prediction time they also search a database of known structures for templates, and that database can contain the test structures themselves. We measured how often this happens for OpenFold3 0.4.2 run with its default template search through the ColabFold MMseqs2 server, and whether it changes accuracy. Of 61 X-ray structures released after the 2021-09-30 training cutoff, only the 30 released on or before 17 May 2023, the inferred date of the servers template database, could retrieve their ow",
+    "published": "2026-11-30T00:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein structure",
+      "sequence",
+      "structure prediction"
+    ],
+    "first_seen": "2026-11-30T18:45:33.637503+00:00",
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.28.767953v1?rss=1",
+    "title": "Mechanistically Understanding How a Biological Language Model Predicts Beneficial Mutations",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Language models have shown impressive results when applied to biological tasks. Concurrently, recent advancements in interpretability have produced methods that enable the computation of language models to be understood mechanistically. This paper examines what language models learn when trained on proteins. Specifically, we analyze CovFit, protein language model introduced by Ito et al. [2025] trained to predict viral fitness from input SARS-CoV-2 sequences. We apply interpretability methods to (i) identify a MLP \"look-up\" computation that generalizes across several SARS-CoV-2 mutations, (ii)",
+    "published": "2026-11-30T00:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein language model",
+      "sequence"
+    ],
+    "first_seen": "2026-11-30T18:45:33.637503+00:00",
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.769037v1?rss=1",
+    "title": "FlexBench: In Silico and In Vitro Benchmarking of Structure-Based AI for Small Molecule Drug Design",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Structure-based AI methods for small molecule drug discovery (SMDD) use AI to design molecules that bind to a protein given its 3D structure, with the goal of accelerating the discovery of new small molecule therapeutics. However, these methods have not been carefully benchmarked against each other or traditional methods for SMDD. To fill this gap, we present FlexBench, a benchmark of recent structure-based AI methods for SMDD, including our internal model SAGE-Flex and BoltzMol-1, compared to docking-based methods on four internal GPCR targets. Unlike prior benchmarks, FlexBench holds the com",
+    "published": "2026-11-30T00:00:00+00:00",
+    "matched": [
+      "boltz",
+      "docking",
+      "protein"
+    ],
+    "first_seen": "2026-11-30T18:45:33.637503+00:00",
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769850v1?rss=1",
+    "title": "Physics-Guided Generative Modeling Reveals that Steric Conflict Resolution Drives Ligand Specificity and Induced-Fit Adaptation",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Protein-ligand recognition is governed by the mutual resolution of steric conflicts as protein and ligand establish compatible interactions within a shared binding environment. Local chemical differences alter intermolecular interactions and influence both ligand discrimination and the conformational rearrangements required to achieve a physically compatible bound state. However, how steric conflict resolution links ligand discrimination to coupled conformational adaptation remains incompletely understood. Here, we develop CoupleDiff, a physics-guided generative approach for coupled protein-li",
+    "published": "2026-11-30T00:00:00+00:00",
+    "matched": [
+      "docking",
+      "ligand",
+      "molecular dynamics",
+      "protein"
+    ],
+    "first_seen": "2026-11-30T18:45:33.637503+00:00",
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769491v1?rss=1",
+    "title": "Structural and functional signatures distinguish gain- and loss-of-function cancer mutations across diverse protein families.",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Gain-of-function (GOF) and loss-of-function (LOF) missense mutations are major drivers of cancer, with contrasting effects on protein function. Although computational predictors can distinguish pathogenic from benign variants fairly accurately, they generally do not identify the underlying mechanism of pathogenicity, limiting biological interpretation of cancer-associated missense mutations. We assembled a curated dataset comprising 1,727 GOF and 2,857 cancer-associated missense mutations whose assignment was supported by clinical or experimental evidence and comprehensively annotated each var",
+    "published": "2026-11-30T00:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein structure"
+    ],
+    "first_seen": "2026-11-30T18:45:33.637503+00:00",
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768672v1?rss=1",
+    "title": "Lid Restriction Underlies Early nAngptl4-Mediated Lipoprotein Lipase Inhibition and Is Prevented by nAngptl4E40K and Peptide Mimetics",
+    "source": "bioRxiv Biochemistry",
+    "summary": "The N-terminal fragment of Angiopoietin-like 4 (nAngptl4) potently inhibits lipoprotein lipase (LPL), the rate-limiting enzyme in triglyceride-rich lipoprotein (TRL) metabolism. However, the structural basis of nAngptl4-mediated inhibition remains poorly understood. Here, we present the first molecular dynamics (MD) simulations of nAngptl4, both in isolation and in complex with LPL. Our simulations reveal that nAngptl4 initiates LPL inhibition by restricting lid flexibility, rather than directly occluding the lipid pore, suggesting a reversible mechanism of inhibition that precedes longer-time",
+    "published": "2026-11-30T00:00:00+00:00",
+    "matched": [
+      "enzyme",
+      "molecular dynamics",
+      "peptide",
+      "protein",
+      "sequence"
+    ],
+    "first_seen": "2026-11-30T18:45:33.637503+00:00",
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769705v1?rss=1",
+    "title": "A glycomutant library reveals site-specific contributions of N-glycans across the Teneurin-3 extracellular domain",
+    "source": "bioRxiv Biochemistry",
+    "summary": "N-glycosylation is a key post-translational modification that regulates folding, stability, and surface chemistry of nearly all cell-surface and secreted proteins in diverse cellular contexts. Yet how it acts at individual sites on large multidomain adhesion molecules remains poorly defined. Teneurins are synaptic cell-adhesion molecules whose extensively glycosylated extracellular domain (ECD) mediates trans-synaptic recognition. However, the functional contribution of these glycans is unknown, and no site-resolved tools have been available to test it. Here we establish such resource for the ",
+    "published": "2026-11-30T00:00:00+00:00",
+    "matched": [
+      "folding",
+      "protein"
+    ],
+    "first_seen": "2026-11-30T18:45:33.637503+00:00",
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769562v1?rss=1",
+    "title": "M. tuberculosis ClpS adaptor binds the oxidative-stress regulator AosR: insights from native and hydrogen-deuterium exchange mass spectrometry",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Survival of Mycobacterium tuberculosis (Mtb) within the host depends on regulated protein degradation by the caseinolytic protease (Clp) system. In many bacteria, the adaptor ClpS directs N-end rule substrates to the ClpAP protease, but mycobacteria lack ClpA, leaving the role of Mtb ClpS unclear. We noticed that the Mtb gene encoding ClpS overlaps with aosR, which encodes a redox-responsive transcription factor that drives cysteine biosynthesis under oxidative stress, and asked whether the two proteins interact. AlphaFold3 predicts confidently that ClpS and AosR form a 1:1 heterodimer through",
+    "published": "2026-11-30T00:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "protein",
+      "structure prediction"
+    ],
+    "first_seen": "2026-11-30T18:45:33.637503+00:00",
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769080v1?rss=1",
+    "title": "Generalizable strategy for designing helical binders rigidly fused to large protein cages with disulfide bonds",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Self-assembling protein cages are versatile scaffolds for multivalent antigen presentation and single-particle cryogenic electron microscopy (cryoEM) of small proteins, yet adapting genetic fusions to diverse targets typically demands extensive construct-specific optimization. Here, we establish a modular display platform coupling de novo-designed -helical binders to the trimeric subunit of two icosahedral protein nanoparticle cages: I53-50 and pyruvate dehydrogenase complex (PDC) E2p core. Using the 16 kDa first bromodomain of bromodomain-containing protein 4 (BRD4-BD1), a therapeutically rel",
+    "published": "2026-11-30T00:00:00+00:00",
+    "matched": [
+      "binder",
+      "molecular dynamics",
+      "protein",
+      "proteinmpnn",
+      "residue"
+    ],
+    "first_seen": "2026-11-30T18:45:33.637503+00:00",
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769537v1?rss=1",
+    "title": "Engineered Peptides for Preventing Spy0128 Pilus Folding from Streptococcus pyogenes",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Intramolecular isopeptide bonds protect bacterial pilins from mechanical unfolding. Preventing isopeptide bond formation could compromise tissue colonization and infection. We previously demonstrated that a {beta}-strand-derived peptide can interfere with bond formation in nascent Spy0128, the shaft pilin of Streptococcus pyogenes. Moreover, inserting an extra peptide into the protein's core could disrupt proper folding, yielding extensible and mechanically labile proteins. Here, we explore computer-assisted isopeptide blocker peptides, designed specifically to interfere with the formation of ",
+    "published": "2026-11-30T00:00:00+00:00",
+    "matched": [
+      "docking",
+      "folding",
+      "ligand",
+      "peptide",
+      "peptide design",
+      "protein"
+    ],
+    "first_seen": "2026-11-30T18:45:33.637503+00:00",
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.769881v1?rss=1",
+    "title": "A Substrate-Responsive Catalytic Gate for Peptide Ligation",
+    "source": "bioRxiv Biochemistry",
+    "summary": "How enzymes achieve selectivity between competing reaction pathways that share a common catalytic intermediate remains a fundamental question in understanding their functional diversification. In the legumain family, from which peptide asparaginyl ligases (PALs) have naturally diverged, sequence features such as ligase-activity determinants (LADs) have proven useful for identifying and engineering ligases but these empirical rules do not explain how a highly conserved catalytic center governs the competition between aminolysis and hydrolysis. Here, combining a sliding-window ensemble classifie",
+    "published": "2026-11-29T00:00:00+00:00",
+    "matched": [
+      "catalytic",
+      "crystal structure",
+      "enzyme",
+      "molecular dynamics",
+      "peptide",
+      "protein"
+    ],
+    "first_seen": "2026-11-30T18:45:33.637503+00:00",
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+  },
+  {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769339v1?rss=1",
     "title": "Enzymado: Are Protein Language Models Getting Better at Enzyme Tasks?",
     "source": "bioRxiv Bioinformatics",
@@ -102,7 +357,7 @@
       "proteome"
     ],
     "first_seen": "2026-11-28T15:16:53.462474+00:00",
-    "last_seen": "2026-11-29T15:18:55.637186+00:00"
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.22.768453v1?rss=1",
@@ -179,7 +434,7 @@
       "sequence"
     ],
     "first_seen": "2026-11-28T15:16:53.462474+00:00",
-    "last_seen": "2026-11-29T15:18:55.637186+00:00"
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769052v1?rss=1",
@@ -192,7 +447,7 @@
       "sequence"
     ],
     "first_seen": "2026-11-28T15:16:53.462474+00:00",
-    "last_seen": "2026-11-29T15:18:55.637186+00:00"
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2606.05474",
@@ -444,7 +699,7 @@
       "residue"
     ],
     "first_seen": "2026-11-25T16:59:16.783240+00:00",
-    "last_seen": "2026-11-29T15:18:55.637186+00:00"
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.22.768456v1?rss=1",
@@ -743,7 +998,7 @@
       "protein design"
     ],
     "first_seen": "2026-11-20T15:06:01.743168+00:00",
-    "last_seen": "2026-11-29T15:18:55.637186+00:00"
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2610.26829",
@@ -838,20 +1093,6 @@
     ],
     "first_seen": "2026-11-20T15:06:01.743168+00:00",
     "last_seen": "2026-11-20T15:06:01.743168+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.22230",
-    "title": "Discovery of new antiviral agents through artificial intelligence: in vitro and in vivo results",
-    "source": "arXiv q-bio.BM",
-    "summary": "arXiv:2611.22230v1 Announce Type: new Abstract: In this research, we employed a deep reinforcement learning (RL)-based molecule design platform to generate a diverse set of compounds targeting the neuraminidase (NA) of influenza A and B viruses. A total of 60291 compounds were generated, of which 86.5% displayed superior physicochemical properties compared to oseltamivir. After narrowing down the selection through computational filters, nine compounds with non-sialic acid-like structures were selected for in vitro experiments. We identified two compounds, DS-22-inf-009 and DS-22-inf-021 that e",
-    "published": "2026-11-18T05:00:00+00:00",
-    "matched": [
-      "amino acid",
-      "molecular dynamics",
-      "residue"
-    ],
-    "first_seen": "2026-11-18T15:22:49.647645+00:00",
-    "last_seen": "2026-11-18T15:22:49.647645+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.17.767325v1?rss=1",
@@ -3466,18 +3707,6 @@
     "last_seen": "2026-10-25T11:00:28.390660+00:00"
   },
   {
-    "url": "https://arxiv.org/abs/2610.24144",
-    "title": "LiveCoMS Roundtable: Discussing Markov state models after two decades of development v1.0",
-    "source": "arXiv q-bio.BM",
-    "summary": "arXiv:2610.24144v1 Announce Type: new Abstract: Markov state models (MSMs) play a central role in the analysis of molecular dynamics (MD) simulations for biomolecules, and MSM methodologies have been under continual development since their introduction to the field in the early 2000s. MSMs take MD trajectory data as input and produce a more compact, i.e., coarse-grained, and interpretable representation of the system in terms of conformational states and quantitative observables such as the equilibrium populations of states and the timescales of interconverting between states. Numerous strateg",
-    "published": "2026-10-20T04:00:00+00:00",
-    "matched": [
-      "molecular dynamics"
-    ],
-    "first_seen": "2026-10-20T11:10:37.864155+00:00",
-    "last_seen": "2026-10-20T11:10:37.864155+00:00"
-  },
-  {
     "url": "https://arxiv.org/abs/2610.24806",
     "title": "Aptamers as a sandbox for lab-in-the-loop agentic molecular discovery",
     "source": "arXiv q-bio.BM",
@@ -3954,7 +4183,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-11-29T15:18:55.637186+00:00"
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/06/custom-computing-for-the-next-generation-of-protein-design/",
@@ -3967,7 +4196,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-11-29T15:18:55.637186+00:00"
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/",
@@ -3980,7 +4209,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-11-29T15:18:55.637186+00:00"
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/02/gbp511-vaccine-clinical-trial-begins/",
@@ -3993,7 +4222,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-11-29T15:18:55.637186+00:00"
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
@@ -4007,7 +4236,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-11-29T15:18:55.637186+00:00"
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts/",
@@ -4022,7 +4251,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-11-29T15:18:55.637186+00:00"
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature/",
@@ -4035,7 +4264,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-11-29T15:18:55.637186+00:00"
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/10/delivering-protein-nanoparticle-vaccines-via-mrna/",
@@ -4048,7 +4277,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-11-29T15:18:55.637186+00:00"
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/08/creating-multi-protein-systems/",
@@ -4061,7 +4290,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-11-29T15:18:55.637186+00:00"
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/07/hitting-undruggable-disease-targets/",
@@ -4088,6 +4317,6 @@
       "protein language model"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-11-29T15:18:55.637186+00:00"
+    "last_seen": "2026-11-30T18:45:33.637503+00:00"
   }
 ]
