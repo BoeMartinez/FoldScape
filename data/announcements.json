@@ -1,5 +1,207 @@
 [
   {
+    "url": "https://arxiv.org/abs/2611.30336",
+    "title": "Impact of Topology and Sequence Length on the Pressure-Dependent Collapsibility of Proteins",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2611.30336v2 Announce Type: replace-cross Abstract: Several physical and evolutionary factors, including temperature, pressure, solvent quality, and natural selection, influence how amino acid sequences adopt their native structures. Although protein folding has been extensively studied, the physical determinants of protein collapse and their relationship to native-state folding remain less understood. In particular, \"collapsibility\", the intrinsic propensity of a protein sequence to form compact conformations, is distinct from but closely related to \"foldability\", the ability to reach t",
+    "published": "2026-12-01T05:00:00+00:00",
+    "matched": [
+      "amino acid",
+      "folding",
+      "protein",
+      "protein structure",
+      "sequence"
+    ],
+    "first_seen": "2026-11-24T17:14:23.822784+00:00",
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2611.38486",
+    "title": "PACK*: Probably Approximately Correct Partition Function Estimation for Ensemble-Based Protein Design",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2611.38486v1 Announce Type: new Abstract: Ensemble-based protein design algorithms rank sequences by binding scores computed from partition functions of the bound complex, receptor, and ligand. Each residue conformation (RC) specifies an amino acid type and bounds on its side-chain dihedral angles. The partition functions sum Boltzmann weights over an RC assignment space that grows exponentially with the number of flexible residue positions. Furthermore, evaluating each assignment's energy requires expensive constrained local minimization to model the continuous side-chain flexibility fo",
+    "published": "2026-12-01T05:00:00+00:00",
+    "matched": [
+      "amino acid",
+      "boltz",
+      "ligand",
+      "protein",
+      "protein design",
+      "residue"
+    ],
+    "first_seen": "2026-12-02T01:40:30.396462+00:00",
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2611.40991",
+    "title": "GlycoGen: Glycan Structure Prediction with Crystallizing Flows",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2611.40991v1 Announce Type: cross Abstract: Glycosylation is among the most abundant post-translational modifications in biology, governing cellular signaling and the foundational mechanisms of immunity. Because glycans cannot be sequenced from a genetic template, their structure must be inferred directly from tandem mass spectrometry (MS/MS). Modern instruments acquire 100 to 200 spectra per second, yet the prior open-vocabulary state of the art, GlycoBART, is a 207M autoregressive transformer whose sequential decoding precludes live acquisition and large-scale glycomics. Discrete Flow ",
+    "published": "2026-12-01T05:00:00+00:00",
+    "matched": [
+      "sequence",
+      "structure prediction"
+    ],
+    "first_seen": "2026-12-02T01:40:30.396462+00:00",
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2602.06020",
+    "title": "Two Stages of Folding: Convergent Mechanisms in AI Protein Folding Trunks",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2602.06020v4 Announce Type: replace-cross Abstract: How do protein structure prediction models fold proteins? We investigate this question through causal interventions on the folding trunks of ESMFold, OpenFold, and Boltz-1. Across all three models, we find a shared two-stage computational structure. In the first stage, early blocks initialize pairwise biochemical signals: features like charge propagate from sequence into pairwise representations through architecture-specific pathways. In the second stage, late blocks develop pairwise spatial features: distance and contact information ac",
+    "published": "2026-12-01T05:00:00+00:00",
+    "matched": [
+      "boltz",
+      "esmfold",
+      "folding",
+      "protein",
+      "protein structure",
+      "sequence"
+    ],
+    "first_seen": "2026-12-02T01:40:30.396462+00:00",
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770179v1?rss=1",
+    "title": "Distorted Phosphate Groups in Boltz-2 Predictions: A Benchmark of Four Co-Folding Models on Kinase-Rich Phosphoprotein Crystal Structures",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "In the top-ranked sample, Boltz-2 predicted a distorted phosphate group at 60 of 93 phosphosites, versus 2 (Chai-1), 2 (Protenix-v1) and 0 (OpenFold3) sites and 3 crystal groups. The benchmark had 63 chains predicted alone (93 phosphosites; 13 sequence clusters at 30% identity; 52 kinase chains), from X-ray structures released after 1 June 2023. A group was distorted if a P-O bond or O-P-O angle lay outside fixed ranges. The geometry analysis, including the seeded and steered runs, was post hoc. With a fixed seed, Boltz-2 distorted 63 groups. Boltz-1 with the same workflow, inputs and seed dis",
+    "published": "2026-12-01T00:00:00+00:00",
+    "matched": [
+      "boltz",
+      "crystal structure",
+      "folding",
+      "protein",
+      "residue",
+      "sequence"
+    ],
+    "first_seen": "2026-12-02T01:40:30.396462+00:00",
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770270v1?rss=1",
+    "title": "pAlgPred3: Prediction of Allergenic Peptides and Identification of Allergen-Specific Sequence Motifs",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Despite their therapeutic potential, many peptide candidates fail during clinical development due to unforeseen immunogenicity and allergenicity, leading to substantial losses in time and resources. While several computational tools exist for predicting protein allergenicity, primarily within the context of food safety, there is a critical lack of methods optimized specifically for shorter peptide sequences. Here, we present a method specifically developed for predicting allergenicity of peptides. In this study, we introduce a specialized framework designed to address this gap. We curated a ro",
+    "published": "2026-12-01T00:00:00+00:00",
+    "matched": [
+      "epitope",
+      "peptide",
+      "protein",
+      "protein language model",
+      "sequence"
+    ],
+    "first_seen": "2026-12-02T01:40:30.396462+00:00",
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.20.765743v1?rss=1",
+    "title": "Module-guided Method for Ranking of Candidate Pathway Genes in Mycobacterium tuberculosis",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Background: Tuberculosis (TB), caused by Mycobacterium tuberculosis (Mtb), remains a leading cause of infectious-disease mortality worldwide. Despite extensive genomic characterization, roughly a quarter of the Mtb genome is still annotated only as \"unknown function\" or \"hypothetical protein\", limiting understanding of the pathways that govern virulence, drug tolerance, and host adaptation. MORPH, a computational algorithm originally developed for gene prioritization in plant pathways, ranks candidate genes by their omics signature footprint similarity to a query pathway across co-expression m",
+    "published": "2026-12-01T00:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "protein"
+    ],
+    "first_seen": "2026-12-02T01:40:30.396462+00:00",
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.769972v1?rss=1",
+    "title": "CreatiPhage-1.5: An improved DNA language model for bacteriophages",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "We present CreatiPhage 1.5, a 140.27M parameter autoregressive DNA language model for bacteriophages pretrained on 787,316 viral records spanning 33.06 billion bases. Combining reduced and delayed feed forward weight decay, a narrower final feed forward layer and an auxiliary three base readout eliminated near zero optimizer momentum in the feed forward layers and lowered validation loss at matched training steps on the same corpus. On 7,500 held out genomes, CreatiPhage 1.5 reduced test perplexity to 2.9753, compared with 3.3550 for CreatiPhage 1 and 3.5491 for megaDNA. Frozen representations",
+    "published": "2026-12-01T00:00:00+00:00",
+    "matched": [
+      "esmfold",
+      "protein",
+      "protein structure",
+      "sequence"
+    ],
+    "first_seen": "2026-12-02T01:40:30.396462+00:00",
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.769054v1?rss=1",
+    "title": "Does the BioEmu2 Preview Improve on BioEmu-1 for Protein Conformational Ensembles?",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Generative deep-learning models such as BioEmu aim to sample the conformational ensembles of proteins, but it is not known whether BioEmu2 shows improvement over its predecessor BioEmu-1 in reaching experimentally solved states and reproducing measured populations. To test this, we compared BioEmu-1 with the preview release of BioEmu2 on 22 protein systems with 49 experimentally solved states. This is done together with ColabFold and all-atom molecular dynamics as reference methods. To this end, we found that BioEmu2 samples almost never fail a backbone geometry filter (median 0.010% per syste",
+    "published": "2026-12-01T00:00:00+00:00",
+    "matched": [
+      "ligand",
+      "molecular dynamics",
+      "protein",
+      "sequence"
+    ],
+    "first_seen": "2026-12-02T01:40:30.396462+00:00",
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.769981v1?rss=1",
+    "title": "CreatiPhage-Prot: Towards modular phage genome design with a fill-in-the-middle protein language model",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Many phage design questions start from a genome of interest and one protein to change. We developed CreatiPhage Prot, abbreviated CP Prot, a 107.4 million parameter protein language model that fills gaps in ordered phage coding sequence records, so one locus can be rewritten while neighbors stay fixed. Across 16 held out loci from eight PHROG families, supplying the target family and category raised requested family top hits from 2 to 313 of 400 draws and confident ESMFold predictions up to 1,000 residues with pLDDT of at least 70 from 40 to 320. Generated sequences shared a median 40.7% globa",
+    "published": "2026-12-01T00:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "crystal structure",
+      "esmfold",
+      "protein",
+      "protein language model",
+      "residue"
+    ],
+    "first_seen": "2026-12-02T01:40:30.396462+00:00",
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.764648v1?rss=1",
+    "title": "Scalable Photobiocatalytic Asymmetric Synthesis of Heterocyclic Non-Canonical Amino Acids",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Heteroaryl non-canonical amino acids are valuable building blocks in peptide therapeutics, yet efficient catalytic methods for the asymmetric synthesis of ,-disubstituted heteroaryl amino acids remain largely underdeveloped. Here we report the directed evolution of a pyridoxal 5'-phosphate (PLP)-dependent threonine aldolase for the photobiocatalytic synthesis of heteroaryl amino acids bearing a fully substituted -stereogenic center. Guided by substrate-tunnel engineering, iterative site-saturation mutagenesis and screening furnished an evolved enzyme that catalyzed intermolecular radical C-C b",
+    "published": "2026-12-01T00:00:00+00:00",
+    "matched": [
+      "amino acid",
+      "catalytic",
+      "enzyme",
+      "molecular dynamics",
+      "peptide"
+    ],
+    "first_seen": "2026-12-02T01:40:30.396462+00:00",
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770027v1?rss=1",
+    "title": "Computational Redesign of VEGF-A-Binding Miniproteins Enhances Their Stability and Inhibitory Potency",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Biologic inhibitors of vascular endothelial growth factor A (VEGF-A), including the monoclonal antibody bevacizumab, are established treatments for neovascular age-related macular degeneration. However, their large molecular size and production costs, together with the need for repeated intravitreal injections, motivate the development of compact, stable protein inhibitors to complement existing therapies. Here, we computationally redesigned the VEGF-A-binding miniprotein Z-1-2 to improve its thermal stability and inhibitory potency. Interface-focused and whole-scaffold sequence design using P",
+    "published": "2026-12-01T00:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "antibody",
+      "binder",
+      "binding affinity",
+      "crystal structure",
+      "molecular dynamics"
+    ],
+    "first_seen": "2026-12-02T01:40:30.396462+00:00",
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769844v1?rss=1",
+    "title": "Building a magnetic particle-mounted aptazyme-based FB1 electrochemical sensor through cross-methodological discovery of complementary aptamer binder (CAB) elements",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Fumonisin B1 (FB1), the most abundant and toxicologically significant fumonisin, contaminates maize and cereal-based commodities worldwide and impairs neural, hepatic, and renal function in mammals. Regulatory limits in the low ppm range call for rapid, sensitive detection methods. Conventional chromatographic (HPLC-FLD, LC-MS/MS, TLC) and immunological (ELISA, lateral flow) methods are reliable, but they depend on centralized instrumentation, derivatization, or antibodies. Aptamers offer a low-cost, stable, and readily modifiable alternative. Indirect sensing strategies that use complementary",
+    "published": "2026-12-01T00:00:00+00:00",
+    "matched": [
+      "binder",
+      "sequence"
+    ],
+    "first_seen": "2026-12-02T01:40:30.396462+00:00",
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+  },
+  {
     "url": "https://arxiv.org/abs/2611.22230",
     "title": "Discovery of new antiviral agents through artificial intelligence: in vitro and in vivo results",
     "source": "arXiv q-bio.BM",
@@ -175,7 +377,7 @@
       "sequence"
     ],
     "first_seen": "2026-11-30T18:45:33.637503+00:00",
-    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769705v1?rss=1",
@@ -188,7 +390,7 @@
       "protein"
     ],
     "first_seen": "2026-11-30T18:45:33.637503+00:00",
-    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769562v1?rss=1",
@@ -202,7 +404,7 @@
       "structure prediction"
     ],
     "first_seen": "2026-11-30T18:45:33.637503+00:00",
-    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769080v1?rss=1",
@@ -218,7 +420,7 @@
       "residue"
     ],
     "first_seen": "2026-11-30T18:45:33.637503+00:00",
-    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769537v1?rss=1",
@@ -235,7 +437,36 @@
       "protein"
     ],
     "first_seen": "2026-11-30T18:45:33.637503+00:00",
-    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769840v1?rss=1",
+    "title": "Horizontal Filaments of Helicobacter pylori CTP Synthase",
+    "source": "bioRxiv Biochemistry",
+    "summary": "CTP synthase (CTPS) polymerizes into filaments across species, yet the structural diversity of this higher-order assembly during pathogen-host adaptation remains poorly understood. Here, cryo-EM structures of Helicobacter pylori CTPS (HpCTPS) from East Asian isolates reveal horizontally oriented filaments stabilized by GAT domain residues through disulfide and {pi}-{pi} interactions. Protruding residues His423 and Cys407 anchor the filament architecture, while regulatory substrate-binding modes mirror eukaryotic traits. In the CTP-bound state at suboptimal pH, HpCTPS tetramers adopt both diago",
+    "published": "2026-11-30T00:00:00+00:00",
+    "matched": [
+      "cryo-em structure",
+      "residue"
+    ],
+    "first_seen": "2026-12-02T01:40:30.396462+00:00",
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769765v1?rss=1",
+    "title": "AlphaFold3 prediction of sweet protein binding to the human sweet taste receptor TAS1R2/TAS1R3",
+    "source": "bioRxiv Biochemistry",
+    "summary": "The extraction of meaningful information about functional macromolecular complexes from three-dimensional structure predictions represents a great opportunity and a challenge. Sweet proteins activate the human sweet taste receptor TAS1R2/TAS1R3 at nanomolar concentrations. No structure of a complex between a sweet protein and a receptor has been determined, and only limited information is available, from receptor and ligand mutagenesis. We asked whether co-folding prediction could locate the relevant interfaces, using AlphaFold3 to predict complexes of the full-length heterodimer with nineteen",
+    "published": "2026-11-30T00:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "folding",
+      "ligand",
+      "protein",
+      "structure prediction"
+    ],
+    "first_seen": "2026-12-02T01:40:30.396462+00:00",
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.769881v1?rss=1",
@@ -252,7 +483,7 @@
       "protein"
     ],
     "first_seen": "2026-11-30T18:45:33.637503+00:00",
-    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769339v1?rss=1",
@@ -357,7 +588,7 @@
       "proteome"
     ],
     "first_seen": "2026-11-28T15:16:53.462474+00:00",
-    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.22.768453v1?rss=1",
@@ -434,7 +665,7 @@
       "sequence"
     ],
     "first_seen": "2026-11-28T15:16:53.462474+00:00",
-    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769052v1?rss=1",
@@ -606,22 +837,6 @@
       "folding",
       "molecular dynamics",
       "structure prediction"
-    ],
-    "first_seen": "2026-11-24T17:14:23.822784+00:00",
-    "last_seen": "2026-11-24T17:14:23.822784+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.30336",
-    "title": "Impact of Topology and Sequence Length on the Pressure-Dependent Collapsibility of Proteins",
-    "source": "arXiv q-bio.BM",
-    "summary": "arXiv:2611.30336v1 Announce Type: cross Abstract: Several physical and evolutionary factors, including temperature, pressure, solvent quality, and natural selection, influence how amino acid sequences adopt their native structures. Although protein folding has been extensively studied, the physical determinants of protein collapse and their relationship to native-state folding remain less understood. In particular, \"collapsibility\", the intrinsic propensity of a protein sequence to form compact conformations, is distinct from but closely related to \"foldability\", the ability to reach the nativ",
-    "published": "2026-11-24T05:00:00+00:00",
-    "matched": [
-      "amino acid",
-      "folding",
-      "protein",
-      "protein structure",
-      "sequence"
     ],
     "first_seen": "2026-11-24T17:14:23.822784+00:00",
     "last_seen": "2026-11-24T17:14:23.822784+00:00"
@@ -998,7 +1213,7 @@
       "protein design"
     ],
     "first_seen": "2026-11-20T15:06:01.743168+00:00",
-    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2610.26829",
@@ -4183,7 +4398,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/06/custom-computing-for-the-next-generation-of-protein-design/",
@@ -4196,7 +4411,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/",
@@ -4209,7 +4424,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/02/gbp511-vaccine-clinical-trial-begins/",
@@ -4222,7 +4437,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
@@ -4236,7 +4451,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts/",
@@ -4251,7 +4466,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature/",
@@ -4264,7 +4479,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/10/delivering-protein-nanoparticle-vaccines-via-mrna/",
@@ -4277,7 +4492,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/08/creating-multi-protein-systems/",
@@ -4290,7 +4505,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/07/hitting-undruggable-disease-targets/",
@@ -4317,6 +4532,6 @@
       "protein language model"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-11-30T18:45:33.637503+00:00"
+    "last_seen": "2026-12-02T01:40:30.396462+00:00"
   }
 ]
