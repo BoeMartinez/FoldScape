@@ -1,5 +1,128 @@
 [
   {
+    "url": "https://arxiv.org/abs/2611.14504",
+    "title": "Emergent Biological Capabilities in a Foundation Model for Molecular Interactions",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2611.14504v2 Announce Type: replace-cross Abstract: Foundation models trained on large unlabeled corpora develop emergent capabilities, tasks that go beyond the training objective. We extend this paradigm to multimodal biology with Bonbon, a foundation model for molecular interactions trained on approximately 3.2 trillion tokens of paired protein-ligand sequences. From a single representation space, Bonbon exhibits three zero-shot emergent capabilities at hierarchical levels of resolution: functional (mechanism of action), residue (binding site localization, including orthosteric/alloste",
+    "published": "2026-12-03T05:00:00+00:00",
+    "matched": [
+      "folding",
+      "ligand",
+      "protein",
+      "residue",
+      "sequence"
+    ],
+    "first_seen": "2026-11-11T13:49:58.889909+00:00",
+    "last_seen": "2026-12-03T06:38:39.147187+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.03643",
+    "title": "EbX: Explanation-Guided Acquisition for Active Learning under Expensive Oracles",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.03643v1 Announce Type: new Abstract: In many real-world search problems, obtaining ground-truth labels is expensive. Biological sequence design is one such problem, where the positions governing function are often unknown a priori. Although general active learning methods apply to this setting, the leading approaches on protein design benchmarks rely on hand-designed, domain-specific features. We introduce ExploreByExplaining (EbX), a learned alternative to the alanine scan used by SILO, the strongest method in our comparison. Viewing this scan as a removal-based explanation, EbX re",
+    "published": "2026-12-03T05:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein design",
+      "residue",
+      "sequence"
+    ],
+    "first_seen": "2026-12-03T06:38:39.147187+00:00",
+    "last_seen": "2026-12-03T06:38:39.147187+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.04304",
+    "title": "Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.04304v1 Announce Type: cross Abstract: Understanding and predicting protein fitness is central to basic biology and protein design. In nature, protein fitness landscapes are probed by random mutations, genetic drift, and selection. Experimentally, deep mutational scanning maps local fitness landscapes under controlled conditions. Protein language models provide a computational route for estimating hidden regions of these landscapes. Masked-token objectives are well suited for modeling amino acid substitutions, whereas insertions and deletions are challenging to represent as they alt",
+    "published": "2026-12-03T05:00:00+00:00",
+    "matched": [
+      "amino acid",
+      "protein",
+      "protein design",
+      "protein language model",
+      "sequence"
+    ],
+    "first_seen": "2026-12-03T06:38:39.147187+00:00",
+    "last_seen": "2026-12-03T06:38:39.147187+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770703v1?rss=1",
+    "title": "Toward Bounded Recursive Self-Improvement in Protein Design",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Can a protein design model use its own failures to decide what to learn next? We study this question with ProtScribe, a 9B-parameter model that generates protein sequences from natural-language descriptions of desired functions. To broaden the range of functions represented in training, we build a data pipeline that produces approximately 60B tokens of synthetic supervision from 92.71 million TrEMBL sequences retained after near-duplicate removal. We then use a protein knowledge graph to identify the functional requirements the model struggles to satisfy. After an initial stage of reinforcemen",
+    "published": "2026-12-02T00:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein design",
+      "sequence"
+    ],
+    "first_seen": "2026-12-03T06:38:39.147187+00:00",
+    "last_seen": "2026-12-03T06:38:39.147187+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770575v1?rss=1",
+    "title": "Contact-gated Jacobians identify functionally coupled residues in proteins",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Residues that are distant in a protein's sequence can come together in its folded structure to form functional sites. Identifying these residues from sequence could aid the interpretation of sequence variation and the design of experiments, yet it remains a challenging problem. A particular challenge is identifying allosteric sites and the residues through which they communicate with the orthosteric site. Protein language models provide residue couplings from which candidate groups of functionally coupled residues, termed sectors, can be extracted. These couplings alone, however, do not requir",
+    "published": "2026-12-02T00:00:00+00:00",
+    "matched": [
+      "catalytic",
+      "ligand",
+      "protein",
+      "protein language model",
+      "residue",
+      "sequence"
+    ],
+    "first_seen": "2026-12-03T06:38:39.147187+00:00",
+    "last_seen": "2026-12-03T06:38:39.147187+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770585v1?rss=1",
+    "title": "Effect of Constraints on the Fluctuations and Interactions of Residues in the Gaussian Network Model",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "The Gaussian network model (GNM) gives every contact within a cutoff distance the same spring constant. It therefore treats all neighbors of a residue as equivalent, covalent-like springs. The constrained-junction theory of rubber elasticity separates covalent connectivity from steric constraints that restrict the fluctuations of a junction. We bring this distinction into the GNM at the level of the first coordination shell of a residue. We keep the GNM cutoff and give each contact a weight that decays exponentially with the C-C distance. The probability that a contact belongs to a random span",
+    "published": "2026-12-02T00:00:00+00:00",
+    "matched": [
+      "molecular dynamics",
+      "protein",
+      "residue"
+    ],
+    "first_seen": "2026-12-03T06:38:39.147187+00:00",
+    "last_seen": "2026-12-03T06:38:39.147187+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770525v1?rss=1",
+    "title": "Ligands and pathway-selective mutation reshape CCR5 activation landscapes",
+    "source": "bioRxiv Biochemistry",
+    "summary": "G protein-coupled receptors (GPCRs) are conformationally flexible cell-surface receptors that undergo conformational changes between inactive and active states to regulate cell signaling. Experimental structures of the chemokine receptor CCR5, a GPCR, in complex with chemokines have defined these two states but do not reveal how the ligands reshape the thermodynamic landscape connecting them. Here, we use enhanced-sampling molecular dynamics simulations to reconstruct the intrinsic activation free-energy landscapes of CCR5 in the unbound (apo) state and in complex with two engineered CCL5 vari",
+    "published": "2026-12-02T00:00:00+00:00",
+    "matched": [
+      "binding affinity",
+      "ligand",
+      "molecular dynamics",
+      "protein",
+      "protein structure"
+    ],
+    "first_seen": "2026-12-03T06:38:39.147187+00:00",
+    "last_seen": "2026-12-03T06:38:39.147187+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770363v1?rss=1",
+    "title": "The Structural Basis of Thermal Unfolding in Class II Versatile Peroxidase Reveals a Labile Heme-Adjacent Region Underlying Early Enzyme Inactivation",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Thermal inactivation of versatile peroxidase from Bjerkandera adusta (VP_BA) follows pH-dependent structural trajectories in which loss of catalytic activity precedes broader unfolding, while molecular dynamics (MD) simulations reveal distinct responses in heme-adjacent regions. We combined enzyme activity measurements with far-UV circular dichroism, intrinsic tryptophan fluorescence, Soret band absorption and circular dichroism, visible absorption spectroscopy, and MD simulations under varying pH and redox conditions. Apparent transition temperatures differed among spectroscopic probes, with ",
+    "published": "2026-12-02T00:00:00+00:00",
+    "matched": [
+      "catalytic",
+      "enzyme",
+      "folding",
+      "molecular dynamics"
+    ],
+    "first_seen": "2026-12-03T06:38:39.147187+00:00",
+    "last_seen": "2026-12-03T06:38:39.147187+00:00"
+  },
+  {
     "url": "https://arxiv.org/abs/2611.30336",
     "title": "Impact of Topology and Sequence Length on the Pressure-Dependent Collapsibility of Proteins",
     "source": "arXiv q-bio.BM",
@@ -169,7 +292,7 @@
       "peptide"
     ],
     "first_seen": "2026-12-02T01:40:30.396462+00:00",
-    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+    "last_seen": "2026-12-03T06:38:39.147187+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770027v1?rss=1",
@@ -186,7 +309,7 @@
       "molecular dynamics"
     ],
     "first_seen": "2026-12-02T01:40:30.396462+00:00",
-    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+    "last_seen": "2026-12-03T06:38:39.147187+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769844v1?rss=1",
@@ -199,7 +322,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-02T01:40:30.396462+00:00",
-    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+    "last_seen": "2026-12-03T06:38:39.147187+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2611.22230",
@@ -377,7 +500,7 @@
       "sequence"
     ],
     "first_seen": "2026-11-30T18:45:33.637503+00:00",
-    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+    "last_seen": "2026-12-03T06:38:39.147187+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769705v1?rss=1",
@@ -390,7 +513,7 @@
       "protein"
     ],
     "first_seen": "2026-11-30T18:45:33.637503+00:00",
-    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+    "last_seen": "2026-12-03T06:38:39.147187+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769562v1?rss=1",
@@ -404,7 +527,7 @@
       "structure prediction"
     ],
     "first_seen": "2026-11-30T18:45:33.637503+00:00",
-    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+    "last_seen": "2026-12-03T06:38:39.147187+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769080v1?rss=1",
@@ -450,7 +573,7 @@
       "residue"
     ],
     "first_seen": "2026-12-02T01:40:30.396462+00:00",
-    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+    "last_seen": "2026-12-03T06:38:39.147187+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769765v1?rss=1",
@@ -466,7 +589,7 @@
       "structure prediction"
     ],
     "first_seen": "2026-12-02T01:40:30.396462+00:00",
-    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+    "last_seen": "2026-12-03T06:38:39.147187+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.769881v1?rss=1",
@@ -1213,7 +1336,7 @@
       "protein design"
     ],
     "first_seen": "2026-11-20T15:06:01.743168+00:00",
-    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+    "last_seen": "2026-12-03T06:38:39.147187+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2610.26829",
@@ -1970,22 +2093,6 @@
       "docking",
       "ligand",
       "protein"
-    ],
-    "first_seen": "2026-11-11T13:49:58.889909+00:00",
-    "last_seen": "2026-11-11T13:49:58.889909+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.14504",
-    "title": "Emergent Biological Capabilities in a Foundation Model for Molecular Interactions",
-    "source": "arXiv q-bio.BM",
-    "summary": "arXiv:2611.14504v1 Announce Type: cross Abstract: Foundation models trained on large unlabeled corpora develop emergent capabilities, tasks that go beyond the training objective. We extend this paradigm to multimodal biology with Bonbon, a foundation model for molecular interactions trained on approximately 3.2 trillion tokens of paired protein-ligand sequences. From a single representation space, Bonbon exhibits three zero-shot emergent capabilities at hierarchical levels of resolution: functional (mechanism of action), residue (binding site localization, including orthosteric/allosteric disc",
-    "published": "2026-11-11T05:00:00+00:00",
-    "matched": [
-      "folding",
-      "ligand",
-      "protein",
-      "residue",
-      "sequence"
     ],
     "first_seen": "2026-11-11T13:49:58.889909+00:00",
     "last_seen": "2026-11-11T13:49:58.889909+00:00"
@@ -4398,7 +4505,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+    "last_seen": "2026-12-03T06:38:39.147187+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/06/custom-computing-for-the-next-generation-of-protein-design/",
@@ -4411,7 +4518,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+    "last_seen": "2026-12-03T06:38:39.147187+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/",
@@ -4424,7 +4531,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+    "last_seen": "2026-12-03T06:38:39.147187+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/02/gbp511-vaccine-clinical-trial-begins/",
@@ -4437,7 +4544,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+    "last_seen": "2026-12-03T06:38:39.147187+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
@@ -4451,7 +4558,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+    "last_seen": "2026-12-03T06:38:39.147187+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts/",
@@ -4466,7 +4573,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+    "last_seen": "2026-12-03T06:38:39.147187+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature/",
@@ -4479,7 +4586,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+    "last_seen": "2026-12-03T06:38:39.147187+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/10/delivering-protein-nanoparticle-vaccines-via-mrna/",
@@ -4492,7 +4599,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+    "last_seen": "2026-12-03T06:38:39.147187+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/08/creating-multi-protein-systems/",
@@ -4505,7 +4612,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+    "last_seen": "2026-12-03T06:38:39.147187+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/07/hitting-undruggable-disease-targets/",
@@ -4532,6 +4639,6 @@
       "protein language model"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-02T01:40:30.396462+00:00"
+    "last_seen": "2026-12-03T06:38:39.147187+00:00"
   }
 ]
