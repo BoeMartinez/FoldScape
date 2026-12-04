@@ -47,6 +47,109 @@
     "last_seen": "2026-12-03T06:38:39.147187+00:00"
   },
   {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770993v1?rss=1",
+    "title": "Structural resolution of T-cell receptor specificity in AlphaFold 3 predictions",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "AlphaFold 3 predicts 3D T-cell receptor (TCR)-peptide-human leukocyte antigen (HLA) structures, yet how finely it distinguishes true peptide targets remains unclear. Crossing two TCRs against two peptides on one HLA allele cancels receptor and peptide baseline scores. In repertoire benchmarks, those baseline offsets explain 36.5-68.5% of score variance. After removing them, AlphaFold's overall confidence scores still pick matching pairs over decoys in 83-86% of 1,635 tests. When the TCR framework and HLA-B*27:05 are held fixed across 48 peptide-swapped tests, overall confidence (ipTM) performs",
+    "published": "2026-12-03T00:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "peptide"
+    ],
+    "first_seen": "2026-12-04T14:32:41.943834+00:00",
+    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770943v1?rss=1",
+    "title": "CLIPer: Contrastive Learning for Disordered Linker Prediction and Discrimination from Other Disordered Regions",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Disordered linkers (DLs) are intrinsically disordered regions that connect adjacent functional regions/domains, thereby contributing to key cellular functions such as allosteric regulation, phase separation, and DNA packaging. Accurate DL prediction is therefore biologically important and has attracted considerable research interest. However, owing to the limited amount of experimentally annotated data (only about 400 DLs are currently known), most existing DL predictors cannot accurately distinguish DL regions from other disordered regions. To address this issue, we developed a novel predicti",
+    "published": "2026-12-03T00:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein language model",
+      "residue"
+    ],
+    "first_seen": "2026-12-04T14:32:41.943834+00:00",
+    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770896v1?rss=1",
+    "title": "Protein language models miss activating mutations at regulatory interfaces: a mechanism-resolved analysis of glioma driver genes",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Protein language models (PLMs) are entering clinical variant-interpretation pipelines, but their accuracy is usually reported for all variants together. We tested whether PLMs detect gain-of-function (GoF) glioma drivers as well as loss-of-function (LoF) drivers, why they fail, and what this means under clinical evidence thresholds. Eleven predictors, five of them PLMs, were benchmarked on glioma drivers in six GoF and six LoF genes against gnomAD variants, with within-gene normalisation, clustered bootstraps, and replication in germline variants and independent cohorts. We compared PLM and Al",
+    "published": "2026-12-03T00:00:00+00:00",
+    "matched": [
+      "catalytic",
+      "protein",
+      "protein language model",
+      "residue"
+    ],
+    "first_seen": "2026-12-04T14:32:41.943834+00:00",
+    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770961v1?rss=1",
+    "title": "LAUGH-Claw: An Auditable LLM-Agent Workflow for High-Throughput D-Peptide Candidate Prioritization through a Stereochemistry-Aware Pseudo-Mirror Framework",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Automated high-throughput prioritization of D-peptide candidates remains limited not only by sparse D-peptide training data, but also by the difficulty of coordinating incompatible computational representations across generative design, stereochemical conversion, ligand construction, affinity-oriented scoring, and quality control. Here, we present LAUGH-Claw, an auditable LLM-agent workflow for high-throughput D-peptide candidate prioritization through a stereochemistry-aware pseudo-mirror strategy without retraining foundation biomolecular models. The term high-throughput denotes automated ba",
+    "published": "2026-12-03T00:00:00+00:00",
+    "matched": [
+      "boltz",
+      "ligand",
+      "peptide",
+      "protein",
+      "sequence"
+    ],
+    "first_seen": "2026-12-04T14:32:41.943834+00:00",
+    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770827v1?rss=1",
+    "title": "AgroDock: a cross-model docking platform uniting universal physical arbitration with agricultural target interaction prediction",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "All-atom cofolding has improved protein-ligand docking, yet predictions on unseen targets still suffer from steric clashes, confident misplacement, and collapsed apo binding pockets. In agricultural and plant systems, scarce experimental structures worsen these errors, and metal chelation, covalent warheads, and resistance mutations exceed the scope of general scoring models. Here we present AgroDock, a two-layer docking platform that separates universal pose arbitration from domain-specific modules. Its core replaces neural confidence scores with training-free stereochemical checks and select",
+    "published": "2026-12-03T00:00:00+00:00",
+    "matched": [
+      "boltz",
+      "docking",
+      "folding",
+      "ligand",
+      "protein"
+    ],
+    "first_seen": "2026-12-04T14:32:41.943834+00:00",
+    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768657v1?rss=1",
+    "title": "SulfurScan: a tool for discovering polysulfide-compatible cysteine architectures across life",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Protein disulfide bonds are major structural and regulatory features of proteins. However, disulfide bonds may represent just the beginning of possible cysteine-cysteine linkages, as intramolecular protein polysulfides contain additional sulfur atoms between two cysteine residues to alter protein structure and function. The broader distribution of polysulfide sites is unknown because existing methods do not identify, at proteome scale, cysteine pairs that can accommodate extended sulfur bridges. We developed SulfurScan v0.9.3, a chemistry-guided structural analysis that evaluates cysteine-pair",
+    "published": "2026-12-03T00:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein structure",
+      "proteome",
+      "residue"
+    ],
+    "first_seen": "2026-12-04T14:32:41.943834+00:00",
+    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768798v1?rss=1",
+    "title": "Regenerable scientific software: an AI agent builds and validates a macromolecular crystallography suite",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Crystallographic software is powerful but largely fixed: adapting it to a new experimental question requires specialist programming and long development cycles. Here we present Sextant, an open-source macromolecular crystallography suite written and iteratively extended by a large-language-model agent, in which each instrument is validated against experimental data rather than by code inspection. Sextant runs in a web browser on a single GPU. Its core instruments for data processing, molecular replacement, model building and refinement share one engine and were validated on independent sets of",
+    "published": "2026-12-03T00:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "ligand",
+      "residue"
+    ],
+    "first_seen": "2026-12-04T14:32:41.943834+00:00",
+    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+  },
+  {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770703v1?rss=1",
     "title": "Toward Bounded Recursive Self-Improvement in Protein Design",
     "source": "bioRxiv Bioinformatics",
@@ -105,7 +208,7 @@
       "protein structure"
     ],
     "first_seen": "2026-12-03T06:38:39.147187+00:00",
-    "last_seen": "2026-12-03T06:38:39.147187+00:00"
+    "last_seen": "2026-12-04T14:32:41.943834+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770363v1?rss=1",
@@ -120,7 +223,7 @@
       "molecular dynamics"
     ],
     "first_seen": "2026-12-03T06:38:39.147187+00:00",
-    "last_seen": "2026-12-03T06:38:39.147187+00:00"
+    "last_seen": "2026-12-04T14:32:41.943834+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2611.30336",
@@ -292,7 +395,7 @@
       "peptide"
     ],
     "first_seen": "2026-12-02T01:40:30.396462+00:00",
-    "last_seen": "2026-12-03T06:38:39.147187+00:00"
+    "last_seen": "2026-12-04T14:32:41.943834+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770027v1?rss=1",
@@ -309,7 +412,7 @@
       "molecular dynamics"
     ],
     "first_seen": "2026-12-02T01:40:30.396462+00:00",
-    "last_seen": "2026-12-03T06:38:39.147187+00:00"
+    "last_seen": "2026-12-04T14:32:41.943834+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769844v1?rss=1",
@@ -322,7 +425,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-02T01:40:30.396462+00:00",
-    "last_seen": "2026-12-03T06:38:39.147187+00:00"
+    "last_seen": "2026-12-04T14:32:41.943834+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2611.22230",
@@ -573,7 +676,7 @@
       "residue"
     ],
     "first_seen": "2026-12-02T01:40:30.396462+00:00",
-    "last_seen": "2026-12-03T06:38:39.147187+00:00"
+    "last_seen": "2026-12-04T14:32:41.943834+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769765v1?rss=1",
@@ -589,7 +692,7 @@
       "structure prediction"
     ],
     "first_seen": "2026-12-02T01:40:30.396462+00:00",
-    "last_seen": "2026-12-03T06:38:39.147187+00:00"
+    "last_seen": "2026-12-04T14:32:41.943834+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.769881v1?rss=1",
@@ -1336,7 +1439,7 @@
       "protein design"
     ],
     "first_seen": "2026-11-20T15:06:01.743168+00:00",
-    "last_seen": "2026-12-03T06:38:39.147187+00:00"
+    "last_seen": "2026-12-04T14:32:41.943834+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2610.26829",
@@ -4505,7 +4608,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-03T06:38:39.147187+00:00"
+    "last_seen": "2026-12-04T14:32:41.943834+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/06/custom-computing-for-the-next-generation-of-protein-design/",
@@ -4518,7 +4621,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-03T06:38:39.147187+00:00"
+    "last_seen": "2026-12-04T14:32:41.943834+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/",
@@ -4531,7 +4634,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-03T06:38:39.147187+00:00"
+    "last_seen": "2026-12-04T14:32:41.943834+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/02/gbp511-vaccine-clinical-trial-begins/",
@@ -4544,7 +4647,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-03T06:38:39.147187+00:00"
+    "last_seen": "2026-12-04T14:32:41.943834+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
@@ -4558,7 +4661,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-03T06:38:39.147187+00:00"
+    "last_seen": "2026-12-04T14:32:41.943834+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts/",
@@ -4573,7 +4676,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-03T06:38:39.147187+00:00"
+    "last_seen": "2026-12-04T14:32:41.943834+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature/",
@@ -4586,7 +4689,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-03T06:38:39.147187+00:00"
+    "last_seen": "2026-12-04T14:32:41.943834+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/10/delivering-protein-nanoparticle-vaccines-via-mrna/",
@@ -4599,7 +4702,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-03T06:38:39.147187+00:00"
+    "last_seen": "2026-12-04T14:32:41.943834+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/08/creating-multi-protein-systems/",
@@ -4612,7 +4715,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-03T06:38:39.147187+00:00"
+    "last_seen": "2026-12-04T14:32:41.943834+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/07/hitting-undruggable-disease-targets/",
@@ -4639,6 +4742,6 @@
       "protein language model"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-03T06:38:39.147187+00:00"
+    "last_seen": "2026-12-04T14:32:41.943834+00:00"
   }
 ]
