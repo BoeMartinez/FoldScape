@@ -1,5 +1,35 @@
 [
   {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770953v1?rss=1",
+    "title": "Target-cached co-folding and diffusion compression for accelerated large-scale virtual screening",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "All-atom co-folding models accurately predict protein-ligand structures; in particular, Boltz-2 combines structural modeling with quantitative binding affinity prediction, showing strong potential for structure-based drug discovery. However, recomputing deep Pairformer layers and multi-step diffusion for each candidate prevents screening large chemical libraries. In virtual screening, early Pairformer computation is largely redundant because receptor inputs remain constant across millions of ligands. Here, we present a training-free target-caching framework, TaiFoldHT, which reuses cached rece",
+    "published": "2026-12-04T00:00:00+00:00",
+    "matched": [
+      "binding affinity",
+      "boltz",
+      "folding",
+      "ligand",
+      "protein"
+    ],
+    "first_seen": "2026-12-05T15:23:33.313181+00:00",
+    "last_seen": "2026-12-05T15:23:33.313181+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770630v1?rss=1",
+    "title": "IHO1 stimulates meiotic recombination initiation by SPO11-TOP6BL complexes",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Meiotic recombination is initiated by SPO11, which generates DNA double-strand breaks (DSBs) via a topoisomerase-like mechanism that requires SPO11 dimerization and the support of multiple accessory proteins in vivo. Among these supports, IHO1 (Interactor of HORMAD1) is a conserved, essential SPO11 partner whose biochemical functions have remained obscure. Here we report that purified full-length mouse IHO1 stimulates DNA cleavage by SPO11-TOP6BL complexes in vitro. Multiple lines of evidence indicate that stimulation occurs through direct, TOP6BL-dependent physical interactions that promote f",
+    "published": "2026-12-04T00:00:00+00:00",
+    "matched": [
+      "catalytic",
+      "cryo-em structure",
+      "protein"
+    ],
+    "first_seen": "2026-12-05T15:23:33.313181+00:00",
+    "last_seen": "2026-12-05T15:23:33.313181+00:00"
+  },
+  {
     "url": "https://arxiv.org/abs/2611.14504",
     "title": "Emergent Biological Capabilities in a Foundation Model for Molecular Interactions",
     "source": "arXiv q-bio.BM",
@@ -57,7 +87,7 @@
       "peptide"
     ],
     "first_seen": "2026-12-04T14:32:41.943834+00:00",
-    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+    "last_seen": "2026-12-05T15:23:33.313181+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770943v1?rss=1",
@@ -71,7 +101,7 @@
       "residue"
     ],
     "first_seen": "2026-12-04T14:32:41.943834+00:00",
-    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+    "last_seen": "2026-12-05T15:23:33.313181+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770896v1?rss=1",
@@ -86,7 +116,7 @@
       "residue"
     ],
     "first_seen": "2026-12-04T14:32:41.943834+00:00",
-    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+    "last_seen": "2026-12-05T15:23:33.313181+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770961v1?rss=1",
@@ -102,7 +132,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-04T14:32:41.943834+00:00",
-    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+    "last_seen": "2026-12-05T15:23:33.313181+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770827v1?rss=1",
@@ -118,7 +148,7 @@
       "protein"
     ],
     "first_seen": "2026-12-04T14:32:41.943834+00:00",
-    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+    "last_seen": "2026-12-05T15:23:33.313181+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768657v1?rss=1",
@@ -133,7 +163,7 @@
       "residue"
     ],
     "first_seen": "2026-12-04T14:32:41.943834+00:00",
-    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+    "last_seen": "2026-12-05T15:23:33.313181+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768798v1?rss=1",
@@ -147,7 +177,7 @@
       "residue"
     ],
     "first_seen": "2026-12-04T14:32:41.943834+00:00",
-    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+    "last_seen": "2026-12-05T15:23:33.313181+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770703v1?rss=1",
@@ -208,7 +238,7 @@
       "protein structure"
     ],
     "first_seen": "2026-12-03T06:38:39.147187+00:00",
-    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+    "last_seen": "2026-12-05T15:23:33.313181+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770363v1?rss=1",
@@ -223,7 +253,7 @@
       "molecular dynamics"
     ],
     "first_seen": "2026-12-03T06:38:39.147187+00:00",
-    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+    "last_seen": "2026-12-05T15:23:33.313181+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2611.30336",
@@ -395,7 +425,7 @@
       "peptide"
     ],
     "first_seen": "2026-12-02T01:40:30.396462+00:00",
-    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+    "last_seen": "2026-12-05T15:23:33.313181+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770027v1?rss=1",
@@ -412,7 +442,7 @@
       "molecular dynamics"
     ],
     "first_seen": "2026-12-02T01:40:30.396462+00:00",
-    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+    "last_seen": "2026-12-05T15:23:33.313181+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769844v1?rss=1",
@@ -425,7 +455,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-02T01:40:30.396462+00:00",
-    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+    "last_seen": "2026-12-05T15:23:33.313181+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2611.22230",
@@ -676,7 +706,7 @@
       "residue"
     ],
     "first_seen": "2026-12-02T01:40:30.396462+00:00",
-    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+    "last_seen": "2026-12-05T15:23:33.313181+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769765v1?rss=1",
@@ -692,7 +722,7 @@
       "structure prediction"
     ],
     "first_seen": "2026-12-02T01:40:30.396462+00:00",
-    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+    "last_seen": "2026-12-05T15:23:33.313181+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.769881v1?rss=1",
@@ -1439,7 +1469,7 @@
       "protein design"
     ],
     "first_seen": "2026-11-20T15:06:01.743168+00:00",
-    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+    "last_seen": "2026-12-05T15:23:33.313181+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2610.26829",
@@ -4608,7 +4638,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+    "last_seen": "2026-12-05T15:23:33.313181+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/06/custom-computing-for-the-next-generation-of-protein-design/",
@@ -4621,7 +4651,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+    "last_seen": "2026-12-05T15:23:33.313181+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/",
@@ -4634,7 +4664,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+    "last_seen": "2026-12-05T15:23:33.313181+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/02/gbp511-vaccine-clinical-trial-begins/",
@@ -4647,7 +4677,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+    "last_seen": "2026-12-05T15:23:33.313181+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
@@ -4661,7 +4691,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+    "last_seen": "2026-12-05T15:23:33.313181+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts/",
@@ -4676,7 +4706,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+    "last_seen": "2026-12-05T15:23:33.313181+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature/",
@@ -4689,7 +4719,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+    "last_seen": "2026-12-05T15:23:33.313181+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/10/delivering-protein-nanoparticle-vaccines-via-mrna/",
@@ -4702,7 +4732,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+    "last_seen": "2026-12-05T15:23:33.313181+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/08/creating-multi-protein-systems/",
@@ -4715,7 +4745,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+    "last_seen": "2026-12-05T15:23:33.313181+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/07/hitting-undruggable-disease-targets/",
@@ -4742,6 +4772,6 @@
       "protein language model"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-04T14:32:41.943834+00:00"
+    "last_seen": "2026-12-05T15:23:33.313181+00:00"
   }
 ]
