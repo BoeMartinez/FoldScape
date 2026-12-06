@@ -1,5 +1,32 @@
 [
   {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771361v1?rss=1",
+    "title": "Incorporating RNA 3D Motifs into RNA secondary structure prediction",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "The function of a non-coding RNA is tightly linked to its structure, which is formed in a hierarchical folding process. During the folding process, the secondary structure forms first and provides the building blocks for the tertiary structure, which include hairpin, bulge, internal, and multi-loops. Some of these loops recur in experimentally determined tertiary structures of evolutionarily distinct RNAs. These RNA 3D motifs are characterized by non-Watson-Crick base pairs and play crucial roles in stabilizing the native RNA conformation and in facilitating protein interactions. In this work,",
+    "published": "2026-12-05T00:00:00+00:00",
+    "matched": [
+      "folding",
+      "protein",
+      "structure prediction"
+    ],
+    "first_seen": "2026-12-06T15:26:53.250203+00:00",
+    "last_seen": "2026-12-06T15:26:53.250203+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770938v1?rss=1",
+    "title": "ASSIGN: Agent-aSsisted, Structure-Informed and reference-Guided computational screeNing of small molecules",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Selecting compounds for experimental evaluation requires chemical identity, structural predictions and molecular properties to be considered together. We developed ASSIGN to integrate these evidence types into human-guided nomination of putative ROR1 small-molecule inhibitors. Among 18 chemically identified candidates, four parents (Current4: PV-ENT-004, -008, -012 and -013) met joint criteria for predicted potency, structural quality and reference contacts; only 008 also ranked among the four lowest predicted IC50 values. A Boltz-2 inference protocol combining affinity-stage physical guidance",
+    "published": "2026-12-05T00:00:00+00:00",
+    "matched": [
+      "boltz",
+      "residue"
+    ],
+    "first_seen": "2026-12-06T15:26:53.250203+00:00",
+    "last_seen": "2026-12-06T15:26:53.250203+00:00"
+  },
+  {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770953v1?rss=1",
     "title": "Target-cached co-folding and diffusion compression for accelerated large-scale virtual screening",
     "source": "bioRxiv Bioinformatics",
@@ -13,7 +40,7 @@
       "protein"
     ],
     "first_seen": "2026-12-05T15:23:33.313181+00:00",
-    "last_seen": "2026-12-05T15:23:33.313181+00:00"
+    "last_seen": "2026-12-06T15:26:53.250203+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770630v1?rss=1",
@@ -27,7 +54,7 @@
       "protein"
     ],
     "first_seen": "2026-12-05T15:23:33.313181+00:00",
-    "last_seen": "2026-12-05T15:23:33.313181+00:00"
+    "last_seen": "2026-12-06T15:26:53.250203+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2611.14504",
@@ -87,7 +114,7 @@
       "peptide"
     ],
     "first_seen": "2026-12-04T14:32:41.943834+00:00",
-    "last_seen": "2026-12-05T15:23:33.313181+00:00"
+    "last_seen": "2026-12-06T15:26:53.250203+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770943v1?rss=1",
@@ -101,7 +128,7 @@
       "residue"
     ],
     "first_seen": "2026-12-04T14:32:41.943834+00:00",
-    "last_seen": "2026-12-05T15:23:33.313181+00:00"
+    "last_seen": "2026-12-06T15:26:53.250203+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770896v1?rss=1",
@@ -163,7 +190,7 @@
       "residue"
     ],
     "first_seen": "2026-12-04T14:32:41.943834+00:00",
-    "last_seen": "2026-12-05T15:23:33.313181+00:00"
+    "last_seen": "2026-12-06T15:26:53.250203+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768798v1?rss=1",
@@ -177,7 +204,7 @@
       "residue"
     ],
     "first_seen": "2026-12-04T14:32:41.943834+00:00",
-    "last_seen": "2026-12-05T15:23:33.313181+00:00"
+    "last_seen": "2026-12-06T15:26:53.250203+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770703v1?rss=1",
@@ -238,7 +265,7 @@
       "protein structure"
     ],
     "first_seen": "2026-12-03T06:38:39.147187+00:00",
-    "last_seen": "2026-12-05T15:23:33.313181+00:00"
+    "last_seen": "2026-12-06T15:26:53.250203+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770363v1?rss=1",
@@ -253,7 +280,7 @@
       "molecular dynamics"
     ],
     "first_seen": "2026-12-03T06:38:39.147187+00:00",
-    "last_seen": "2026-12-05T15:23:33.313181+00:00"
+    "last_seen": "2026-12-06T15:26:53.250203+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2611.30336",
@@ -425,7 +452,7 @@
       "peptide"
     ],
     "first_seen": "2026-12-02T01:40:30.396462+00:00",
-    "last_seen": "2026-12-05T15:23:33.313181+00:00"
+    "last_seen": "2026-12-06T15:26:53.250203+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770027v1?rss=1",
@@ -442,7 +469,7 @@
       "molecular dynamics"
     ],
     "first_seen": "2026-12-02T01:40:30.396462+00:00",
-    "last_seen": "2026-12-05T15:23:33.313181+00:00"
+    "last_seen": "2026-12-06T15:26:53.250203+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769844v1?rss=1",
@@ -455,7 +482,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-02T01:40:30.396462+00:00",
-    "last_seen": "2026-12-05T15:23:33.313181+00:00"
+    "last_seen": "2026-12-06T15:26:53.250203+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2611.22230",
@@ -706,7 +733,7 @@
       "residue"
     ],
     "first_seen": "2026-12-02T01:40:30.396462+00:00",
-    "last_seen": "2026-12-05T15:23:33.313181+00:00"
+    "last_seen": "2026-12-06T15:26:53.250203+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769765v1?rss=1",
@@ -1469,7 +1496,7 @@
       "protein design"
     ],
     "first_seen": "2026-11-20T15:06:01.743168+00:00",
-    "last_seen": "2026-12-05T15:23:33.313181+00:00"
+    "last_seen": "2026-12-06T15:26:53.250203+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2610.26829",
@@ -4638,7 +4665,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-05T15:23:33.313181+00:00"
+    "last_seen": "2026-12-06T15:26:53.250203+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/06/custom-computing-for-the-next-generation-of-protein-design/",
@@ -4651,7 +4678,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-05T15:23:33.313181+00:00"
+    "last_seen": "2026-12-06T15:26:53.250203+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/",
@@ -4664,7 +4691,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-05T15:23:33.313181+00:00"
+    "last_seen": "2026-12-06T15:26:53.250203+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/02/gbp511-vaccine-clinical-trial-begins/",
@@ -4677,7 +4704,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-05T15:23:33.313181+00:00"
+    "last_seen": "2026-12-06T15:26:53.250203+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
@@ -4691,7 +4718,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-05T15:23:33.313181+00:00"
+    "last_seen": "2026-12-06T15:26:53.250203+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts/",
@@ -4706,7 +4733,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-05T15:23:33.313181+00:00"
+    "last_seen": "2026-12-06T15:26:53.250203+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature/",
@@ -4719,7 +4746,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-05T15:23:33.313181+00:00"
+    "last_seen": "2026-12-06T15:26:53.250203+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/10/delivering-protein-nanoparticle-vaccines-via-mrna/",
@@ -4732,7 +4759,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-05T15:23:33.313181+00:00"
+    "last_seen": "2026-12-06T15:26:53.250203+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/08/creating-multi-protein-systems/",
@@ -4745,7 +4772,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-05T15:23:33.313181+00:00"
+    "last_seen": "2026-12-06T15:26:53.250203+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/07/hitting-undruggable-disease-targets/",
@@ -4772,6 +4799,6 @@
       "protein language model"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-05T15:23:33.313181+00:00"
+    "last_seen": "2026-12-06T15:26:53.250203+00:00"
   }
 ]
