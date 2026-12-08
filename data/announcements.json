@@ -1,5 +1,94 @@
 [
   {
+    "url": "https://arxiv.org/abs/2612.08387",
+    "title": "Bridging Scoring and Generation: Trajectory-Balance Learning for Antibody Affinity Maturation",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.08387v1 Announce Type: new Abstract: Computational antibody affinity maturation requires both variant affinity scoring and efficient sampling of multi-mutation variants. However, learning to score variants does not directly specify which mutations to propose or revise. Here we present an antigen-aware trajectory-balance (TB) framework that uses measured affinities to learn variant scores and mutation policies based on frozen protein language model representations. Two policy-guided sampling algorithms, TB-Greedy and TB-Anneal, use these policies to construct and revise candidates. A",
+    "published": "2026-12-08T05:00:00+00:00",
+    "matched": [
+      "antibody",
+      "binding affinity",
+      "protein",
+      "protein language model"
+    ],
+    "first_seen": "2026-12-08T17:54:47.686366+00:00",
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.09026",
+    "title": "The Mechanical Signature of Energetic Frustration in Proteins",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.09026v1 Announce Type: new Abstract: Energetic frustration characterizes locally competing interactions in proteins and is commonly quantified by comparing native contacts with energetic decoys. We show that it leaves a mechanical signature in the native fold, even in a network of identical springs without amino-acid-specific energies. An extended-contact elastic network separates low-frequency motions shared across nearby contact configurations from the internal response, defining an elastic mismatch covariance through a single normal-mode calculation. In modular proteins, the shar",
+    "published": "2026-12-08T05:00:00+00:00",
+    "matched": [
+      "folding",
+      "protein",
+      "protein structure"
+    ],
+    "first_seen": "2026-12-08T17:54:47.686366+00:00",
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.11317",
+    "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.11317v1 Announce Type: new Abstract: Advances in biomolecular structure prediction have transformed structural biology, yet understanding the finite-temperature dynamics underlying molecular recognition, conformational transitions and biological function remains a central challenge. Here we introduce LQ-Molecule, a non-Markovian generative model of all-atom dynamics for proteins, non-covalent protein-ligand complexes and nucleic acids. Inspired by the history dependence arising from integrating out solvent degrees of freedom, LQ-Molecule incorporates a multiscale memory mechanism in",
+    "published": "2026-12-08T05:00:00+00:00",
+    "matched": [
+      "ligand",
+      "molecular dynamics",
+      "protein",
+      "sequence",
+      "structure prediction"
+    ],
+    "first_seen": "2026-12-08T17:54:47.686366+00:00",
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.08103",
+    "title": "Mol-1: Open Frontier Biomolecular Intelligence",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.08103v1 Announce Type: cross Abstract: We introduce Mol-1, a biomolecular foundation model for predicting molecular complexes and incorporating biological knowledge into those predictions. Mol-1 achieves frontier performance on structure prediction tasks spanning key modalities in drug discovery, including antibodies, small molecules, peptides, and molecular glues. We put these predictive capabilities of Mol-1 to work in large molecular assembly and antibody design. Coupled with a task-specific workflow operated by a long-running agent, Mol-1 predicts assemblies of up to 60,000 toke",
+    "published": "2026-12-08T05:00:00+00:00",
+    "matched": [
+      "antibody",
+      "antibody design",
+      "peptide",
+      "structure prediction"
+    ],
+    "first_seen": "2026-12-08T17:54:47.686366+00:00",
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.09095",
+    "title": "Generative sampling with physics scoring reconstructs non-canonical glue interfaces and predicts degrader resistance",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.09095v1 Announce Type: cross Abstract: Molecular glue degraders eliminate disease-driving proteins by inducing E3 ligase-target contacts, increasingly through non-canonical surfaces lacking recognizable degron motifs. Characterizing such interfaces still depends on solving an experimental ternary structure, and all-atom co-folding has proved unreliable on molecular glues. Here we pair restrained surface sampling in a generative conformational emulator with explicit-solvent atomistic physics to reconstruct non-canonical interfaces, and to predict which substitutions break them, from ",
+    "published": "2026-12-08T05:00:00+00:00",
+    "matched": [
+      "folding",
+      "protein",
+      "sequence"
+    ],
+    "first_seen": "2026-12-08T17:54:47.686366+00:00",
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.10718",
+    "title": "HyProt: A Long-Context Hybrid Attention-SSM Protein Language Model and a Matched Comparison with Transformers",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.10718v1 Announce Type: cross Abstract: Protein language models sit at one of two extremes in how they handle sequence context. Transformers such as ESM-2 attend to every pair of residues, which is precise but costs compute that grows with the square of the sequence length. State-space models such as LC-PLM instead compress the whole sequence into a fixed-size memory, which keeps the cost linear in length but gives up exact recall of distant positions. Hybrid attention-SSM models occupy a useful middle ground for text and DNA. We investigate this hybrid design in the protein setting,",
+    "published": "2026-12-08T05:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein language model",
+      "residue",
+      "sequence"
+    ],
+    "first_seen": "2026-12-08T17:54:47.686366+00:00",
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
+  },
+  {
     "url": "https://www.ipd.uw.edu/2026/12/researchers-leverage-ai-protein-design-to-create-novel-rna-structures/",
     "title": "Researchers Leverage AI Protein Design to Create Novel RNA Structures",
     "source": "UW Institute for Protein Design",
@@ -10,7 +99,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-07T18:49:21.739360+00:00",
-    "last_seen": "2026-12-07T18:49:21.739360+00:00"
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.07777",
@@ -57,7 +146,127 @@
       "sequence"
     ],
     "first_seen": "2026-12-07T18:49:21.739360+00:00",
-    "last_seen": "2026-12-07T18:49:21.739360+00:00"
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771412v1?rss=1",
+    "title": "Accelerating training and inference across AlphaFold3-style models via kernel and pipeline optimization",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "The computational cost of biomolecular structure prediction limits the use of complementary predictors and repeated testing of model modifications. Here we introduce FoldJet, which integrates 11 AlphaFold3-style models and accelerates their shared operations through a reusable kernel library, FoldJet Engine. On an NVIDIA H100, median inference speed-ups across models ranged from 3.9x to 6.6x over compiled PyTorch and from 1.5x to 5.2x over Anthropic's optimized inference kits. Predictions using the default bf16 precision remained close to those from PyTorch. In Protenix v1 fine-tuning, FoldJet",
+    "published": "2026-12-07T00:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "structure prediction"
+    ],
+    "first_seen": "2026-12-08T17:54:47.686366+00:00",
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771265v1?rss=1",
+    "title": "A zero-parameter biophysical model outperforms learned protein structural alignments",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Protein structure search identifies distant homologs with shared biological activities. Across hundreds of millions of predicted structures, fast tools increasingly rely on deep learning to embed proteins or compress 3D folds into discrete structural alphabets. Here we show that a simple, training-free, zero-parameter biophysical model (0p), built directly from local C -only backbone geometry and paired with standard Smith-Waterman alignment, outperforms Foldseek's 3Di in remote fold retrieval and exact residue alignment F1 while prefiltering faster at comparable search speed. 0p extends uncha",
+    "published": "2026-12-07T00:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein structure",
+      "residue"
+    ],
+    "first_seen": "2026-12-08T17:54:47.686366+00:00",
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771313v1?rss=1",
+    "title": "Expanding protein language models beyond natural sequences improves single sequence structure prediction",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Predicting a protein's structure from its sequence remains difficult when few related sequences are known. Proteins with very different sequences can share a fold, but natural sequence databases capture only part of this variation. We asked whether designing additional sequences on known backbones could help a model recognize known folds in natural proteins. We designed sequences on representative CATH domain backbones and mixed them with natural sequences to fine-tune ESM-2, the language model in ESMFold. The resulting predictor, ESMPrime, recovered the fold for 85 of 640 proteins that ESMFol",
+    "published": "2026-12-07T00:00:00+00:00",
+    "matched": [
+      "esmfold",
+      "protein",
+      "protein language model",
+      "sequence",
+      "structure prediction"
+    ],
+    "first_seen": "2026-12-08T17:54:47.686366+00:00",
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771155v1?rss=1",
+    "title": "An Ordinary Differential Equations Framework for Lipoprotein(a) Expression Dynamics as a Function of Copy Number Variation Length",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Lipoprotein(a) [Lp(a)] is an independent causal risk factor for atherosclerotic cardiovascular disease (CVD). A core component, apolipoprotein(a) [apo(a)], features a Kringle IV Type 2 (KIV-2) variable number tandem repeat (n = 1--40). Shorter KIV-2 isoforms are generally associated with higher plasma Lp(a) levels due to higher hepatic production, but the intracellular mechanisms of biosynthesis remain unresolved. Here, we develop a mechanistic ordinary differential equation (ODE) model of apo(a) biosynthesis linking KIV-2 repeat number to transcription, translation, endoplasmic reticulum (ER)",
+    "published": "2026-12-07T00:00:00+00:00",
+    "matched": [
+      "folding",
+      "protein"
+    ],
+    "first_seen": "2026-12-08T17:54:47.686366+00:00",
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771213v1?rss=1",
+    "title": "MIXaTCR: Predicting TCR-Peptide Binding via Mutual Information-Weighted Cross-Attention",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Identification of the peptides that are recognized by a T-cell receptor (TCR) is critically important for cancer immunotherapy, vaccine design, and for understanding the adaptive immune response. The recognition interface is formed jointly by the CDR3 and CDR3{beta} loops of the receptor and by the peptide presented on the major histocompatibility complex. However, most of the existing sequence-based predictors utilize only the {beta} chain, and thereby discard a part of the recognition surface. Further, all the residue positions of a CDR3 loop do not contribute equally to the binding, which h",
+    "published": "2026-12-07T00:00:00+00:00",
+    "matched": [
+      "epitope",
+      "molecular dynamics",
+      "peptide",
+      "residue",
+      "sequence"
+    ],
+    "first_seen": "2026-12-08T17:54:47.686366+00:00",
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770215v1?rss=1",
+    "title": "From Property Control to Family-Targeted Domain Recovery in Language-Model Protein Generation",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Protein language models can generate plausible sequences, but reliable control over multiple user-specified properties remains limited. We present Aria, which tunes Llama-3.1-8B-Instruct on ~350k Swiss-Prot proteins described by a random subset of thirteen physicochemical, developability, structural, and functional descriptors written into the prompt, and evaluates adherence using the same functions that defined the six directly computable properties, supplemented by predictors of topology and domain identity. On cluster-separated evaluation proteins, Aria improves adherence across directly me",
+    "published": "2026-12-07T00:00:00+00:00",
+    "matched": [
+      "esmfold",
+      "peptide",
+      "protein",
+      "protein language model",
+      "sequence"
+    ],
+    "first_seen": "2026-12-08T17:54:47.686366+00:00",
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771801v1?rss=1",
+    "title": "Trimming antigen space for T cell receptors through conditional peptide generation",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Identifying the natural peptide ligands recognized by a given T-cell receptor (TCR) in its restricting major histocompatibility complex (MHC) context remains a central obstacle in adaptive immunology, autoimmune target discovery, and cancer immunotherapy. Most computational predictors adopt a discriminative classification paradigm that lacks a mechanism to propose candidate ligands de novo across a combinatorially vast peptide space; conversely, unconstrained generative sampling conflates generic peptide frequency priors with genuine receptor specificity. Here we present TRIM, a two-stage TCR-",
+    "published": "2026-12-07T00:00:00+00:00",
+    "matched": [
+      "epitope",
+      "ligand",
+      "peptide",
+      "protein",
+      "protein language model"
+    ],
+    "first_seen": "2026-12-08T17:54:47.686366+00:00",
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771465v1?rss=1",
+    "title": "Proteome-Scale Protein Interaction Prediction by Vector Retrieval and Confounder-Aware Evaluation",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Proteome-scale protein-protein interaction (PPI) prediction is constrained by pairwise neural inference cost and benchmarks that reward shortcuts over physical binding. Here we introduce Synteract, a single-vector retrieval model over frozen ESMC that encodes each protein once and scores all human pairs in 3.6 ms. Without pairwise inference, Synteract matches a same-encoder pairwise probe on sequence-dissimilar human pairs while surpassing published models on imbalanced human, bacterial, and unseen-virus holdouts where the probe collapses near chance. A 20-condition confounder ladder and prote",
+    "published": "2026-12-07T00:00:00+00:00",
+    "matched": [
+      "boltz",
+      "esmfold",
+      "protein",
+      "proteome",
+      "sequence"
+    ],
+    "first_seen": "2026-12-08T17:54:47.686366+00:00",
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771361v1?rss=1",
@@ -114,7 +323,7 @@
       "protein"
     ],
     "first_seen": "2026-12-05T15:23:33.313181+00:00",
-    "last_seen": "2026-12-07T18:49:21.739360+00:00"
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2611.14504",
@@ -250,7 +459,7 @@
       "residue"
     ],
     "first_seen": "2026-12-04T14:32:41.943834+00:00",
-    "last_seen": "2026-12-07T18:49:21.739360+00:00"
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768798v1?rss=1",
@@ -264,7 +473,7 @@
       "residue"
     ],
     "first_seen": "2026-12-04T14:32:41.943834+00:00",
-    "last_seen": "2026-12-07T18:49:21.739360+00:00"
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770703v1?rss=1",
@@ -325,7 +534,7 @@
       "protein structure"
     ],
     "first_seen": "2026-12-03T06:38:39.147187+00:00",
-    "last_seen": "2026-12-07T18:49:21.739360+00:00"
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770363v1?rss=1",
@@ -340,7 +549,7 @@
       "molecular dynamics"
     ],
     "first_seen": "2026-12-03T06:38:39.147187+00:00",
-    "last_seen": "2026-12-07T18:49:21.739360+00:00"
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2611.30336",
@@ -512,7 +721,7 @@
       "peptide"
     ],
     "first_seen": "2026-12-02T01:40:30.396462+00:00",
-    "last_seen": "2026-12-07T18:49:21.739360+00:00"
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770027v1?rss=1",
@@ -529,7 +738,7 @@
       "molecular dynamics"
     ],
     "first_seen": "2026-12-02T01:40:30.396462+00:00",
-    "last_seen": "2026-12-07T18:49:21.739360+00:00"
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769844v1?rss=1",
@@ -542,7 +751,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-02T01:40:30.396462+00:00",
-    "last_seen": "2026-12-07T18:49:21.739360+00:00"
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2611.22230",
@@ -1556,7 +1765,7 @@
       "protein design"
     ],
     "first_seen": "2026-11-20T15:06:01.743168+00:00",
-    "last_seen": "2026-12-07T18:49:21.739360+00:00"
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2610.26829",
@@ -4725,7 +4934,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-07T18:49:21.739360+00:00"
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/06/custom-computing-for-the-next-generation-of-protein-design/",
@@ -4738,7 +4947,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-07T18:49:21.739360+00:00"
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/",
@@ -4751,7 +4960,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-07T18:49:21.739360+00:00"
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/02/gbp511-vaccine-clinical-trial-begins/",
@@ -4764,7 +4973,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-07T18:49:21.739360+00:00"
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
@@ -4778,7 +4987,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-07T18:49:21.739360+00:00"
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts/",
@@ -4793,7 +5002,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-07T18:49:21.739360+00:00"
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature/",
@@ -4806,7 +5015,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-07T18:49:21.739360+00:00"
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/10/delivering-protein-nanoparticle-vaccines-via-mrna/",
@@ -4819,7 +5028,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-07T18:49:21.739360+00:00"
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/08/creating-multi-protein-systems/",
@@ -4859,6 +5068,6 @@
       "protein language model"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-07T18:49:21.739360+00:00"
+    "last_seen": "2026-12-08T17:54:47.686366+00:00"
   }
 ]
