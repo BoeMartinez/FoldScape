@@ -1,5 +1,205 @@
 [
   {
+    "url": "https://arxiv.org/abs/2612.11813",
+    "title": "Plausible Biomolecular Structure Prediction via Physics-informed Reinforcement Learning",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.11813v1 Announce Type: new Abstract: The latest advances of diffusion models in biomolecular structure prediction are still based on distance-based supervised training without adequately accounting for physically plausible interactions needed for real-world drug discovery. We introduce $\\mathit{\\boldsymbol{\\pi}\\text{-Fold}}$, a novel physics-informed policy-based folding approach that augments reinforcement learning with physics-aware scoring functions for training biomolecular diffusion models. Specifically, we fine-tune co-folding models using Group Relative Policy Optimization an",
+    "published": "2026-12-09T05:00:00+00:00",
+    "matched": [
+      "binding affinity",
+      "folding",
+      "ligand",
+      "protein",
+      "rosetta",
+      "structure prediction"
+    ],
+    "first_seen": "2026-12-09T20:16:13.856337+00:00",
+    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.12434",
+    "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.12434v1 Announce Type: new Abstract: RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function. However, how these different types of biological information emerge during computation remains unclear. Here, we introduce RiboLoop, a family of RNA foundation models that repeatedly apply shared Transformer layers, enabling greater computational depth without additional parameters while allowing representations traceable across successive loops. Across 31 non-coding RNA assays, RiboLoop models ranked first and second overall in zero-shot pred",
+    "published": "2026-12-09T05:00:00+00:00",
+    "matched": [
+      "protein",
+      "sequence",
+      "structure prediction"
+    ],
+    "first_seen": "2026-12-09T20:16:13.856337+00:00",
+    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.12916",
+    "title": "A versatile peroxiredoxin backbone for protein scaffolding",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.12916v1 Announce Type: new Abstract: Protein engineering has emerged as a pivotal tool in biotechnology, enabling the design of tailored processes exploiting enhanced protein functions, stability, and efficiency across diverse sectors such as pharmaceuticals, agriculture, and environmental sustainability. Among the various possibilities available to developers, immobilization of active proteins appears as a crucial strategy for enhancing stability, reusability, and functional efficiency. Here, we studied the structural and biophysical features of a non-catalytic variant of the perox",
+    "published": "2026-12-09T05:00:00+00:00",
+    "matched": [
+      "catalytic",
+      "enzyme",
+      "folding",
+      "protein",
+      "protein engineering"
+    ],
+    "first_seen": "2026-12-09T20:16:13.856337+00:00",
+    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2604.04677",
+    "title": "Towards protein folding pathways by reconstructing protein residue networks with a policy-driven model",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2604.04677v2 Announce Type: replace Abstract: The performance criterion of the policy-driven ND method (PD-ND) introduced in the previous version of this report is modified to involve contact-order, which is a known single-value descriptor of native fold structural complexity associated significantly with folding rates of two-state folders. It is observed that contact-orders of partial native shortcut networks correlate with folding rates of both two- and multi-state proteins. The Pearson correlation coefficient is -0.86 over 52 two-state folders, and -0.94 over 21 multi-state folders. F",
+    "published": "2026-12-09T05:00:00+00:00",
+    "matched": [
+      "folding",
+      "protein",
+      "residue"
+    ],
+    "first_seen": "2026-12-09T20:16:13.856337+00:00",
+    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772006v1?rss=1",
+    "title": "SEAMS: Compiling atomic interface chemistry for zero-shot biomolecular reasoning and agent workflows",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Large language models (LLMs) are entering biomolecular research, yet reasoning over three-dimensional molecular interfaces remains constrained by how structure is represented. Raw atomic coordinates inflate context and obscure interfacial chemistry, whereas scalar predictors hide the contacts governing recognition. Here, we present SEAMS (Semantic Encoding Across Molecular Surfaces), a deterministic compiler that distills biomolecular complexes into compact (<0.5% of coordinate tokens), partner-resolved, and auditable chemical records without retraining. Across masked protein interfaces, SEAMS",
+    "published": "2026-12-09T00:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "antibody",
+      "enzyme",
+      "molecular dynamics",
+      "protein",
+      "sequence"
+    ],
+    "first_seen": "2026-12-09T20:16:13.856337+00:00",
+    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771309v1?rss=1",
+    "title": "Partial and modular design of protein binders with PartialCraft",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Protein-protein interactions are critical for the correct functioning and regulation of many cellular processes. Perturbing known biological interfaces to modulate regulation or the design of protein binders that can mimic these interactions has substantial therapeutic, diagnostic and biotechnology value. Current AI protein design methods can be categorised into hallucination, diffusion or protein language models. Diffusion models are less computationally taxing than hallucination models and they are more commonly applied in protein design pipelines (e.g. RFdiffusion, BoltzGen). However, subst",
+    "published": "2026-12-09T00:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "binder",
+      "binding affinity",
+      "boltz",
+      "folding",
+      "peptide"
+    ],
+    "first_seen": "2026-12-09T20:16:13.856337+00:00",
+    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771805v1?rss=1",
+    "title": "Graph-Residual: Controlled Relational Adaptation of Protein Language Model Embeddings with Heterogeneous Biological Context",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Pretrained protein language models (PLMs) capture sequence-derived regularities but do not directly encode heterogeneous biological relationships. Here we introduce Graph-Residual, a controlled relational adaptation framework that adds graph-derived context to pretrained protein representations through a bounded residual while retaining the sequence representation as the base. We evaluated ESM-2 and AMPLIFY-120M across variant-effect, protein-function and relational benchmarks with matched splits and candidate pools. In the ESM-2 experiments, Graph-Residual improved disease-associated variant-",
+    "published": "2026-12-09T00:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein language model",
+      "sequence"
+    ],
+    "first_seen": "2026-12-09T20:16:13.856337+00:00",
+    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.06.770618v1?rss=1",
+    "title": "Do protein-level feature inputs improve post-translational modification prediction?",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Machine-learning based algorithms can predict whether a protein residue would undergo a posttranslational modification (PTM) in cells, by modeling the problem as a binary classification over the local peptide sequences surrounding the candidate sites. Predictors with better accuracy are continuously sought after due to the importance of PTM in translational applications, and the high cost of experimental evaluations. Here we explore whether and how much the addition of protein-level feature inputs, e.g., a protein language model embedding, such as ESM-2, in addition to local peptide sequences,",
+    "published": "2026-12-09T00:00:00+00:00",
+    "matched": [
+      "peptide",
+      "protein",
+      "protein language model",
+      "proteome",
+      "residue",
+      "sequence"
+    ],
+    "first_seen": "2026-12-09T20:16:13.856337+00:00",
+    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771571v1?rss=1",
+    "title": "Homology-aware benchmarking of protein language models for plant lectin classification reveals a receptor-kinase clade-absence effect",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Protein language models (PLMs) are widely used to annotate protein families, but it is unclear whether they outperform sequence-homology tools on plant lectins when training and test proteins are separated by cluster. We built a benchmark of 411 plant lectins and 611 non-lectin decoys, cluster-disjoint at 30% sequence identity and 80% bidirectional coverage, and compared eight PLMs with homology, structure and composition baselines (paired cluster bootstrap, {+/-}0.02 Macro-F1 margin). On full-length sequences (749 held-out predictions, 348 proteins, 35 clusters), ESM-2 650M (Macro-F1 0.893) w",
+    "published": "2026-12-09T00:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein language model",
+      "sequence"
+    ],
+    "first_seen": "2026-12-09T20:16:13.856337+00:00",
+    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771604v1?rss=1",
+    "title": "LipidBoltz: fine-tuning a co-folding method for structure prediction of non-annular lipid-protein complexes",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Lipids can bind to well-defined protein pockets to form non-annular lipid--protein complexes that regulate immune recognition, lipid transport, cell signaling, metabolism, and other biological processes. However, existing general- purpose docking and co-folding methods often struggle to accurately predict lipid binding poses while maintaining physical plausibility. To address this challenge, we introduce LipidBoltz, an open-source co-folding model that adapts Boltz-1 through fine-tuning on 1,839 curated experimental non-annular lipid--protein complexes, incorporating protein-based rigid alignm",
+    "published": "2026-12-09T00:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "boltz",
+      "docking",
+      "folding",
+      "protein",
+      "protein structure"
+    ],
+    "first_seen": "2026-12-09T20:16:13.856337+00:00",
+    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772194v1?rss=1",
+    "title": "A Synergistic Nanobody Pair Induces Blue Fluorescence in Thermostable GFP",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Green fluorescent proteins (GFPs) are indispensable tools for visualizing biological processes, and modulation of their fluorescence properties has enabled diverse applications in imaging and biosensing. Here, we report a synergistic nanobody pair, termed BluePair, that dramatically alters the fluorescence of thermostable GFP (TGP). Individually, the two nanobodies partially suppress green fluorescence, whereas simultaneous binding almost completely quenches green emission and promotes blue fluorescence under physiological conditions. Spectroscopic analyses show that BluePair shifts the appare",
+    "published": "2026-12-09T00:00:00+00:00",
+    "matched": [
+      "nanobody",
+      "protein"
+    ],
+    "first_seen": "2026-12-09T20:16:13.856337+00:00",
+    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771650v1?rss=1",
+    "title": "Designed Binders for Therapeutic Modulation of Tau",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Tau aggregation, a hallmark of Alzheimer's disease and other tauopathies, is driven by two short hexapeptide motifs, VQIINK and VQIVYK, within the microtubule-binding repeat domain. The intrinsic disorder of tau has made high-affinity selective targeting exceptionally difficult. Using deep learning-based protein design, we created compact binders that engage these sequence motifs with affinities ranging from 4 to 65 nM. The designs bind both monomeric tau and mature fibrils, potently inhibit tau fibril formation at substoichiometric ratios and promote disassembly of preformed fibrils in vitro.",
+    "published": "2026-12-09T00:00:00+00:00",
+    "matched": [
+      "binder",
+      "peptide",
+      "protein",
+      "protein design",
+      "sequence"
+    ],
+    "first_seen": "2026-12-09T20:16:13.856337+00:00",
+    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771680v1?rss=1",
+    "title": "Mirror-Image Synthetic DNA Helical Fibers for Chiroptical and Enantioselective Catalytic Applications",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Chiral organic polymers or inorganic frameworks emulating the chiral nature and chirality transfer features of fibrillar biopolymer matrices attracted substantial research efforts. Here we report on the Mg2+-induced self-assembly of 20-nt D- and L-polyadenine (pA20) with cyanuric acid (CA) into left-handed (M-helical) CA/D-pA20 and right-handed (P-helical) CA/L-pA20 fibers, respectively. The Mg2+-assisted assembly of the M- and P-helical fibers is supported by all-atom molecular dynamics (MD) simulations and experimentally validated by scanning electron microscopy (SEM) imaging and circularly ",
+    "published": "2026-12-09T00:00:00+00:00",
+    "matched": [
+      "catalytic",
+      "molecular dynamics",
+      "sequence"
+    ],
+    "first_seen": "2026-12-09T20:16:13.856337+00:00",
+    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+  },
+  {
     "url": "https://arxiv.org/abs/2612.08387",
     "title": "Bridging Scoring and Generation: Trajectory-Balance Learning for Antibody Affinity Maturation",
     "source": "arXiv q-bio.BM",
@@ -89,6 +289,37 @@
     "last_seen": "2026-12-08T17:54:47.686366+00:00"
   },
   {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771211v1?rss=1",
+    "title": "Zero-shot de novo design of covalent protein binders",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Proteins that form covalent bonds with their partners are a growing class of molecular probes and potential drugs. Established methods to engineer covalent protein binders generally first develop a noncovalent binder, then modify it by introducing reactive sidechains. However, the geometry of the noncovalent complex is not always conducive to conversion into a proximity-induced covalent binder. We instead first identify a potentially reactive sidechain on the receptor surface and then design a binder around the site. We illustrate the approach with the human epidermal growth factor receptor 2 ",
+    "published": "2026-12-08T00:00:00+00:00",
+    "matched": [
+      "binder",
+      "de novo protein",
+      "molecular dynamics",
+      "protein",
+      "protein design"
+    ],
+    "first_seen": "2026-12-09T20:16:13.856337+00:00",
+    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.770990v1?rss=1",
+    "title": "A mechanism of bacterial nickel import",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Nickel is an essential cofactor for the function of widely conserved bacterial enzyme families that drive metabolic and detoxifying processes required for virulence and fitness. In many bacteria, nickel transport across the inner membrane is mediated by Type I ATP-binding cassette (ABC) transporter systems. These systems are composed of five proteins: one periplasmic nickel binding protein, heterodimeric transmembrane domains and heterodimeric nucleotide binding domains. Here we present five experimentally determined structures of the Ynt nickel transport system from the uropathogen Proteus mi",
+    "published": "2026-12-08T00:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "enzyme",
+      "protein",
+      "residue"
+    ],
+    "first_seen": "2026-12-09T20:16:13.856337+00:00",
+    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+  },
+  {
     "url": "https://www.ipd.uw.edu/2026/12/researchers-leverage-ai-protein-design-to-create-novel-rna-structures/",
     "title": "Researchers Leverage AI Protein Design to Create Novel RNA Structures",
     "source": "UW Institute for Protein Design",
@@ -99,7 +330,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-07T18:49:21.739360+00:00",
-    "last_seen": "2026-12-08T17:54:47.686366+00:00"
+    "last_seen": "2026-12-09T20:16:13.856337+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.07777",
@@ -323,7 +554,7 @@
       "protein"
     ],
     "first_seen": "2026-12-05T15:23:33.313181+00:00",
-    "last_seen": "2026-12-08T17:54:47.686366+00:00"
+    "last_seen": "2026-12-09T20:16:13.856337+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2611.14504",
@@ -459,7 +690,7 @@
       "residue"
     ],
     "first_seen": "2026-12-04T14:32:41.943834+00:00",
-    "last_seen": "2026-12-08T17:54:47.686366+00:00"
+    "last_seen": "2026-12-09T20:16:13.856337+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768798v1?rss=1",
@@ -1765,7 +1996,7 @@
       "protein design"
     ],
     "first_seen": "2026-11-20T15:06:01.743168+00:00",
-    "last_seen": "2026-12-08T17:54:47.686366+00:00"
+    "last_seen": "2026-12-09T20:16:13.856337+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2610.26829",
@@ -4934,7 +5165,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-08T17:54:47.686366+00:00"
+    "last_seen": "2026-12-09T20:16:13.856337+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/06/custom-computing-for-the-next-generation-of-protein-design/",
@@ -4947,7 +5178,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-08T17:54:47.686366+00:00"
+    "last_seen": "2026-12-09T20:16:13.856337+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/",
@@ -4960,7 +5191,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-08T17:54:47.686366+00:00"
+    "last_seen": "2026-12-09T20:16:13.856337+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/02/gbp511-vaccine-clinical-trial-begins/",
@@ -4973,7 +5204,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-08T17:54:47.686366+00:00"
+    "last_seen": "2026-12-09T20:16:13.856337+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
@@ -4987,7 +5218,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-08T17:54:47.686366+00:00"
+    "last_seen": "2026-12-09T20:16:13.856337+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts/",
@@ -5002,7 +5233,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-08T17:54:47.686366+00:00"
+    "last_seen": "2026-12-09T20:16:13.856337+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature/",
@@ -5015,7 +5246,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-08T17:54:47.686366+00:00"
+    "last_seen": "2026-12-09T20:16:13.856337+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/10/delivering-protein-nanoparticle-vaccines-via-mrna/",
@@ -5028,7 +5259,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-08T17:54:47.686366+00:00"
+    "last_seen": "2026-12-09T20:16:13.856337+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/08/creating-multi-protein-systems/",
@@ -5068,6 +5299,6 @@
       "protein language model"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-08T17:54:47.686366+00:00"
+    "last_seen": "2026-12-09T20:16:13.856337+00:00"
   }
 ]
