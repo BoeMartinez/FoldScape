@@ -3,8 +3,8 @@
     "url": "https://arxiv.org/abs/2612.11813",
     "title": "Plausible Biomolecular Structure Prediction via Physics-informed Reinforcement Learning",
     "source": "arXiv q-bio.BM",
-    "summary": "arXiv:2612.11813v1 Announce Type: new Abstract: The latest advances of diffusion models in biomolecular structure prediction are still based on distance-based supervised training without adequately accounting for physically plausible interactions needed for real-world drug discovery. We introduce $\\mathit{\\boldsymbol{\\pi}\\text{-Fold}}$, a novel physics-informed policy-based folding approach that augments reinforcement learning with physics-aware scoring functions for training biomolecular diffusion models. Specifically, we fine-tune co-folding models using Group Relative Policy Optimization an",
-    "published": "2026-12-09T05:00:00+00:00",
+    "summary": "arXiv:2612.11813v2 Announce Type: replace Abstract: The latest advances of diffusion models in biomolecular structure prediction are still based on distance-based supervised training without adequately accounting for physically plausible interactions needed for real-world drug discovery. We introduce $\\mathit{\\boldsymbol{\\pi}\\text{-Fold}}$, a novel physics-informed policy-based folding approach that augments reinforcement learning with physics-aware scoring functions for training biomolecular diffusion models. Specifically, we fine-tune co-folding models using Group Relative Policy Optimizatio",
+    "published": "2026-12-10T05:00:00+00:00",
     "matched": [
       "binding affinity",
       "folding",
@@ -14,7 +14,68 @@
       "structure prediction"
     ],
     "first_seen": "2026-12-09T20:16:13.856337+00:00",
-    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+    "last_seen": "2026-12-10T22:11:57.151730+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.14467",
+    "title": "Training on sampled conformations brings learned Poisson-Boltzmann solvation to molecular dynamics",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.14467v1 Announce Type: new Abstract: Solving the Poisson-Boltzmann (PB) equation at every step of molecular dynamics is too costly, so implicit-solvent simulations typically use generalized Born (GB) approximations. Learned models predict PB energies of single structures, but dynamics depends on energy differences between conformations and on forces. Agreement on single structures is not enough: models trained on them were not closer to PB than GB in conformational energy differences on any of 14 test peptides and proteins. DynaPB instead anchors a learned correction on GB and train",
+    "published": "2026-12-10T05:00:00+00:00",
+    "matched": [
+      "boltz",
+      "molecular dynamics",
+      "peptide",
+      "protein",
+      "protein structure"
+    ],
+    "first_seen": "2026-12-10T22:11:57.151730+00:00",
+    "last_seen": "2026-12-10T22:11:57.151730+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.14017",
+    "title": "Conditional Walk-Jump Sampling: Predictor-Free Guidance for Antibody Design",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.14017v1 Announce Type: cross Abstract: Controllable generation in discrete sequence spaces remains a significant challenge, particularly when navigating sparse, high-dimensional manifolds without the computational overhead of external classifiers. While continuous diffusion models successfully employ predictor-free guidance to steer generation, adapting this steering mechanism to discrete, non-autoregressive frameworks presents distinct modeling challenges. We introduce Conditional Walk-Jump Sampling (cWJS), a method that adapts predictor-free guidance to the discrete domain by inco",
+    "published": "2026-12-10T05:00:00+00:00",
+    "matched": [
+      "antibody",
+      "antibody design",
+      "binder",
+      "sequence"
+    ],
+    "first_seen": "2026-12-10T22:11:57.151730+00:00",
+    "last_seen": "2026-12-10T22:11:57.151730+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772126v1?rss=1",
+    "title": "Borrowing Structure: Transplanting MSA-Encoded Structural Information in AlphaFold 3",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Can AlphaFold 3 fold one protein using the evolutionary history of another? We previously showed that AlphaFold 3 reads from a multiple sequence alignment (MSA) a description of structure rather than evolutionary history alone. Here we exploit this finding by transplanting the alignment of a structurally similar but sequentially dissimilar protein onto a target, identifying both the donor and the residue correspondence from the target's sequence alone. Across a cohort of 351 proteins released after AlphaFold 3's training cutoff, edit{346 of which found a donor,} transplantation raises the medi",
+    "published": "2026-12-10T00:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "protein",
+      "residue",
+      "sequence"
+    ],
+    "first_seen": "2026-12-10T22:11:57.151730+00:00",
+    "last_seen": "2026-12-10T22:11:57.151730+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772287v1?rss=1",
+    "title": "CHISEL: Constructing Homology-Informed Splits for Evaluation and Learning",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "We introduce CHISEL, a tool for splitting protein sequence databases into train, test, and validation sets at scale. CHISEL applies an independent set graph theoretic algorithm to unaligned sequences and ensures that no sequence pairs across the train, test and validation sets have statistically significant similarity between them using pairwise sequence similarity tools pHMMER, MMseqs2, BLASTp, and Smith-Waterman. Along with the software, we provide precomputed splits on two large databases, UniProtKB reference proteomes and BFD, which minimize information leakage between the train, test, and",
+    "published": "2026-12-10T00:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein language model",
+      "proteome",
+      "sequence"
+    ],
+    "first_seen": "2026-12-10T22:11:57.151730+00:00",
+    "last_seen": "2026-12-10T22:11:57.151730+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.12434",
@@ -75,7 +136,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-09T20:16:13.856337+00:00",
-    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+    "last_seen": "2026-12-10T22:11:57.151730+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771309v1?rss=1",
@@ -92,7 +153,7 @@
       "peptide"
     ],
     "first_seen": "2026-12-09T20:16:13.856337+00:00",
-    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+    "last_seen": "2026-12-10T22:11:57.151730+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771805v1?rss=1",
@@ -167,7 +228,7 @@
       "protein"
     ],
     "first_seen": "2026-12-09T20:16:13.856337+00:00",
-    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+    "last_seen": "2026-12-10T22:11:57.151730+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771650v1?rss=1",
@@ -183,7 +244,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-09T20:16:13.856337+00:00",
-    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+    "last_seen": "2026-12-10T22:11:57.151730+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771680v1?rss=1",
@@ -197,7 +258,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-09T20:16:13.856337+00:00",
-    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+    "last_seen": "2026-12-10T22:11:57.151730+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.08387",
@@ -302,7 +363,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-09T20:16:13.856337+00:00",
-    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+    "last_seen": "2026-12-10T22:11:57.151730+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.770990v1?rss=1",
@@ -317,7 +378,7 @@
       "residue"
     ],
     "first_seen": "2026-12-09T20:16:13.856337+00:00",
-    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+    "last_seen": "2026-12-10T22:11:57.151730+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/12/researchers-leverage-ai-protein-design-to-create-novel-rna-structures/",
@@ -330,7 +391,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-07T18:49:21.739360+00:00",
-    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+    "last_seen": "2026-12-10T22:11:57.151730+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.07777",
@@ -1996,7 +2057,7 @@
       "protein design"
     ],
     "first_seen": "2026-11-20T15:06:01.743168+00:00",
-    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+    "last_seen": "2026-12-10T22:11:57.151730+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2610.26829",
@@ -5165,7 +5226,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+    "last_seen": "2026-12-10T22:11:57.151730+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/06/custom-computing-for-the-next-generation-of-protein-design/",
@@ -5178,7 +5239,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+    "last_seen": "2026-12-10T22:11:57.151730+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/",
@@ -5191,7 +5252,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+    "last_seen": "2026-12-10T22:11:57.151730+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/02/gbp511-vaccine-clinical-trial-begins/",
@@ -5204,7 +5265,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+    "last_seen": "2026-12-10T22:11:57.151730+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
@@ -5218,7 +5279,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+    "last_seen": "2026-12-10T22:11:57.151730+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts/",
@@ -5233,7 +5294,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+    "last_seen": "2026-12-10T22:11:57.151730+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature/",
@@ -5246,7 +5307,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+    "last_seen": "2026-12-10T22:11:57.151730+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/10/delivering-protein-nanoparticle-vaccines-via-mrna/",
@@ -5259,7 +5320,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+    "last_seen": "2026-12-10T22:11:57.151730+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/08/creating-multi-protein-systems/",
@@ -5299,6 +5360,6 @@
       "protein language model"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-09T20:16:13.856337+00:00"
+    "last_seen": "2026-12-10T22:11:57.151730+00:00"
   }
 ]
