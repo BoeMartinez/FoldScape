@@ -1,5 +1,118 @@
 [
   {
+    "url": "https://arxiv.org/abs/2611.03963",
+    "title": "ProteoCraft: Protein Design as Proposal-Verification Search",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2611.03963v2 Announce Type: replace-cross Abstract: Protein-protein interactions underpin nearly all biological processes. Yet, designing proteins with desired interactions remains challenging due to the structural complexity governing molecular recognition. This study views protein design as a search optimization problem over a combinatorial sequence space under expensive structural evaluation. Toward this goal, we introduce a novel tree-based search framework, ProteoCraft, that employs approximate structural gradients from diffusion-based structure predictors as effective proposal poli",
+    "published": "2026-12-11T05:00:00+00:00",
+    "matched": [
+      "binder",
+      "folding",
+      "protein",
+      "protein design",
+      "rosetta",
+      "sequence"
+    ],
+    "first_seen": "2026-11-04T14:00:39.832518+00:00",
+    "last_seen": "2026-12-11T23:03:39.827868+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.16089",
+    "title": "Diagnosing and Correcting Structural Deficiencies in Protein Language Model-Based Mutation Stability Predictions",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.16089v1 Announce Type: new Abstract: Protein Language Models (pLMs) such as Evolutionary Scale Modeling-2 (ESM-2) have become widely used tools to predict how mutations affect protein stability ($\\Delta\\Delta G$). They are assumed to be uniformly accurate for all mutation types. This assumption is tested by diagnosing and correcting when and why ESM-2's stability predictions fail and what they do not account for. While stratifying prediction error, the structural and chemical framework reveals that charge-changing mutations cause significantly higher amounts of error compared to oth",
+    "published": "2026-12-11T05:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein language model",
+      "sequence"
+    ],
+    "first_seen": "2026-12-11T23:03:39.827868+00:00",
+    "last_seen": "2026-12-11T23:03:39.827868+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.17267",
+    "title": "Massively Parallel Simulation of Peptide Interactions",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.17267v1 Announce Type: new Abstract: Large-scale simulation datasets offer insight into the relationship between peptide sequence, conformation, and interaction. However, computational cost has largely limited existing all-atom peptide datasets to short, isolated chains. Here we introduce Replix, an implementation of replica exchange molecular dynamics that enables concurrent simulation of many distinct molecular systems on graphics processing units. Using Replix, we generate ReplixDB, a dataset of 277,886 all-atom implicit-solvent simulations of 233,179 systems, including 127,340 d",
+    "published": "2026-12-11T05:00:00+00:00",
+    "matched": [
+      "molecular dynamics",
+      "peptide",
+      "residue",
+      "sequence"
+    ],
+    "first_seen": "2026-12-11T23:03:39.827868+00:00",
+    "last_seen": "2026-12-11T23:03:39.827868+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2607.19452",
+    "title": "Markov state models revisited: Principles and algorithms for unbiased observables",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2607.19452v3 Announce Type: replace-cross Abstract: Markov state models (MSMs) use short segments of molecular dynamics trajectories to estimate long-timescale kinetics and transition mechanisms. Standard MSMs use a single transition matrix for all observables, which leads to biased dynamical estimates when the coarse-grained dynamics are not Markovian. We show how to obtain unbiased coarse-grained estimates in the limit of infinite, properly weighted data, by using two transition matrices matched to the equilibrium distribution and the source--sink stationary distribution. This framewor",
+    "published": "2026-12-11T05:00:00+00:00",
+    "matched": [
+      "molecular dynamics"
+    ],
+    "first_seen": "2026-12-11T23:03:39.827868+00:00",
+    "last_seen": "2026-12-11T23:03:39.827868+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772706v1?rss=1",
+    "title": "Structure-based prediction of kinase signalling across evolution",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Cellular signalling networks enable eukaryotic cells to process information and coordinate decisions. Central to these networks are protein kinases, enzymes that phosphorylate specific substrates to modulate their activity, localisation and interactions in response to stimuli. Mapping kinase-substrate interactions (KSIs) remains challenging because experimental characterisation is laborious. This has left most phosphosites without a known kinase. Existing predictors rely largely on experimentally derived position-specific scoring matrices, which assume positional independence within short moti",
+    "published": "2026-12-11T00:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "enzyme",
+      "peptide",
+      "protein",
+      "protein structure",
+      "sequence"
+    ],
+    "first_seen": "2026-12-11T23:03:39.827868+00:00",
+    "last_seen": "2026-12-11T23:03:39.827868+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772683v1?rss=1",
+    "title": "Convergent restructuring of the VSD-C-linker interface underlies gating polarity across CNBD channels",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Hyperpolarization-activated HCN channels and depolarization-activated EAG/ERG channels share the same overall architecture within the CNBD ion channel family, yet the structural features that determine their opposite gating polarity remain poorly understood. Here, we determined cryo-EM structures of wild-type sea urchin HCN (spHCN) and a polarity-flipped mutant that activates upon depolarization. In the mutant, the S4 helix adopts an activated-like downward conformation while the pore remains closed, indicating that S4 movement alone is insufficient to open the channel. Extension of the intrac",
+    "published": "2026-12-11T00:00:00+00:00",
+    "matched": [
+      "cryo-em structure"
+    ],
+    "first_seen": "2026-12-11T23:03:39.827868+00:00",
+    "last_seen": "2026-12-11T23:03:39.827868+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772811v1?rss=1",
+    "title": "Native mass spectrometry reveals conformational selectivity of a small molecule designed to target a folding intermediate of the cellular prion protein",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Targeting protein folding intermediates represents an emerging strategy to modulate protein homeostasis. The cellular prion protein (PrP) exemplifies a challenging therapeutic target, due to the lack of effective ligands for its native state. Recent studies have identified small molecules, including a compound named SM875, that selectively reduce PrP levels by intercepting a non-native conformer predicted by protein folding simulations. However, direct experimental evidence of complex formation and characterization of such an interaction at the structural level remains elusive. Here, native ma",
+    "published": "2026-12-11T00:00:00+00:00",
+    "matched": [
+      "folding",
+      "ligand",
+      "protein"
+    ],
+    "first_seen": "2026-12-11T23:03:39.827868+00:00",
+    "last_seen": "2026-12-11T23:03:39.827868+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772886v1?rss=1",
+    "title": "RNA Polymerase II and Bacterial RNA Polymerase Respond Differently to RNA Duplex Formation Within the RNA Exit Channel",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Nascent RNA can fold into duplex structures within the RNA exit channel of bacterial RNA polymerase (RNAP) and such structures alter transcription dynamics by modulating pausing and termination. Whether the exit channel itself affects duplex folding, and whether duplexes act on RNAPII and other RNAPs in the same way, remains unclear. Here, we report that RNA duplexes also can form within the eukaryotic RNAPII exit channel; how the channel affects their formation; how an exit channel duplex affects pausing; and how these mechanisms differ between bacterial and eukaryotic RNAPs. Using antisense ",
+    "published": "2026-12-11T00:00:00+00:00",
+    "matched": [
+      "folding"
+    ],
+    "first_seen": "2026-12-11T23:03:39.827868+00:00",
+    "last_seen": "2026-12-11T23:03:39.827868+00:00"
+  },
+  {
     "url": "https://arxiv.org/abs/2612.11813",
     "title": "Plausible Biomolecular Structure Prediction via Physics-informed Reinforcement Learning",
     "source": "arXiv q-bio.BM",
@@ -60,7 +173,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-10T22:11:57.151730+00:00",
-    "last_seen": "2026-12-10T22:11:57.151730+00:00"
+    "last_seen": "2026-12-11T23:03:39.827868+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772287v1?rss=1",
@@ -76,6 +189,20 @@
     ],
     "first_seen": "2026-12-10T22:11:57.151730+00:00",
     "last_seen": "2026-12-10T22:11:57.151730+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772459v1?rss=1",
+    "title": "Covalent Modification of Aspartic Acid K-Ras Mutants G12D and G13D Using Sulfamate-Acetamide Electrophiles",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Targeted covalent binding of acidic residues remains challenging because of their weak nucleophilicity and high abundance on protein surfaces. Here, we introduce sulfamate acetamides as electrophilic warheads for proximity-driven covalent targeting of oncogenic K-Ras mutants bearing aspartate substitutions. Installation of sulfamate acetamides onto the high-affinity K-RasG12D reversible inhibitor MRTX1133 enabled efficient covalent modification of Asp12 despite low intrinsic reactivity toward model aspartate and glutamate nucleophiles. We identified DR-2, a methyl-sulfamate derivative that com",
+    "published": "2026-12-10T00:00:00+00:00",
+    "matched": [
+      "binder",
+      "protein",
+      "residue"
+    ],
+    "first_seen": "2026-12-11T23:03:39.827868+00:00",
+    "last_seen": "2026-12-11T23:03:39.827868+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.12434",
@@ -228,7 +355,7 @@
       "protein"
     ],
     "first_seen": "2026-12-09T20:16:13.856337+00:00",
-    "last_seen": "2026-12-10T22:11:57.151730+00:00"
+    "last_seen": "2026-12-11T23:03:39.827868+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771650v1?rss=1",
@@ -391,7 +518,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-07T18:49:21.739360+00:00",
-    "last_seen": "2026-12-10T22:11:57.151730+00:00"
+    "last_seen": "2026-12-11T23:03:39.827868+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.07777",
@@ -2057,7 +2184,7 @@
       "protein design"
     ],
     "first_seen": "2026-11-20T15:06:01.743168+00:00",
-    "last_seen": "2026-12-10T22:11:57.151730+00:00"
+    "last_seen": "2026-12-11T23:03:39.827868+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2610.26829",
@@ -3555,23 +3682,6 @@
       "protein language model",
       "sequence",
       "structure prediction"
-    ],
-    "first_seen": "2026-11-04T14:00:39.832518+00:00",
-    "last_seen": "2026-11-04T14:00:39.832518+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.03963",
-    "title": "ProteoCraft: Protein Design as Proposal-Verification Search",
-    "source": "arXiv q-bio.BM",
-    "summary": "arXiv:2611.03963v1 Announce Type: cross Abstract: Protein-protein interactions underpin nearly all biological processes. Yet, designing proteins with desired interactions remains challenging due to the structural complexity governing molecular recognition. This study views protein design as a search optimization problem over a combinatorial sequence space under expensive structural evaluation. Toward this goal, we introduce a novel tree-based search framework, ProteoCraft, that employs approximate structural gradients from diffusion-based structure predictors as effective proposal policies to ",
-    "published": "2026-11-04T05:00:00+00:00",
-    "matched": [
-      "binder",
-      "folding",
-      "protein",
-      "protein design",
-      "rosetta",
-      "sequence"
     ],
     "first_seen": "2026-11-04T14:00:39.832518+00:00",
     "last_seen": "2026-11-04T14:00:39.832518+00:00"
@@ -5226,7 +5336,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-10T22:11:57.151730+00:00"
+    "last_seen": "2026-12-11T23:03:39.827868+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/06/custom-computing-for-the-next-generation-of-protein-design/",
@@ -5239,7 +5349,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-10T22:11:57.151730+00:00"
+    "last_seen": "2026-12-11T23:03:39.827868+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/",
@@ -5252,7 +5362,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-10T22:11:57.151730+00:00"
+    "last_seen": "2026-12-11T23:03:39.827868+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/02/gbp511-vaccine-clinical-trial-begins/",
@@ -5265,7 +5375,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-10T22:11:57.151730+00:00"
+    "last_seen": "2026-12-11T23:03:39.827868+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
@@ -5279,7 +5389,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-10T22:11:57.151730+00:00"
+    "last_seen": "2026-12-11T23:03:39.827868+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts/",
@@ -5294,7 +5404,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-10T22:11:57.151730+00:00"
+    "last_seen": "2026-12-11T23:03:39.827868+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature/",
@@ -5307,7 +5417,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-10T22:11:57.151730+00:00"
+    "last_seen": "2026-12-11T23:03:39.827868+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/10/delivering-protein-nanoparticle-vaccines-via-mrna/",
@@ -5320,7 +5430,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-10T22:11:57.151730+00:00"
+    "last_seen": "2026-12-11T23:03:39.827868+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/08/creating-multi-protein-systems/",
@@ -5360,6 +5470,6 @@
       "protein language model"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-10T22:11:57.151730+00:00"
+    "last_seen": "2026-12-11T23:03:39.827868+00:00"
   }
 ]
