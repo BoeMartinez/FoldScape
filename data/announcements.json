@@ -1,5 +1,22 @@
 [
   {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1?rss=1",
+    "title": "Steering protein language models at single-residue resolution accelerates low-N protein engineering",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "The central challenge in protein engineering is navigating the immense space of possible amino acid sequences to identify rare, function-improving variants. While deep learning has accelerated this search, adapting foundation models to predict beneficial mutations for specific engineering campaigns remains difficult, as models tend to either overfit to existing data or average out site-specific information when regressing against mean-pooled sequence representations. Here, we avoid both failure modes via a novel, regularized dynamic-margin ranking objective that is particularly effective under",
+    "published": "2026-12-12T00:00:00+00:00",
+    "matched": [
+      "amino acid",
+      "protein",
+      "protein engineering",
+      "protein language model",
+      "residue",
+      "sequence"
+    ],
+    "first_seen": "2026-12-12T21:48:55.972137+00:00",
+    "last_seen": "2026-12-12T21:48:55.972137+00:00"
+  },
+  {
     "url": "https://arxiv.org/abs/2611.03963",
     "title": "ProteoCraft: Protein Design as Proposal-Verification Search",
     "source": "arXiv q-bio.BM",
@@ -72,7 +89,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-11T23:03:39.827868+00:00",
-    "last_seen": "2026-12-11T23:03:39.827868+00:00"
+    "last_seen": "2026-12-12T21:48:55.972137+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772683v1?rss=1",
@@ -84,7 +101,7 @@
       "cryo-em structure"
     ],
     "first_seen": "2026-12-11T23:03:39.827868+00:00",
-    "last_seen": "2026-12-11T23:03:39.827868+00:00"
+    "last_seen": "2026-12-12T21:48:55.972137+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772811v1?rss=1",
@@ -98,7 +115,7 @@
       "protein"
     ],
     "first_seen": "2026-12-11T23:03:39.827868+00:00",
-    "last_seen": "2026-12-11T23:03:39.827868+00:00"
+    "last_seen": "2026-12-12T21:48:55.972137+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772886v1?rss=1",
@@ -110,7 +127,23 @@
       "folding"
     ],
     "first_seen": "2026-12-11T23:03:39.827868+00:00",
-    "last_seen": "2026-12-11T23:03:39.827868+00:00"
+    "last_seen": "2026-12-12T21:48:55.972137+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.771118v1?rss=1",
+    "title": "Interface mimicry enables proteome-scale interaction discovery and modeling beyond coevolution",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Protein-protein interactions (PPIs) are governed by geometric and physicochemical complementarity at binding interfaces. Although PPI modeling has advanced significantly in recent years, it remains challenging when protein partners lack coevolutionary signals in their sequences. We reason that this limitation can be addressed by a complementary approach that leverages recurring local geometric and physicochemical patterns at the surface level. Here, we apply MaSIF-mimicry, a previously introduced framework for identifying interface mimicry, to discover PPIs at proteome-scale. Evidence from our",
+    "published": "2026-12-11T00:00:00+00:00",
+    "matched": [
+      "binder",
+      "folding",
+      "protein",
+      "proteome",
+      "sequence"
+    ],
+    "first_seen": "2026-12-12T21:48:55.972137+00:00",
+    "last_seen": "2026-12-12T21:48:55.972137+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.11813",
@@ -173,7 +206,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-10T22:11:57.151730+00:00",
-    "last_seen": "2026-12-11T23:03:39.827868+00:00"
+    "last_seen": "2026-12-12T21:48:55.972137+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772287v1?rss=1",
@@ -202,7 +235,7 @@
       "residue"
     ],
     "first_seen": "2026-12-11T23:03:39.827868+00:00",
-    "last_seen": "2026-12-11T23:03:39.827868+00:00"
+    "last_seen": "2026-12-12T21:48:55.972137+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.12434",
@@ -518,7 +551,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-07T18:49:21.739360+00:00",
-    "last_seen": "2026-12-11T23:03:39.827868+00:00"
+    "last_seen": "2026-12-12T21:48:55.972137+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.07777",
@@ -2184,7 +2217,7 @@
       "protein design"
     ],
     "first_seen": "2026-11-20T15:06:01.743168+00:00",
-    "last_seen": "2026-12-11T23:03:39.827868+00:00"
+    "last_seen": "2026-12-12T21:48:55.972137+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2610.26829",
@@ -5336,7 +5369,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-11T23:03:39.827868+00:00"
+    "last_seen": "2026-12-12T21:48:55.972137+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/06/custom-computing-for-the-next-generation-of-protein-design/",
@@ -5349,7 +5382,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-11T23:03:39.827868+00:00"
+    "last_seen": "2026-12-12T21:48:55.972137+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/",
@@ -5362,7 +5395,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-11T23:03:39.827868+00:00"
+    "last_seen": "2026-12-12T21:48:55.972137+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/02/gbp511-vaccine-clinical-trial-begins/",
@@ -5375,7 +5408,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-11T23:03:39.827868+00:00"
+    "last_seen": "2026-12-12T21:48:55.972137+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
@@ -5389,7 +5422,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-11T23:03:39.827868+00:00"
+    "last_seen": "2026-12-12T21:48:55.972137+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts/",
@@ -5404,7 +5437,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-11T23:03:39.827868+00:00"
+    "last_seen": "2026-12-12T21:48:55.972137+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature/",
@@ -5417,7 +5450,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-11T23:03:39.827868+00:00"
+    "last_seen": "2026-12-12T21:48:55.972137+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/10/delivering-protein-nanoparticle-vaccines-via-mrna/",
@@ -5430,7 +5463,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-11T23:03:39.827868+00:00"
+    "last_seen": "2026-12-12T21:48:55.972137+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/08/creating-multi-protein-systems/",
@@ -5470,6 +5503,6 @@
       "protein language model"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-11T23:03:39.827868+00:00"
+    "last_seen": "2026-12-12T21:48:55.972137+00:00"
   }
 ]
