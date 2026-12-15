@@ -1,16 +1,115 @@
 [
   {
+    "url": "https://arxiv.org/abs/2612.17382",
+    "title": "A Multi-Axis Out-of-Distribution Benchmark for Protein Understanding Tasks",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.17382v1 Announce Type: new Abstract: Protein representation learning has advanced rapidly, driven by large-scale language models and structure encoders. However, most existing benchmarks evaluate models under independent and identically distributed (IID) settings or rely on a single out-of-distribution (OOD) axis, such as sequence identity. In real-world applications, test proteins frequently diverge from the training distribution along multiple biological dimensions---sequence, structure and function---yet current benchmarks do not systematically measure model robustness under thes",
+    "published": "2026-12-14T05:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein language model",
+      "sequence"
+    ],
+    "first_seen": "2026-12-15T00:59:59.701578+00:00",
+    "last_seen": "2026-12-15T00:59:59.701578+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.18790",
+    "title": "Molly.jl: flexible, fast and differentiable molecular simulation",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.18790v1 Announce Type: new Abstract: Molecular dynamics (MD) is a computational technique to explore the movement and interaction of atoms, from noble gases to biological macromolecules. Molly.jl is a pure Julia package for MD. It implements many features used for MD simulations, particularly those of biomolecules, and shows performance competitive with mature alternatives across a variety of backends. What sets it apart is its flexibility, with users able to combine components and define performant new ones in a high-level language. It is differentiable, meaning that it can be used",
+    "published": "2026-12-14T05:00:00+00:00",
+    "matched": [
+      "molecular dynamics"
+    ],
+    "first_seen": "2026-12-15T00:59:59.701578+00:00",
+    "last_seen": "2026-12-15T00:59:59.701578+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2606.27942",
+    "title": "Towards coevolution-aware ancestral sequence reconstruction",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2606.27942v2 Announce Type: replace Abstract: Ancestral sequence reconstruction (ASR) is a powerful approach for studying molecular evolution and the emergence of protein function. Yet most ASR methods assume that sites evolve independently, neglecting the epistatic constraints that shape protein structure, stability, and function. This simplification affects both ancestral inference and its evaluation: maximum-a-posteriori reconstructions may over-concentrate probability into a single over-idealized sequence, whereas independent posterior sampling can generate implausible or poorly func",
+    "published": "2026-12-14T05:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein structure",
+      "residue",
+      "sequence"
+    ],
+    "first_seen": "2026-12-15T00:59:59.701578+00:00",
+    "last_seen": "2026-12-15T00:59:59.701578+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773404v1?rss=1",
+    "title": "Interpretable determinants of protein thermostability in protein design and foundation models",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Protein thermostability is determined by favourable and unfavourable structural and sequence interactions. Protein machine-learning models have demonstrably learned these thermostabilizing interactions, as they can generate stable proteins. Such interactions may be superimposed with other, unrelated protein concepts within the latent representations of these models and are hard to directly interpret. In this work, we show that protein design and foundation model latent representations are predictive of thermophilic adaptation. Sparse Autoencoders trained on these latent representations discove",
+    "published": "2026-12-14T00:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein design",
+      "protein structure",
+      "residue",
+      "sequence"
+    ],
+    "first_seen": "2026-12-15T00:59:59.701578+00:00",
+    "last_seen": "2026-12-15T00:59:59.701578+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.771351v1?rss=1",
+    "title": "Evidential Graph Neural Networks for Explainable and Uncertainty-Aware Thermostability Prediction",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Predicting how mutations change protein stability is central to protein engineering and variant interpretation. Recent deep-learning predictors achieve high accuracy using pretrained embeddings, yet most neither quantify confidence nor explain which physical interactions drive predictions. We present GUESSER, an evidential graph neural network predicting stability changes and uncertainty for single and double mutations from explicit physicochemical and energetic descriptors of local protein structure. Across benchmarks, GUESSER approaches pretrained single-mutant predictors while matching doub",
+    "published": "2026-12-14T00:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein engineering",
+      "protein structure"
+    ],
+    "first_seen": "2026-12-15T00:59:59.701578+00:00",
+    "last_seen": "2026-12-15T00:59:59.701578+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773296v1?rss=1",
+    "title": "Structural basis of a two-enzyme handoff during completion of target-primed reverse transcription",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Genome insertion by non-LTR retrotransposons requires conversion of an RNA-templated first-strand intermediate into a completed double-stranded DNA insertion while preserving the partially integrated product, but how this transition is achieved has remained unresolved. Here, using the R2 retrotransposon, we capture the structural pathway that completes TPRT and reveal an asymmetric two-enzyme handoff. Cryo-EM structures show that the initiating R2 enzyme remains anchored to the first-strand cDNA, while remodeling of the bound 3' UTR RNA exposes a surface that recruits a second R2 enzyme to the",
+    "published": "2026-12-14T00:00:00+00:00",
+    "matched": [
+      "catalytic",
+      "cryo-em structure",
+      "enzyme"
+    ],
+    "first_seen": "2026-12-15T00:59:59.701578+00:00",
+    "last_seen": "2026-12-15T00:59:59.701578+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773164v1?rss=1",
+    "title": "The emergence of procollagen-specific molecular chaperone HSP47 during animal evolution",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Heat-shock protein 47 (HSP47), encoded by SERPINH1, is an endoplasmic reticulum (ER)-resident procollagen-specific molecular chaperone belonging to the serine protease inhibitor (serpin) superfamily. It plays an essential role in collagen biosynthesis in mammals by stabilizing triple-helical folding intermediates of procollagen otherwise unstable at the body temperature. Although collagens are extracellular matrix proteins widely distributed across Metazoa, the evolutionary origin of HSP47 is still debated. In this study, we investigated the evolutionary origin of HSP47 by examining the collag",
+    "published": "2026-12-14T00:00:00+00:00",
+    "matched": [
+      "folding",
+      "protein",
+      "sequence"
+    ],
+    "first_seen": "2026-12-15T00:59:59.701578+00:00",
+    "last_seen": "2026-12-15T00:59:59.701578+00:00"
+  },
+  {
     "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
-    "title": "Statement on this week’s Blacklight findings",
+    "title": "Statement on Blacklight findings",
     "source": "UW Institute for Protein Design",
-    "summary": "I am very concerned about the data abnormalities found in one of our papers in&#160; electron microscopy particle size distributions and confocal imaging fluorescence intensity data. We are currently investigating these matters thoroughly and will provide a detailed report on how these errors arose when this assessment is complete. Data quality and accuracy are critical [&#8230;] The post Statement on this week’s Blacklight findings first appeared on Institute for Protein Design .",
+    "summary": "December 12, 2026: I am very concerned about the data abnormalities found in one of our papers in electron microscopy particle size distributions and confocal imaging fluorescence intensity data. We are currently investigating these matters thoroughly and will provide a detailed report on how these errors arose when this assessment is complete. Data quality and [&#8230;] The post Statement on Blacklight findings first appeared on Institute for Protein Design .",
     "published": "2026-12-12T22:40:50+00:00",
     "matched": [
       "protein",
       "protein design"
     ],
     "first_seen": "2026-12-13T21:06:13.009193+00:00",
-    "last_seen": "2026-12-13T21:06:13.009193+00:00"
+    "last_seen": "2026-12-15T00:59:59.701578+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1?rss=1",
@@ -39,7 +138,7 @@
       "cryo-em structure"
     ],
     "first_seen": "2026-12-13T21:06:13.009193+00:00",
-    "last_seen": "2026-12-13T21:06:13.009193+00:00"
+    "last_seen": "2026-12-15T00:59:59.701578+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2611.03963",
@@ -126,7 +225,7 @@
       "cryo-em structure"
     ],
     "first_seen": "2026-12-11T23:03:39.827868+00:00",
-    "last_seen": "2026-12-13T21:06:13.009193+00:00"
+    "last_seen": "2026-12-15T00:59:59.701578+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772811v1?rss=1",
@@ -140,7 +239,7 @@
       "protein"
     ],
     "first_seen": "2026-12-11T23:03:39.827868+00:00",
-    "last_seen": "2026-12-13T21:06:13.009193+00:00"
+    "last_seen": "2026-12-15T00:59:59.701578+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772886v1?rss=1",
@@ -152,7 +251,7 @@
       "folding"
     ],
     "first_seen": "2026-12-11T23:03:39.827868+00:00",
-    "last_seen": "2026-12-13T21:06:13.009193+00:00"
+    "last_seen": "2026-12-15T00:59:59.701578+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.771118v1?rss=1",
@@ -260,7 +359,7 @@
       "residue"
     ],
     "first_seen": "2026-12-11T23:03:39.827868+00:00",
-    "last_seen": "2026-12-13T21:06:13.009193+00:00"
+    "last_seen": "2026-12-15T00:59:59.701578+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.12434",
@@ -576,7 +675,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-07T18:49:21.739360+00:00",
-    "last_seen": "2026-12-13T21:06:13.009193+00:00"
+    "last_seen": "2026-12-15T00:59:59.701578+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.07777",
@@ -2242,7 +2341,7 @@
       "protein design"
     ],
     "first_seen": "2026-11-20T15:06:01.743168+00:00",
-    "last_seen": "2026-12-13T21:06:13.009193+00:00"
+    "last_seen": "2026-12-15T00:59:59.701578+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2610.26829",
@@ -5394,7 +5493,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-13T21:06:13.009193+00:00"
+    "last_seen": "2026-12-15T00:59:59.701578+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/06/custom-computing-for-the-next-generation-of-protein-design/",
@@ -5407,7 +5506,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-13T21:06:13.009193+00:00"
+    "last_seen": "2026-12-15T00:59:59.701578+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/",
@@ -5420,7 +5519,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-13T21:06:13.009193+00:00"
+    "last_seen": "2026-12-15T00:59:59.701578+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/02/gbp511-vaccine-clinical-trial-begins/",
@@ -5433,7 +5532,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-13T21:06:13.009193+00:00"
+    "last_seen": "2026-12-15T00:59:59.701578+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
@@ -5447,7 +5546,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-13T21:06:13.009193+00:00"
+    "last_seen": "2026-12-15T00:59:59.701578+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts/",
@@ -5462,7 +5561,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-13T21:06:13.009193+00:00"
+    "last_seen": "2026-12-15T00:59:59.701578+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature/",
@@ -5475,7 +5574,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-13T21:06:13.009193+00:00"
+    "last_seen": "2026-12-15T00:59:59.701578+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/10/delivering-protein-nanoparticle-vaccines-via-mrna/",
@@ -5528,6 +5627,6 @@
       "protein language model"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-13T21:06:13.009193+00:00"
+    "last_seen": "2026-12-15T00:59:59.701578+00:00"
   }
 ]
