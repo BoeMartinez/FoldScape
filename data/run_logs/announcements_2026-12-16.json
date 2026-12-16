@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-16T02:04:01.515600+00:00",
+  "timestamp": "2026-12-16T16:54:00.428348+00:00",
   "source": "announcements",
   "feeds": {
     "bioRxiv Bioinformatics": {
       "entries": 30,
-      "kept": 5
+      "kept": 7
     },
     "bioRxiv Biochemistry": {
       "entries": 30,
-      "kept": 7
+      "kept": 9
     },
     "Hugging Face Blog": {
-      "entries": 939,
+      "entries": 941,
       "kept": 1
     },
     "Google AI Blog": {
@@ -23,12 +23,12 @@
       "kept": 10
     },
     "arXiv q-bio.BM": {
-      "entries": 9,
-      "kept": 4
+      "entries": 4,
+      "kept": 2
     }
   },
-  "relevant_this_run": 27,
-  "new": 12,
-  "total_after": 390,
+  "relevant_this_run": 29,
+  "new": 10,
+  "total_after": 400,
   "failed_feeds": {}
 }

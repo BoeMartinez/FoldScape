@@ -1,5 +1,128 @@
 [
   {
+    "url": "https://arxiv.org/abs/2612.23719",
+    "title": "Free-Energy-Inspired Tokenization of Antibody-Antigen Complexes",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.23719v1 Announce Type: new Abstract: Discrete structural representations provide a crucial foundation for applying modern machine learning frameworks, including language modeling and large multimodal models to protein structures and their integration with sequences and functional annotations. Despite the central role of antibodies in therapeutic development, effective tokenization of antibody-antigen complex structures remains a challenging problem. In particular, accurately capturing binding sites is difficult due to their high sensitivity to local geometric and energetic perturbat",
+    "published": "2026-12-16T05:00:00+00:00",
+    "matched": [
+      "antibody",
+      "folding",
+      "protein",
+      "protein structure",
+      "rosetta",
+      "sequence"
+    ],
+    "first_seen": "2026-12-16T16:53:55.669001+00:00",
+    "last_seen": "2026-12-16T16:53:55.669001+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.23929",
+    "title": "EPIC: Epitope-Paratope Interleaved Contact Learning for Antibody-Antigen Interface Prediction",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.23929v1 Announce Type: cross Abstract: Predicting antibody-antigen interfaces directly from sequence is challenging because residue-residue contacts are sparse, the interface depends on the specific antibody-antigen pair, and predictions must remain consistent between residue-pair contacts and residue-level binding sites. We present EPIC, a geometry-aware multi-task framework for predicting antibody-antigen contacts, paratopes, and epitopes from sequence inputs. EPIC combines pretrained protein language model representations with sequence-derived geometry obtained from predicted mon",
+    "published": "2026-12-16T05:00:00+00:00",
+    "matched": [
+      "antibody",
+      "epitope",
+      "protein",
+      "protein language model",
+      "residue",
+      "sequence"
+    ],
+    "first_seen": "2026-12-16T16:53:55.669001+00:00",
+    "last_seen": "2026-12-16T16:53:55.669001+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774151v1?rss=1",
+    "title": "Pooling and layer choice in protein language models: a case study on homology",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Protein language models represent a protein sequence as an ordered set of vectors, one per amino acid. To compare proteins, these sets are often aggregated into a single vector, which is easier to use but may discard useful information. We compare aggregation methods that progressively retain more information: a pooled vector, a few representative vectors, an unordered distribution of the embeddings, and the complete set compared by alignment (dynamic time warping, DTW). We evaluated these methods using the last layer of ESM-2, ProtT5 and ESM C 600M, which is the usual choice, and each of the ",
+    "published": "2026-12-16T00:00:00+00:00",
+    "matched": [
+      "amino acid",
+      "protein",
+      "protein language model",
+      "proteome",
+      "sequence"
+    ],
+    "first_seen": "2026-12-16T16:53:55.669001+00:00",
+    "last_seen": "2026-12-16T16:53:55.669001+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773835v1?rss=1",
+    "title": "AbI: an agentic framework for therapeutic antibody optimisation",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Therapeutic antibody development is inherently a multi-objective optimisation problem, requiring candidate antibodies to satisfy a range of developability requirements while preserving target binding. Although computational tools exist to assess many of these properties individually, combining their outputs and identifying sequence changes that improve developability without compromising function remains largely expert-driven. Here we present AbI, an agentic framework that can coordinate the Oxford Protein Informatics Group's antibody tools through a natural-language interface. AbI operates a ",
+    "published": "2026-12-16T00:00:00+00:00",
+    "matched": [
+      "antibody",
+      "antibody design",
+      "binder",
+      "binding affinity",
+      "protein",
+      "sequence"
+    ],
+    "first_seen": "2026-12-16T16:53:55.669001+00:00",
+    "last_seen": "2026-12-16T16:53:55.669001+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773857v1?rss=1",
+    "title": "Protein language models do not share a universal latent space geometry",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Protein language models (PLMs) embed proteins as points in high-dimensional latent spaces that serve as input to many protein prediction tasks. However, whether PLMs trained on sequence, structure or both converge on a common representation of proteins is unknown. Here, we compare eleven latent spaces from five PLM families across six hominoid proteomes. Contrary to what is reported for large language models, we find that PLMs do not converge as model size increases: each pLM family organises proteins in its own geometry, sharing little beyond a global direction that separates structured from ",
+    "published": "2026-12-16T00:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein language model",
+      "proteome",
+      "sequence"
+    ],
+    "first_seen": "2026-12-16T16:53:55.669001+00:00",
+    "last_seen": "2026-12-16T16:53:55.669001+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774162v1?rss=1",
+    "title": "E3 ubiquitin ligase CHIP governs triage of non-native proteins by hampering Hsp70-substrate binding and folding",
+    "source": "bioRxiv Biochemistry",
+    "summary": "E3 ubiquitin ligase CHIP (Carboxy-terminus of Hsc70 interacting protein) is a co-chaperone of Hsp70, a major human cytosolic chaperone. CHIP binds directly to Hsp70 and ubiquitylates chaperone's substrates, non-native proteins, targeting them to proteasomal degradation. As such, CHIP plays a key role in promoting degradation of non-native proteins over their Hsp70-mediated folding, a regulatory process termed \"protein triage\". However, the molecular details underlying the CHIP-Hsp70 mediated triage are not fully understood. Here, using FLIM-FRET imaging, and real-time biolayer interferometry t",
+    "published": "2026-12-16T00:00:00+00:00",
+    "matched": [
+      "folding",
+      "protein"
+    ],
+    "first_seen": "2026-12-16T16:53:55.669001+00:00",
+    "last_seen": "2026-12-16T16:53:55.669001+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774170v1?rss=1",
+    "title": "A Novel Polyurethane Plastic Specific Anchor Peptide Developed through Phage Display and Optimized with Site Saturation Mutagenesis",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Nanoparticles smaller than 1 micrometer are currently very difficult to detect in environmental samples. Efforts to develop nanoparticle detection assays are hampered by a lack of plastic-specific peptides. Several anchor peptides are known to bind certain target plastics but tend to bind multiple materials. We have used a phage display strategy optimized for plastic specificity to identify a polyurethane (PU)-binding 12-mer peptide termed PUBP, whose PU-binding is validated by fusing it to the fluorescent protein EGFP and measuring binding on a PU film. While most proteins bind naked polystyr",
+    "published": "2026-12-16T00:00:00+00:00",
+    "matched": [
+      "molecular dynamics",
+      "peptide",
+      "protein",
+      "residue"
+    ],
+    "first_seen": "2026-12-16T16:53:55.669001+00:00",
+    "last_seen": "2026-12-16T16:53:55.669001+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773910v1?rss=1",
+    "title": "Cations modify interactions between the glycosaminoglycans hyaluronic acid, chondroitin and dermatan sulfate, and fibroblast growth factors",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Cations are known to bind heparin and heparan sulfate, two structurally-related members of the glycosaminoglycan (GAG) family of polysaccharides, and to modify their conformation and molecular dynamics. This is evident from manifold spectroscopic and other physico-chemical studies, and in some instances results in an altered cell signalling capacity. We have investigated the binding of some common physiological cations, Na+, K+, Ca2+, Mg2+, Cu2+, Zn2+, to other members of the GAG polysaccharide family, hyaluronate (HA), chondroitin sulfate (CS) and dermatan sulfate (DS), to determine whether t",
+    "published": "2026-12-16T00:00:00+00:00",
+    "matched": [
+      "molecular dynamics",
+      "protein"
+    ],
+    "first_seen": "2026-12-16T16:53:55.669001+00:00",
+    "last_seen": "2026-12-16T16:53:55.669001+00:00"
+  },
+  {
     "url": "https://arxiv.org/abs/2612.19115",
     "title": "DLAMP: Dual-Length Transformer-VAE and Latent Diffusion for Multi-Objective Antimicrobial Peptide Design",
     "source": "arXiv q-bio.BM",
@@ -73,7 +196,7 @@
       "protein structure"
     ],
     "first_seen": "2026-12-16T02:03:56.352086+00:00",
-    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+    "last_seen": "2026-12-16T16:53:55.669001+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772544v1?rss=1",
@@ -89,7 +212,7 @@
       "structure prediction"
     ],
     "first_seen": "2026-12-16T02:03:56.352086+00:00",
-    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+    "last_seen": "2026-12-16T16:53:55.669001+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773776v1?rss=1",
@@ -104,7 +227,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-16T02:03:56.352086+00:00",
-    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+    "last_seen": "2026-12-16T16:53:55.669001+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773568v1?rss=1",
@@ -132,7 +255,7 @@
       "residue"
     ],
     "first_seen": "2026-12-16T02:03:56.352086+00:00",
-    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+    "last_seen": "2026-12-16T16:53:55.669001+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773604v1?rss=1",
@@ -145,7 +268,35 @@
       "residue"
     ],
     "first_seen": "2026-12-16T02:03:56.352086+00:00",
-    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+    "last_seen": "2026-12-16T16:53:55.669001+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773932v1?rss=1",
+    "title": "Fast and Accurate Peptidome-Wide Prediction of TCR Cross-Reactive HLA-Presented Peptides with SCoPETCR",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "T cell receptor (TCR) cross-reactivity presents a major safety challenge for engineered immunotherapies, yet identifying potential off-target peptides remains difficult. Here, we introduce SCoPETCR (Structure-Based Classifier of TCR Peptide Epitopes), a framework integrating peptide backbone conformation and sequence similarity to prioritise cross-reactive candidates across the HLA-A*02:01-restricted human peptide repertoire. We mapped 180,644 predicted 9-mer pHLA complexes into conformational clusters, which SCoPETCR uses to identify and rank potential cross-reactive candidates based on confo",
+    "published": "2026-12-15T00:00:00+00:00",
+    "matched": [
+      "binder",
+      "epitope",
+      "peptide",
+      "sequence"
+    ],
+    "first_seen": "2026-12-16T16:53:55.669001+00:00",
+    "last_seen": "2026-12-16T16:53:55.669001+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773862v1?rss=1",
+    "title": "Computational insights into the interaction of TMCD and a related oligomer with estrogen receptor alpha (ERα)",
+    "source": "bioRxiv Biochemistry",
+    "summary": "In recent years, the demand for safe plastic products is constantly growing, as researchers and regulatory agencies examine the chemicals that can leach from everyday products and threaten consumer health. For example, Bisphenol A (BPA), a widely used industrial chemical, is known to be an endocrine-disrupting agent, and this has motivated the development of BPA-free alternatives. One of them is Eastman's Tritan copolyester, whose monomers have been reported to lack estrogenic activity. However, it remains unclear whether this reflects an intrinsic inability to bind to hormone receptors or a f",
+    "published": "2026-12-15T00:00:00+00:00",
+    "matched": [
+      "ligand",
+      "molecular dynamics"
+    ],
+    "first_seen": "2026-12-16T16:53:55.669001+00:00",
+    "last_seen": "2026-12-16T16:53:55.669001+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.17382",
@@ -230,7 +381,7 @@
       "enzyme"
     ],
     "first_seen": "2026-12-15T00:59:59.701578+00:00",
-    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+    "last_seen": "2026-12-16T16:53:55.669001+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773164v1?rss=1",
@@ -244,7 +395,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-15T00:59:59.701578+00:00",
-    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+    "last_seen": "2026-12-16T16:53:55.669001+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.771872v1?rss=1",
@@ -275,7 +426,7 @@
       "protein"
     ],
     "first_seen": "2026-12-16T02:03:56.352086+00:00",
-    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+    "last_seen": "2026-12-16T16:53:55.669001+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
@@ -288,7 +439,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-13T21:06:13.009193+00:00",
-    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+    "last_seen": "2026-12-16T16:53:55.669001+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1?rss=1",
@@ -854,7 +1005,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-07T18:49:21.739360+00:00",
-    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+    "last_seen": "2026-12-16T16:53:55.669001+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.07777",
@@ -2520,7 +2671,7 @@
       "protein design"
     ],
     "first_seen": "2026-11-20T15:06:01.743168+00:00",
-    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+    "last_seen": "2026-12-16T16:53:55.669001+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2610.26829",
@@ -5672,7 +5823,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+    "last_seen": "2026-12-16T16:53:55.669001+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/06/custom-computing-for-the-next-generation-of-protein-design/",
@@ -5685,7 +5836,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+    "last_seen": "2026-12-16T16:53:55.669001+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/",
@@ -5698,7 +5849,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+    "last_seen": "2026-12-16T16:53:55.669001+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/02/gbp511-vaccine-clinical-trial-begins/",
@@ -5711,7 +5862,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+    "last_seen": "2026-12-16T16:53:55.669001+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
@@ -5725,7 +5876,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+    "last_seen": "2026-12-16T16:53:55.669001+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts/",
@@ -5740,7 +5891,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+    "last_seen": "2026-12-16T16:53:55.669001+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature/",
@@ -5753,7 +5904,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+    "last_seen": "2026-12-16T16:53:55.669001+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/10/delivering-protein-nanoparticle-vaccines-via-mrna/",
@@ -5806,6 +5957,6 @@
       "protein language model"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+    "last_seen": "2026-12-16T16:53:55.669001+00:00"
   }
 ]
