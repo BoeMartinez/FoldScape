@@ -1,5 +1,153 @@
 [
   {
+    "url": "https://arxiv.org/abs/2612.19115",
+    "title": "DLAMP: Dual-Length Transformer-VAE and Latent Diffusion for Multi-Objective Antimicrobial Peptide Design",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.19115v1 Announce Type: new Abstract: Antimicrobial peptide design requires balancing goals such as activity, potency, toxicity-related properties and sequence diversity. Earlier computational work looked at methods like autoencoders, protein language models, diffusion-based generation and property-guided peptide optimization. This work combines those ideas in a framework that uses generation branches for different peptide lengths and ranks the resulting candidates according to several predicted properties. Peptides of 5-40 amino acids and 41-60 amino acids are handled separately. Ca",
+    "published": "2026-12-15T05:00:00+00:00",
+    "matched": [
+      "amino acid",
+      "peptide",
+      "peptide design",
+      "protein",
+      "protein language model",
+      "sequence"
+    ],
+    "first_seen": "2026-12-16T02:03:56.352086+00:00",
+    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.21346",
+    "title": "Benchmarking large language models for antibody binding prediction with BaGround",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.21346v1 Announce Type: new Abstract: Antibody discovery outpaces lab testing, making computational screening essential. To test whether general-purpose large language models (LLMs) can predict antibody-antigen binding from sequence alone, BaGround benchmarks 12 frontier LLMs against protein folding models (PFMs) across 136 targets spanning patents, literature retests, and blinded screens. On patent tasks, 11 LLMs performed near chance or abstained, while Claude Fable 5.2 outperformed all six PFMs in binder-decoy pairs (91.9% versus 69.8% for IntelliFold v2) and 1-in-50 selection (42",
+    "published": "2026-12-15T05:00:00+00:00",
+    "matched": [
+      "antibody",
+      "binder",
+      "epitope",
+      "folding",
+      "protein",
+      "sequence"
+    ],
+    "first_seen": "2026-12-16T02:03:56.352086+00:00",
+    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.22072",
+    "title": "Boltzmann Is All You Need",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.22072v1 Announce Type: new Abstract: Boltzmann defined entropy as the logarithm of physical microstates (1877), Shannon derived the same form for message uncertainty (1948), and Jaynes proved that maximizing Shannon entropy at fixed mean energy yields the Boltzmann distribution (1957). Deep learning implements this convergence: softmax attention is the Boltzmann distribution, and sequence negative log-probability has the form of a free energy. Here we apply computational thermodynamics, where statistical mechanics provides the framework and neural networks estimate its parameters. P",
+    "published": "2026-12-15T05:00:00+00:00",
+    "matched": [
+      "boltz",
+      "protein",
+      "sequence"
+    ],
+    "first_seen": "2026-12-16T02:03:56.352086+00:00",
+    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.22248",
+    "title": "Design of new chemical entities targeting both native and H275Y mutant influenza A virus by deep reinforcement learning",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.22248v1 Announce Type: new Abstract: Influenza virus remains a major public health challenge due to its high morbidity and mortality and seasonal surge. Although antiviral drugs against the influenza virus are widely used as a first-line defense, the virus undergoes rapid genetic changes, resulting in the emergence of drug-resistant strains. Thus, new antiviral drugs that can outwit resistant strains are of significant importance. Herein, we used deep reinforcement learning (RL) algorithm to design new chemical entities (NCEs) that are able to bind to the native and H275Y mutant (os",
+    "published": "2026-12-15T05:00:00+00:00",
+    "matched": [
+      "binding affinity",
+      "molecular dynamics"
+    ],
+    "first_seen": "2026-12-16T02:03:56.352086+00:00",
+    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772578v1?rss=1",
+    "title": "Atom-level attribution of protein mutation scores for folding and binding",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Predicting how amino acid substitutions change folding or binding free energy helps identify protein variants with greater stability or higher affinity. A central challenge is learning how substitutions alter local atomic interactions. We developed NecTo to address this challenge by recovering masked amino acid identities from protein structures. For each candidate amino acid, the model learns a site self-energy and a contribution from each visible heavy atom within 10 angstroms. On a fixed wild-type structure, local and cross-partner score differences rank folding and binding effects, respect",
+    "published": "2026-12-15T00:00:00+00:00",
+    "matched": [
+      "amino acid",
+      "folding",
+      "protein",
+      "protein structure"
+    ],
+    "first_seen": "2026-12-16T02:03:56.352086+00:00",
+    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772544v1?rss=1",
+    "title": "HemoPImod2: Prediction of Hemolytic Potency of Chemically Modified Peptides",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Chemical modification improves the stability and pharmacokinetics of therapeutic peptides, including venom-derived peptides, but its effect on hemolytic toxicity is hard to predict. Existing predictors either ignore modifications or perform binary classification only. We present HemoPImod2, a method for quantitatively predicting HC_50, the concentration causing 50% hemolysis of red blood cells, directly from sequence for peptides carrying N-terminal acetylation, C-terminal amidation, D-amino acid substitutions, and cyclization. We curated 1,924 modified peptides with experimental HC_50 values ",
+    "published": "2026-12-15T00:00:00+00:00",
+    "matched": [
+      "amino acid",
+      "peptide",
+      "protein",
+      "sequence",
+      "structure prediction"
+    ],
+    "first_seen": "2026-12-16T02:03:56.352086+00:00",
+    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773776v1?rss=1",
+    "title": "Structural and compositional organization of the conserved tardigrade dark proteome",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "In Hypsibius exemplaris and Ramazzottius varieornatus, 33% and 43% of proteins lack an InterPro cross-reference in UniProtKB, the operationally defined dark proteome. Known stress effectors like CAHS and Dsup fall within this group, but most remain uncharacterized. Here, we complement sequence homology with structural and compositional analyses to ask what these proteins are. From the H. exemplaris proteome and public AlphaFold models, we define a conserved dark core of 1,898 proteins and divide it into two operational groups, lower-disorder and higher-disorder. Within the lower-disorder group",
+    "published": "2026-12-15T00:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "protein",
+      "proteome",
+      "sequence"
+    ],
+    "first_seen": "2026-12-16T02:03:56.352086+00:00",
+    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773568v1?rss=1",
+    "title": "Sub-Angstrom Global and Partial Cryo-EM Fitting and Proteome-Scale Search via FlashVESPER",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "At 8 to 20 Angstrom resolution, de novo modeling from cryo electron microscopy (cryo EM) and in situ cryo electron tomography (cryo ET) maps breaks down. Structural interpretation instead relies on rigid-body fitting of domains, atomic models, or subcomplex maps into larger densities. Existing exhaustive fitting methods remain computationally expensive for large-scale screening and lose accuracy in crowded multi subunit maps. Here we introduce FlashVESPER, a cross platform three stage continuous fitting and proteome-screening engine. FlashVESPER combines grid-adaptive Difference-of-Gaussians b",
+    "published": "2026-12-15T00:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "protein",
+      "proteome"
+    ],
+    "first_seen": "2026-12-16T02:03:56.352086+00:00",
+    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.770092v1?rss=1",
+    "title": "R139C Triggers Long-Range Destabilization of NUDT15",
+    "source": "bioRxiv Biochemistry",
+    "summary": "NUDT15 is a thiopurine-metabolizing enzyme whose loss-of-function variants are strongly associated with thiopurine-induced toxicity. Among these variants, R139C is clinically important because it markedly reduces NUDT15 stability and function; however, the molecular mechanism underlying this destabilization remains incompletely understood. Here, we combined biochemical experiments with atomistic molecular dynamics simulations to investigate how the R139C mutation perturbs the structure and activity of dimeric NUDT15. Thermal shift assays showed that R139C had a substantially lower melting temp",
+    "published": "2026-12-15T00:00:00+00:00",
+    "matched": [
+      "enzyme",
+      "molecular dynamics",
+      "residue"
+    ],
+    "first_seen": "2026-12-16T02:03:56.352086+00:00",
+    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773604v1?rss=1",
+    "title": "Structural basis of R-loop mediated cGAS-STING immune surveillance",
+    "source": "bioRxiv Biochemistry",
+    "summary": "The cGAS-STING-dependent immune response is activated by dsDNA or DNA-RNA hybrids, with the latter produced by R-loop dysregulation. To understand how heteroduplexes stimulate cGAS, we determined its structure bound to a DNA-RNA hybrid revealing that four distinct sites on cGAS engage hybrids for activation. Three of these sites overlap with the dsDNA-binding interface but are non-identical, with residues contacting either dsDNA or heteroduplexes or both. The fourth site is uniquely required for DNA-RNA hybrid sensing with tumor-associated mutations reducing cGAS stimulation, thus increased mu",
+    "published": "2026-12-15T00:00:00+00:00",
+    "matched": [
+      "binder",
+      "residue"
+    ],
+    "first_seen": "2026-12-16T02:03:56.352086+00:00",
+    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+  },
+  {
     "url": "https://arxiv.org/abs/2612.17382",
     "title": "A Multi-Axis Out-of-Distribution Benchmark for Protein Understanding Tasks",
     "source": "arXiv q-bio.BM",
@@ -82,7 +230,7 @@
       "enzyme"
     ],
     "first_seen": "2026-12-15T00:59:59.701578+00:00",
-    "last_seen": "2026-12-15T00:59:59.701578+00:00"
+    "last_seen": "2026-12-16T02:03:56.352086+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773164v1?rss=1",
@@ -96,7 +244,38 @@
       "sequence"
     ],
     "first_seen": "2026-12-15T00:59:59.701578+00:00",
-    "last_seen": "2026-12-15T00:59:59.701578+00:00"
+    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.771872v1?rss=1",
+    "title": "Reconciling AI and X-ray with FoldXPro, repair it first",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Artificial intelligence has revolutionized protein structure prediction, generating models with accuracy approaching that of experimentally determined structures. Here, we show that these models are, paradoxically, too perfect when compared with X-ray structures determined at atomic resolution ([&le;]1 [A]). AlphaFold-3 and Boltz-2 models accurately reproduce average backbone geometries but exhibit substantially reduced variability in bond lengths and angles, a feature not captured by confidence scores or global accuracy measures. To overcome this limitation, we developed FoldXPro, a new versi",
+    "published": "2026-12-14T00:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "boltz",
+      "protein",
+      "protein engineering",
+      "protein structure",
+      "sequence"
+    ],
+    "first_seen": "2026-12-16T02:03:56.352086+00:00",
+    "last_seen": "2026-12-16T02:03:56.352086+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773682v1?rss=1",
+    "title": "Modular Design of a Nedd8 FRET Sensor with a High Dynamic Range",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Genetically encoded fluorescence resonance energy transfer (FRET) sensors quantify protein targets in real time. However, converting target binding into a FRET change usually requires a large conformational change in the binder, and conventional FRET pairs have low dynamic ranges. Here we combine our modular design, in which two reporter domains flank the target-binding site and compete with target binding, with the chemogenetic pair ChemoG2 (eGFP and tetramethylrhodamine (TMR)-labelled HaloTag7). We built a sensor for free Nedd8, whose conjugation and deconjugation enzymes are anti-cancer dru",
+    "published": "2026-12-14T00:00:00+00:00",
+    "matched": [
+      "binder",
+      "enzyme",
+      "protein"
+    ],
+    "first_seen": "2026-12-16T02:03:56.352086+00:00",
+    "last_seen": "2026-12-16T02:03:56.352086+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
@@ -109,7 +288,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-13T21:06:13.009193+00:00",
-    "last_seen": "2026-12-15T00:59:59.701578+00:00"
+    "last_seen": "2026-12-16T02:03:56.352086+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1?rss=1",
@@ -138,7 +317,7 @@
       "cryo-em structure"
     ],
     "first_seen": "2026-12-13T21:06:13.009193+00:00",
-    "last_seen": "2026-12-15T00:59:59.701578+00:00"
+    "last_seen": "2026-12-16T02:03:56.352086+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2611.03963",
@@ -225,7 +404,7 @@
       "cryo-em structure"
     ],
     "first_seen": "2026-12-11T23:03:39.827868+00:00",
-    "last_seen": "2026-12-15T00:59:59.701578+00:00"
+    "last_seen": "2026-12-16T02:03:56.352086+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772811v1?rss=1",
@@ -675,7 +854,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-07T18:49:21.739360+00:00",
-    "last_seen": "2026-12-15T00:59:59.701578+00:00"
+    "last_seen": "2026-12-16T02:03:56.352086+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.07777",
@@ -2341,7 +2520,7 @@
       "protein design"
     ],
     "first_seen": "2026-11-20T15:06:01.743168+00:00",
-    "last_seen": "2026-12-15T00:59:59.701578+00:00"
+    "last_seen": "2026-12-16T02:03:56.352086+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2610.26829",
@@ -5493,7 +5672,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-15T00:59:59.701578+00:00"
+    "last_seen": "2026-12-16T02:03:56.352086+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/06/custom-computing-for-the-next-generation-of-protein-design/",
@@ -5506,7 +5685,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-15T00:59:59.701578+00:00"
+    "last_seen": "2026-12-16T02:03:56.352086+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/",
@@ -5519,7 +5698,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-15T00:59:59.701578+00:00"
+    "last_seen": "2026-12-16T02:03:56.352086+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/02/gbp511-vaccine-clinical-trial-begins/",
@@ -5532,7 +5711,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-15T00:59:59.701578+00:00"
+    "last_seen": "2026-12-16T02:03:56.352086+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
@@ -5546,7 +5725,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-15T00:59:59.701578+00:00"
+    "last_seen": "2026-12-16T02:03:56.352086+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts/",
@@ -5561,7 +5740,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-15T00:59:59.701578+00:00"
+    "last_seen": "2026-12-16T02:03:56.352086+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature/",
@@ -5574,7 +5753,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-15T00:59:59.701578+00:00"
+    "last_seen": "2026-12-16T02:03:56.352086+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/10/delivering-protein-nanoparticle-vaccines-via-mrna/",
@@ -5627,6 +5806,6 @@
       "protein language model"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-15T00:59:59.701578+00:00"
+    "last_seen": "2026-12-16T02:03:56.352086+00:00"
   }
 ]
