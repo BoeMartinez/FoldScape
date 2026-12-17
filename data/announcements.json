@@ -1,5 +1,49 @@
 [
   {
+    "url": "https://arxiv.org/abs/2612.25498",
+    "title": "Allosteric pathways revisited: conduction without a dominant path",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.25498v1 Announce Type: new Abstract: Allostery allows a perturbation at one site to alter protein function at a distant site, but how propagation relates to the change in function remains poorly understood, and whether it follows one dominant pathway is unclear. We revisit anisotropic thermal diffusion (ATD), a non-equilibrium molecular dynamics method tracking kinetic energy redistribution after heating one residue. Inspired by ATD, we construct residue networks from three types of information: force-field interaction energies, structural contacts, and protein language-model substi",
+    "published": "2026-12-17T05:00:00+00:00",
+    "matched": [
+      "ligand",
+      "molecular dynamics",
+      "protein",
+      "residue",
+      "sequence"
+    ],
+    "first_seen": "2026-12-17T12:40:01.960023+00:00",
+    "last_seen": "2026-12-17T12:40:01.960023+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.25654",
+    "title": "Frozen RNA Foundation Models Already Generalize: On-Policy Iterative Refinement with Vizsla",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.25654v1 Announce Type: cross Abstract: RNA foundation models predict secondary structure accurately within familiar families but often generalize poorly to new ones. Here, we show that a decoder can recover transferable folding patterns from these models without updating their weights. Our method, Vizsla, combines intermediate layers of frozen RNA foundation models with thermodynamic pairing probabilities to predict a two-dimensional map of base pairs. Vizsla encodes the sequence once, then revises the map by preserving confident stems and reconsidering competing pairs. Training on ",
+    "published": "2026-12-17T05:00:00+00:00",
+    "matched": [
+      "folding",
+      "sequence"
+    ],
+    "first_seen": "2026-12-17T12:40:01.960023+00:00",
+    "last_seen": "2026-12-17T12:40:01.960023+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774509v1?rss=1",
+    "title": "Probata: benchmarking protein language models for protein retrieval using experimentally supported activities",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Identifying additional proteins with a known activity can reveal alternatives with higher catalytic efficiency, greater thermal stability or different substrate preferences. Protein language models (PLMs) learn representations of protein sequences that capture structural and functional information, offering a complementary approach to conventional sequence similarity searches. However, whether PLMs improve activity-directed protein retrieval over BLAST and how best to use their representations for this purpose remain unclear. Here, we introduce Probata, a curated benchmark linking 544 protein ",
+    "published": "2026-12-17T00:00:00+00:00",
+    "matched": [
+      "catalytic",
+      "protein",
+      "protein language model",
+      "sequence"
+    ],
+    "first_seen": "2026-12-17T12:40:01.960023+00:00",
+    "last_seen": "2026-12-17T12:40:01.960023+00:00"
+  },
+  {
     "url": "https://arxiv.org/abs/2612.23719",
     "title": "Free-Energy-Inspired Tokenization of Antibody-Antigen Complexes",
     "source": "arXiv q-bio.BM",
@@ -47,7 +91,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-16T16:53:55.669001+00:00",
-    "last_seen": "2026-12-16T16:53:55.669001+00:00"
+    "last_seen": "2026-12-17T12:40:01.960023+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773835v1?rss=1",
@@ -92,7 +136,7 @@
       "protein"
     ],
     "first_seen": "2026-12-16T16:53:55.669001+00:00",
-    "last_seen": "2026-12-16T16:53:55.669001+00:00"
+    "last_seen": "2026-12-17T12:40:01.960023+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774170v1?rss=1",
@@ -107,7 +151,7 @@
       "residue"
     ],
     "first_seen": "2026-12-16T16:53:55.669001+00:00",
-    "last_seen": "2026-12-16T16:53:55.669001+00:00"
+    "last_seen": "2026-12-17T12:40:01.960023+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773910v1?rss=1",
@@ -120,7 +164,87 @@
       "protein"
     ],
     "first_seen": "2026-12-16T16:53:55.669001+00:00",
-    "last_seen": "2026-12-16T16:53:55.669001+00:00"
+    "last_seen": "2026-12-17T12:40:01.960023+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772941v1?rss=1",
+    "title": "Exploration and development of a solvation-aware paradigm for molecular docking with HydratedDock",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Water molecules mediate protein-ligand recognition, yet most deep learning docking models predict ligand poses without jointly modeling surrounding hydration sites. Recent efforts to incorporate water into co-folding models have reduced overall folding performance. Here, we investigate three challenges in hydrated docking: constructing high-quality, consistent protein-ligand-water datasets, initializing the same number of candidate water molecules during training and inference, and assigning distinct representations to individual water sites. We generate hydration datasets using a standardized",
+    "published": "2026-12-16T00:00:00+00:00",
+    "matched": [
+      "boltz",
+      "docking",
+      "folding",
+      "ligand",
+      "protein",
+      "residue"
+    ],
+    "first_seen": "2026-12-17T12:40:01.960023+00:00",
+    "last_seen": "2026-12-17T12:40:01.960023+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774244v1?rss=1",
+    "title": "Interpretable Antimicrobial Peptide Activity Prediction for E. coli Using Contrastive Regression and Sparse Autoencoders",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Antimicrobial resistance (resistance to traditional antibiotics) was estimated to cause 1.27 million deaths worldwide in 2019 [1]. Antimicrobial peptides (AMPs) are short peptides that have antimicrobial properties against a wide variety of pathogens offering a promising therapeutic solution. In recent years, Protein Language Models (PLMs) have been used extensively to study these antimicrobial peptides using two different techniques (i) generation of these AMPs and (ii) prediction of antimicrobial-peptide properties, such as classification of AMP vs non-AMP or regression of their Minimal Inhi",
+    "published": "2026-12-16T00:00:00+00:00",
+    "matched": [
+      "peptide",
+      "protein",
+      "protein language model",
+      "sequence"
+    ],
+    "first_seen": "2026-12-17T12:40:01.960023+00:00",
+    "last_seen": "2026-12-17T12:40:01.960023+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772940v1?rss=1",
+    "title": "Haldane Lifeforms 2.0: An Integrated Offline Desktop Workstation for Reproducible Codon-Aware Phylogenetics, Molecular Construct Design, and Capillary Trace Verification",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Motivation: Experimental workflows in molecular evolution, ancestral protein engineering, and viral amplicon surveillance routinely progress from multiple sequence alignment and maximum-likelihood (ML) phylogenetic inference directly to plasmid construct design, oligonucleotide synthesis, and Sanger capillary chromatogram verification. Executing these consecutive stages across disconnected command-line binaries and standalone plasmid viewers discards intermediate provenance metadata and frequently introduces genetic-code mismatches, origin-spanning coordinate shifts, unflagged Dam/Dcm methylat",
+    "published": "2026-12-16T00:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein engineering",
+      "sequence"
+    ],
+    "first_seen": "2026-12-17T12:40:01.960023+00:00",
+    "last_seen": "2026-12-17T12:40:01.960023+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772921v1?rss=1",
+    "title": "Mechanism of amyloid-β peptide release from γ-secretase",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Alzheimers disease (AD) is characterized by cerebral plaques composed of amyloid-beta peptides, which are produced from intramembrane proteolysis of amyloid precursor protein by gamma-secretase. Despite its paramount importance, the mechanism of Abeta peptide release from gamma-secretase remains unknown. Here, we have shed light on this process through all-atom enhanced sampling simulations using a novel Ligand Gaussian-accelerated Molecular Dynamics method. Our simulations unprecedentedly captured dissociation of shorter Abeta40 and Abeta42 peptides from wildtype gamma-secretase with their C-",
+    "published": "2026-12-16T00:00:00+00:00",
+    "matched": [
+      "catalytic",
+      "enzyme",
+      "ligand",
+      "molecular dynamics",
+      "peptide",
+      "protein"
+    ],
+    "first_seen": "2026-12-17T12:40:01.960023+00:00",
+    "last_seen": "2026-12-17T12:40:01.960023+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774187v1?rss=1",
+    "title": "Engineering long residence time in a cyclic peptide inhibitor of Pseudomonas aeruginosa aminopeptidase PaAP",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Pseudomonas aeruginosa secretes an aminopeptidase (PaAP) involved in nutrient acquisition and biofilm maintenance. Previous studies showed that inhibiting PaAP can attenuate virulence and disrupt biofilms through its role in nutrient scavenging and general stress responses. PaAP is one of the most abundantly secreted proteins in biofilms, and therefore inhibitors with prolonged target engagement are needed. Here, in silico de novo cyclic peptide binder design failed to generate inhibitors, so we set out to graft increased residence time and stability into an existing rationally designed inhibi",
+    "published": "2026-12-16T00:00:00+00:00",
+    "matched": [
+      "amino acid",
+      "binder",
+      "enzyme",
+      "peptide",
+      "protein",
+      "sequence"
+    ],
+    "first_seen": "2026-12-17T12:40:01.960023+00:00",
+    "last_seen": "2026-12-17T12:40:01.960023+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.19115",
@@ -255,7 +379,7 @@
       "residue"
     ],
     "first_seen": "2026-12-16T02:03:56.352086+00:00",
-    "last_seen": "2026-12-16T16:53:55.669001+00:00"
+    "last_seen": "2026-12-17T12:40:01.960023+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773604v1?rss=1",
@@ -268,7 +392,7 @@
       "residue"
     ],
     "first_seen": "2026-12-16T02:03:56.352086+00:00",
-    "last_seen": "2026-12-16T16:53:55.669001+00:00"
+    "last_seen": "2026-12-17T12:40:01.960023+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773932v1?rss=1",
@@ -296,7 +420,7 @@
       "molecular dynamics"
     ],
     "first_seen": "2026-12-16T16:53:55.669001+00:00",
-    "last_seen": "2026-12-16T16:53:55.669001+00:00"
+    "last_seen": "2026-12-17T12:40:01.960023+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.17382",
@@ -439,7 +563,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-13T21:06:13.009193+00:00",
-    "last_seen": "2026-12-16T16:53:55.669001+00:00"
+    "last_seen": "2026-12-17T12:40:01.960023+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1?rss=1",
@@ -1005,7 +1129,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-07T18:49:21.739360+00:00",
-    "last_seen": "2026-12-16T16:53:55.669001+00:00"
+    "last_seen": "2026-12-17T12:40:01.960023+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.07777",
@@ -2671,7 +2795,7 @@
       "protein design"
     ],
     "first_seen": "2026-11-20T15:06:01.743168+00:00",
-    "last_seen": "2026-12-16T16:53:55.669001+00:00"
+    "last_seen": "2026-12-17T12:40:01.960023+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2610.26829",
@@ -5823,7 +5947,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-16T16:53:55.669001+00:00"
+    "last_seen": "2026-12-17T12:40:01.960023+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/06/custom-computing-for-the-next-generation-of-protein-design/",
@@ -5836,7 +5960,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-16T16:53:55.669001+00:00"
+    "last_seen": "2026-12-17T12:40:01.960023+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/",
@@ -5849,7 +5973,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-16T16:53:55.669001+00:00"
+    "last_seen": "2026-12-17T12:40:01.960023+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/02/gbp511-vaccine-clinical-trial-begins/",
@@ -5862,7 +5986,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-16T16:53:55.669001+00:00"
+    "last_seen": "2026-12-17T12:40:01.960023+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
@@ -5876,7 +6000,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-16T16:53:55.669001+00:00"
+    "last_seen": "2026-12-17T12:40:01.960023+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts/",
@@ -5891,7 +6015,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-16T16:53:55.669001+00:00"
+    "last_seen": "2026-12-17T12:40:01.960023+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature/",
@@ -5904,7 +6028,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-16T16:53:55.669001+00:00"
+    "last_seen": "2026-12-17T12:40:01.960023+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/10/delivering-protein-nanoparticle-vaccines-via-mrna/",
@@ -5957,6 +6081,6 @@
       "protein language model"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-16T16:53:55.669001+00:00"
+    "last_seen": "2026-12-17T12:40:01.960023+00:00"
   }
 ]
