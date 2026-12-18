@@ -1,5 +1,51 @@
 [
   {
+    "url": "https://arxiv.org/abs/2612.27676",
+    "title": "Scalable and universal biomolecular inverse folding with ComplexMPNN",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.27676v1 Announce Type: new Abstract: Inverse folding uses a target biomolecular structure to design sequences that can fold into it. In complexes, sequence design also needs to account for interactions between components. Here we present ComplexMPNN, a unified model for protein, RNA and DNA inverse folding. Its hierarchical encoder integrates structural and chemical information across the complex, and its coupled flow decoder refines sequences at selected positions. It can design individual chains or multiple components together and complete partially specified sequences. Across mon",
+    "published": "2026-12-18T05:00:00+00:00",
+    "matched": [
+      "folding",
+      "inverse folding",
+      "protein",
+      "sequence"
+    ],
+    "first_seen": "2026-12-18T12:15:41.048330+00:00",
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.28900",
+    "title": "Latent-X3: Antibody Design for Frontier Therapeutic Challenges",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.28900v1 Announce Type: new Abstract: Therapeutic antibody programmes increasingly demand more than high-affinity binding: antibodies that modulate difficult targets, distinguish closely related ones, and retain function in advanced formats such as bispecifics. Designing such antibodies computationally, from sequence alone, is a long-standing goal. With Latent-X3, we present a frontier AI model that represents a significant step towards the zero-shot design of therapeutic starting points. Antibodies designed by Latent-X3 act as GPCR agonists and antagonists and as ion-channel inhibit",
+    "published": "2026-12-18T05:00:00+00:00",
+    "matched": [
+      "amino acid",
+      "antibody",
+      "antibody design",
+      "peptide",
+      "sequence"
+    ],
+    "first_seen": "2026-12-18T12:15:41.048330+00:00",
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.29391",
+    "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.29391v1 Announce Type: cross Abstract: Code large language models (LLMs) learn single-sequence (one-body) distributions of syntactic plausibility, yet token likelihood cannot separate specification-satisfying programs from fluent hallucinations, just as protein language models score foldability without predicting antigen binding. Softmax attention has the form of the Boltzmann distribution and sequence negative log-probability has the form of a free energy: a convergence defining computational thermodynamics and prescribing Thermodynamic Language Models (TLMs) for pairwise (two-body",
+    "published": "2026-12-18T05:00:00+00:00",
+    "matched": [
+      "boltz",
+      "protein",
+      "protein language model",
+      "sequence"
+    ],
+    "first_seen": "2026-12-18T12:15:41.048330+00:00",
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
+  },
+  {
     "url": "https://arxiv.org/abs/2612.25498",
     "title": "Allosteric pathways revisited: conduction without a dominant path",
     "source": "arXiv q-bio.BM",
@@ -41,7 +87,124 @@
       "sequence"
     ],
     "first_seen": "2026-12-17T12:40:01.960023+00:00",
-    "last_seen": "2026-12-17T12:40:01.960023+00:00"
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774492v1?rss=1",
+    "title": "Interfacial contacts and scores in iterative pocket-directed peptide design with AstroPep",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Generative models can propose peptide sequences and structures for a chosen pocket on a protein surface. The scores used to rank these designs often summarize interactions across the entire protein-peptide interface. When a score improves between design rounds, it can be difficult to tell whether the peptide has gained contacts within the intended pocket or shifted to a different site. We examined 1,600 models from two rounds of peptide design with AstroPep across eight target-epitope systems. In the seven systems with traceable design histories, the set of fixed peptide positions changed afte",
+    "published": "2026-12-17T00:00:00+00:00",
+    "matched": [
+      "binding affinity",
+      "docking",
+      "epitope",
+      "peptide",
+      "peptide design",
+      "protein"
+    ],
+    "first_seen": "2026-12-18T12:15:41.048330+00:00",
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774483v1?rss=1",
+    "title": "Protein language model enables metagenomic-scale reconstruction of viral structural evolution",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Structural phylogenetics promises to resolve deeper evolutionary relationships across the vast, rapidly evolving virosphere, but viral proteins are underrepresented in existing sequence-to-structure inference models. We introduce ESM3Di, a framework for fine-tuning ESM protein language models on specialized datasets to predict Foldseek 3Di structural representations. Combined with a novel phylogenetic pipeline, ESM3Di enables more accurate end-to-end reconstruction of viral structural evolution at metagenomic scale. ESM3Di is freely available at https://github.com/dessimozlab/esm3di.",
+    "published": "2026-12-17T00:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein language model",
+      "sequence"
+    ],
+    "first_seen": "2026-12-18T12:15:41.048330+00:00",
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774740v1?rss=1",
+    "title": "G-quadruplex-forming potential at repetitive and recombination-associated loci in Leishmania",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Repetitive DNA contributes to the genomic plasticity of Leishmania, but the sequence features shaping its evolution remain poorly understood. Here, we integrated sequence prediction, published G4-seq and replication protein A subunit 1 (RPA1) ChIP-seq profiles, and thioflavin T assays to investigate G-quadruplex (G4)-forming potential at repetitive loci. Predicted G4-forming sequences (PQSs) were more abundant in intergenic regions than in protein-coding gene regions, and PQS and G4-seq analyses highlighted G4-forming potential at selected tandem gene arrays, intragenic repeats, and homologous",
+    "published": "2026-12-17T00:00:00+00:00",
+    "matched": [
+      "folding",
+      "protein",
+      "sequence"
+    ],
+    "first_seen": "2026-12-18T12:15:41.048330+00:00",
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774388v1?rss=1",
+    "title": "Adapting protein language models to the candidate pool: Transductive learning for antibody developability under distribution shift",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Early developability assessment of antibody candidates helps prevent downstream attrition in therapeutic discovery. At deployment, machine learning models face both sequence distribution shift and class-prior shift across screening campaigns, while labeled data remain scarce. Although unlabeled candidate pools are available at screening time, leveraging them to adapt PLM-based predictors under distribution shift remains underexplored. We present a standardized evaluation comparing zero-shot likelihoods, linear probes, learnable feature transformations (FT) on frozen embeddings, LoRA fine-tunin",
+    "published": "2026-12-17T00:00:00+00:00",
+    "matched": [
+      "antibody",
+      "nanobody",
+      "protein",
+      "protein language model",
+      "sequence"
+    ],
+    "first_seen": "2026-12-18T12:15:41.048330+00:00",
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774716v1?rss=1",
+    "title": "The last mile problem in antibody design: benchmarking inverse folding and de novo generative models against computed binding free energies.",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Generative AI methods for protein design have the potential to revolutionize drug discovery. However, they still face limitations because they generate antibodies based on the structural plausibility of the complex, and this does not ensure a high binding affinity. Here we propose a filtering strategy for generative AI methods based on MM/PBSA binding energies computed on a large number of configurations generated by molecular dynamics trajectories. We apply this strategy to five generative methods (ProteinMPNN, AbMPNN, AntiBMPNN, AntiFold and RFantibody) used to redesign an existing, very pot",
+    "published": "2026-12-17T00:00:00+00:00",
+    "matched": [
+      "antibody",
+      "antibody design",
+      "binding affinity",
+      "folding",
+      "inverse folding",
+      "molecular dynamics"
+    ],
+    "first_seen": "2026-12-18T12:15:41.048330+00:00",
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774470v1?rss=1",
+    "title": "Predicting Annotation Success Of Small-Molecule Tandem Mass Spectra",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Molecule retrieval and de novo structure prediction algorithms based on tandem mass spectra (MS2) play an increasingly important role in expanding the number of features that can be annotated in nontargeted analysis, yet the impact of MS2 quality on annotation success remains largely underexplored. We present MScore, a machine learning model predicting whether an individual MS2 spectrum will lead to a correct structural annotation. Trained on annotation outcomes rather than expert perception, it reached 72% balanced accuracy, and feature importances show that predictions are driven by the frag",
+    "published": "2026-12-17T00:00:00+00:00",
+    "matched": [
+      "structure prediction"
+    ],
+    "first_seen": "2026-12-18T12:15:41.048330+00:00",
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774640v1?rss=1",
+    "title": "AlphaFit: Memory-efficient AlphaFold 3 for long proteins and complexes on small GPUs",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Motivation: AlphaFold 3 (AF3) predicts biomolecular structures with high accuracy, but its inference memory grows quadratically with input length, so long proteins and large complexes exceed the memory of most GPUs. CUDA unified memory can accommodate larger inputs, at a substantial cost in inference time. Results: We present AlphaFit, a drop-in framework for the official AF3 that runs inference as four separately compiled stages, using compiler estimates to fit each stage to the available GPU memory. AlphaFit increased the largest input from 1,152 to 2,944 tokens with an 8 GB memory budget, f",
+    "published": "2026-12-17T00:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "protein"
+    ],
+    "first_seen": "2026-12-18T12:15:41.048330+00:00",
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774679v1?rss=1",
+    "title": "Structure and reconstitution of MARCH5 define a RING-CTE interface required for membrane protein ubiquitylation",
+    "source": "bioRxiv Biochemistry",
+    "summary": "The MARCH family of membrane-anchored RING-CH E3 ubiquitin ligases play key roles in membrane protein quality control across cellular compartments, yet structural information on metazoan family members has been limited. MARCH5, the only mitochondrial member of the family, regulates mitochondrial dynamics and apoptosis and has emerged as a cancer vulnerability. How MARCH5 is organized and regulated has remained unclear. Here, we report a 4.1 angstrom cryo-EM structure of full-length human MARCH5 that reveals a homodimer in which the C-terminal extension (CTE) of one protomer docks onto the RING",
+    "published": "2026-12-17T00:00:00+00:00",
+    "matched": [
+      "cryo-em structure",
+      "crystal structure",
+      "protein"
+    ],
+    "first_seen": "2026-12-18T12:15:41.048330+00:00",
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.23719",
@@ -136,7 +299,7 @@
       "protein"
     ],
     "first_seen": "2026-12-16T16:53:55.669001+00:00",
-    "last_seen": "2026-12-17T12:40:01.960023+00:00"
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774170v1?rss=1",
@@ -151,7 +314,7 @@
       "residue"
     ],
     "first_seen": "2026-12-16T16:53:55.669001+00:00",
-    "last_seen": "2026-12-17T12:40:01.960023+00:00"
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773910v1?rss=1",
@@ -164,7 +327,7 @@
       "protein"
     ],
     "first_seen": "2026-12-16T16:53:55.669001+00:00",
-    "last_seen": "2026-12-17T12:40:01.960023+00:00"
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772941v1?rss=1",
@@ -181,7 +344,7 @@
       "residue"
     ],
     "first_seen": "2026-12-17T12:40:01.960023+00:00",
-    "last_seen": "2026-12-17T12:40:01.960023+00:00"
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774244v1?rss=1",
@@ -244,7 +407,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-17T12:40:01.960023+00:00",
-    "last_seen": "2026-12-17T12:40:01.960023+00:00"
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.19115",
@@ -379,7 +542,7 @@
       "residue"
     ],
     "first_seen": "2026-12-16T02:03:56.352086+00:00",
-    "last_seen": "2026-12-17T12:40:01.960023+00:00"
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773604v1?rss=1",
@@ -392,7 +555,7 @@
       "residue"
     ],
     "first_seen": "2026-12-16T02:03:56.352086+00:00",
-    "last_seen": "2026-12-17T12:40:01.960023+00:00"
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773932v1?rss=1",
@@ -420,7 +583,7 @@
       "molecular dynamics"
     ],
     "first_seen": "2026-12-16T16:53:55.669001+00:00",
-    "last_seen": "2026-12-17T12:40:01.960023+00:00"
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.17382",
@@ -556,14 +719,14 @@
     "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
     "title": "Statement on Blacklight findings",
     "source": "UW Institute for Protein Design",
-    "summary": "December 12, 2026: I am very concerned about the data abnormalities found in one of our papers in electron microscopy particle size distributions and confocal imaging fluorescence intensity data. We are currently investigating these matters thoroughly and will provide a detailed report on how these errors arose when this assessment is complete. Data quality and [&#8230;] The post Statement on Blacklight findings first appeared on Institute for Protein Design .",
+    "summary": "December 12, 2026: I am very concerned about the data abnormalities found in one of our papers in&#160; electron microscopy particle size distributions and confocal imaging fluorescence intensity data. We are currently investigating these matters thoroughly and will provide a detailed report on how these errors arose when this assessment is complete. Data quality and [&#8230;] The post Statement on Blacklight findings first appeared on Institute for Protein Design .",
     "published": "2026-12-12T22:40:50+00:00",
     "matched": [
       "protein",
       "protein design"
     ],
     "first_seen": "2026-12-13T21:06:13.009193+00:00",
-    "last_seen": "2026-12-17T12:40:01.960023+00:00"
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1?rss=1",
@@ -1129,7 +1292,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-07T18:49:21.739360+00:00",
-    "last_seen": "2026-12-17T12:40:01.960023+00:00"
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.07777",
@@ -2795,7 +2958,7 @@
       "protein design"
     ],
     "first_seen": "2026-11-20T15:06:01.743168+00:00",
-    "last_seen": "2026-12-17T12:40:01.960023+00:00"
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2610.26829",
@@ -5947,7 +6110,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-17T12:40:01.960023+00:00"
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/06/custom-computing-for-the-next-generation-of-protein-design/",
@@ -5960,7 +6123,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-17T12:40:01.960023+00:00"
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/",
@@ -5973,7 +6136,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-17T12:40:01.960023+00:00"
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/02/gbp511-vaccine-clinical-trial-begins/",
@@ -5986,7 +6149,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-17T12:40:01.960023+00:00"
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
@@ -6000,7 +6163,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-17T12:40:01.960023+00:00"
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts/",
@@ -6015,7 +6178,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-17T12:40:01.960023+00:00"
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature/",
@@ -6028,7 +6191,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-17T12:40:01.960023+00:00"
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/10/delivering-protein-nanoparticle-vaccines-via-mrna/",
@@ -6081,6 +6244,6 @@
       "protein language model"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-17T12:40:01.960023+00:00"
+    "last_seen": "2026-12-18T12:15:41.048330+00:00"
   }
 ]
