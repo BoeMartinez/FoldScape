@@ -1,0 +1,34 @@
+{
+  "timestamp": "2026-12-19T11:42:21.220594+00:00",
+  "source": "announcements",
+  "feeds": {
+    "bioRxiv Bioinformatics": {
+      "entries": 30,
+      "kept": 6
+    },
+    "bioRxiv Biochemistry": {
+      "entries": 30,
+      "kept": 8
+    },
+    "Hugging Face Blog": {
+      "entries": 100,
+      "kept": 0
+    },
+    "Google AI Blog": {
+      "entries": 20,
+      "kept": 0
+    },
+    "UW Institute for Protein Design": {
+      "entries": 10,
+      "kept": 10
+    },
+    "arXiv q-bio.BM": {
+      "entries": 0,
+      "kept": 0
+    }
+  },
+  "relevant_this_run": 24,
+  "new": 10,
+  "total_after": 429,
+  "failed_feeds": {}
+}

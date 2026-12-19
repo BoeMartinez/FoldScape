@@ -46,6 +46,157 @@
     "last_seen": "2026-12-18T12:15:41.048330+00:00"
   },
   {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.769985v1?rss=1",
+    "title": "IterFold-v0.8: Accurate Biomolecular Interaction Prediction for Protein Design and Virtual Cell Modeling",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Protein design and the assembly of cellular machines both depend on the geometry of binding interfaces, yet predicting this geometry accurately from sequence remains challenging. Here we introduce IterFold-v0.8, a biomolecular structure predictor that achieves a top-ranked success rate of 77.4% on the FoldBench antibody-antigen benchmark (DockQ [&ge;] 0.23), compared with 75.6% for IsoDDE and 70.0% for OpenDDE. IterFold-v0.8 predicts 43.1% of interfaces with high accuracy (DockQ [&ge;] 0.80), substantially outperforming the other leading models evaluated at this threshold. We used these more a",
+    "published": "2026-12-18T00:00:00+00:00",
+    "matched": [
+      "antibody",
+      "molecular dynamics",
+      "protein",
+      "protein design",
+      "residue",
+      "sequence"
+    ],
+    "first_seen": "2026-12-19T11:42:16.431623+00:00",
+    "last_seen": "2026-12-19T11:42:16.431623+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774732v1?rss=1",
+    "title": "A Large-Scale Experimental Benchmark of Open-Source Generative Antibody Design Methods",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Generative antibody design methods have proliferated, but comparisons of experimental hit rates are confounded by differences in targets, compute budgets, and binding assays, making community assessment of progress difficult. We introduce a wet-lab benchmark that compares six open-source antibody design methods on the shared task of designing nanobodies against 17 therapeutic targets. We matched the computational and experimental conditions and tested up to 24 designs per panel via surface plasmon resonance (SPR). Of 2,445 designs, 178 bind, with a median apparent KD of 310 nM. The best method",
+    "published": "2026-12-18T00:00:00+00:00",
+    "matched": [
+      "antibody",
+      "antibody design",
+      "binder",
+      "epitope",
+      "folding",
+      "sequence"
+    ],
+    "first_seen": "2026-12-19T11:42:16.431623+00:00",
+    "last_seen": "2026-12-19T11:42:16.431623+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.772873v1?rss=1",
+    "title": "TmBench: Assessing protein language models for predicting protein thermal stability",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Recent advances in protein language models (pLMs) have led to a wide range of methods for predicting protein thermal stability, often reporting remarkably high performance. In this work, we introduce TmBench, a new benchmark dataset designed to rigorously assess the prediction and generalization capabilities of such pLM-based models. TmBench integrates heterogeneous data sources, ranging from proteome-wide thermal proteome profiling to low-throughput differential scanning calorimetry, enabling evaluation across diverse experimental settings. We showed that many state-of-the-art methods, as wel",
+    "published": "2026-12-18T00:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein engineering",
+      "protein language model",
+      "proteome"
+    ],
+    "first_seen": "2026-12-19T11:42:16.431623+00:00",
+    "last_seen": "2026-12-19T11:42:16.431623+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775133v1?rss=1",
+    "title": "A virtual screening pipeline for ultra-large library ranking based on Boltz-2 scoring",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "AI-based cofolding methods like Boltz-2 were shown to improve ligand prioritization but remain too expensive for navigating ultra-large chemical spaces. We present BoltzDock that combines docking-generated poses by UniDock with Boltz-2 affinity predictions, and then couple it to a one-shot machine learning model for scaling ultra large. In retrospective benchmarks across six targets from the Large-Scale Docking (LSD) database, BoltzDock achieved threefold higher enrichment within the top 1% of million-compound libraries compared to UniDock, while being 38-fold faster than Boltz-2. Upon trainin",
+    "published": "2026-12-18T00:00:00+00:00",
+    "matched": [
+      "boltz",
+      "docking",
+      "folding",
+      "ligand"
+    ],
+    "first_seen": "2026-12-19T11:42:16.431623+00:00",
+    "last_seen": "2026-12-19T11:42:16.431623+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774830v1?rss=1",
+    "title": "EAlign: Evolution-Informed Protein Structure Alignment via Local-to-Global Transformation Search",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Motivation: Protein structure alignment, which identifies residue correspondences and a spatial superposition between two proteins, is essential for homology analysis and functional annotation. Most methods are guided by geometric similarity, but geometric similarity alone does not always recover accurate residue correspondences. In challenging cases such as remote homologs, several alignments can be geometrically plausible yet imply different evolutionary correspondences. Evolutionary substitution evidence can help resolve this ambiguity, but existing methods either lack explicit rigid-body g",
+    "published": "2026-12-18T00:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein structure",
+      "residue"
+    ],
+    "first_seen": "2026-12-19T11:42:16.431623+00:00",
+    "last_seen": "2026-12-19T11:42:16.431623+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774829v1?rss=1",
+    "title": "From Structural Information to Conformational Ensembles: Modeling Protocols with CABS-flex",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Protein conformational ensembles provide insights into molecular flexibility and interactions that cannot be obtained from static structures alone. Here, we demonstrate the capabilities of CABS-flex standalone 3, an open-source command-line package for protein flexibility analysis, peptide structure prediction, and flexible protein-peptide docking, through practical modeling protocols. A central feature is the use of distance restraints, through which experimental or predicted structural information can be incorporated to guide conformational sampling. We show how restraint schemes and samplin",
+    "published": "2026-12-18T00:00:00+00:00",
+    "matched": [
+      "docking",
+      "peptide",
+      "protein",
+      "structure prediction"
+    ],
+    "first_seen": "2026-12-19T11:42:16.431623+00:00",
+    "last_seen": "2026-12-19T11:42:16.431623+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774790v1?rss=1",
+    "title": "The BRCA2 Tower domain is a nucleation scaffold for RAD51 filament assembly on dsDNA",
+    "source": "bioRxiv Biochemistry",
+    "summary": "The BRCA2 tumour suppressor mediates RAD51 function in DNA double-strand break repair by homologous recombination and protection of nascent DNA from nucleolytic degradation during replication. Although RAD51 loading on ssDNA by the BRC repeats of BRCA2 in recombinational repair is relatively well understood, the role of BRCA2 in replication fork protection remains unclear. Here we show that a BRCA2 protein comprising its DNA-binding domain and adjoined C-terminal sequence (BRCA2DBDC) promotes fast and dynamic RAD51 filament assembly. Cryo-EM structures of BRCA2-loaded filaments reveal targetin",
+    "published": "2026-12-18T00:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "cryo-em structure",
+      "protein",
+      "sequence"
+    ],
+    "first_seen": "2026-12-19T11:42:16.431623+00:00",
+    "last_seen": "2026-12-19T11:42:16.431623+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775095v1?rss=1",
+    "title": "Expression, purification, and structural characterization of Chelonia mydas G6PC3",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Glucose-6-phosphatase catalytic subunit 3 (G6PC3), also known as G6Pase-{beta}, is an endoplasmic reticulum (ER) membrane phosphatase that plays a crucial role in neutrophil function and survival. Together with the glucose-6-phosphate transporter (G6PT), G6PC3 removes 1,5-anhydroglucitol-6-phosphate, a metabolite that inhibits hexokinases and impairs glycolysis when it builds up. Loss-of-function variants in the human G6PC3 gene cause severe congenital neutropenia type 4. Structural studies of G6PC3 require the production of purified, homogeneous protein suitable for cryo-electron microscopy (",
+    "published": "2026-12-18T00:00:00+00:00",
+    "matched": [
+      "catalytic",
+      "nanobody",
+      "protein"
+    ],
+    "first_seen": "2026-12-19T11:42:16.431623+00:00",
+    "last_seen": "2026-12-19T11:42:16.431623+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774941v1?rss=1",
+    "title": "When Molecular Handedness Rewrites Enzyme Selectivity",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Molecular chirality is fundamental to biological recognition, yet how chiral additives regulate enzyme activity remains poorly understood. Here, we describe a striking substrate-dependent reversal of inhibition of alkaline phosphatase (ALP) activity by added phenylalanine enantiomers. L-phenylalanine (L-Phe) strongly inhibits ALP-catalyzed phosphomonoester hydrolysis, whereas D-phenylalanine (D-Phe) becomes a substantially more potent inhibitor for phosphodiester substrates, exhibiting up to 50-fold stronger inhibition. This inversion extends to oligonucleotide substrates, where D-Phe preferen",
+    "published": "2026-12-18T00:00:00+00:00",
+    "matched": [
+      "catalytic",
+      "enzyme",
+      "ligand",
+      "molecular dynamics",
+      "sequence"
+    ],
+    "first_seen": "2026-12-19T11:42:16.431623+00:00",
+    "last_seen": "2026-12-19T11:42:16.431623+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774979v1?rss=1",
+    "title": "The α4 helix of the membrane protein chaperone PEX19 promotes substrate solubility and complex stability",
+    "source": "bioRxiv Biochemistry",
+    "summary": "The efficient delivery and insertion of peroxisomal membrane proteins (PMPs) are essential for peroxisome biogenesis and function. The cytosolic chaperone PEX19 protects newly synthesized PMPs from aggregation and mediates their delivery to peroxisomes. Although the 1 helix of PEX19 is a well-characterized substrate-binding region, the contribution of other regions of its C-terminal domain to stable substrate binding remains unclear. Here, we combined AlphaFold3 predictions with biochemical and kinetic analyses to investigate how PEX19 recognizes and protects the peroxisomal tail-anchored memb",
+    "published": "2026-12-18T00:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "protein"
+    ],
+    "first_seen": "2026-12-19T11:42:16.431623+00:00",
+    "last_seen": "2026-12-19T11:42:16.431623+00:00"
+  },
+  {
     "url": "https://arxiv.org/abs/2612.25498",
     "title": "Allosteric pathways revisited: conduction without a dominant path",
     "source": "arXiv q-bio.BM",
@@ -204,7 +355,7 @@
       "protein"
     ],
     "first_seen": "2026-12-18T12:15:41.048330+00:00",
-    "last_seen": "2026-12-18T12:15:41.048330+00:00"
+    "last_seen": "2026-12-19T11:42:16.431623+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.23719",
@@ -299,7 +450,7 @@
       "protein"
     ],
     "first_seen": "2026-12-16T16:53:55.669001+00:00",
-    "last_seen": "2026-12-18T12:15:41.048330+00:00"
+    "last_seen": "2026-12-19T11:42:16.431623+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774170v1?rss=1",
@@ -314,7 +465,7 @@
       "residue"
     ],
     "first_seen": "2026-12-16T16:53:55.669001+00:00",
-    "last_seen": "2026-12-18T12:15:41.048330+00:00"
+    "last_seen": "2026-12-19T11:42:16.431623+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773910v1?rss=1",
@@ -407,7 +558,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-17T12:40:01.960023+00:00",
-    "last_seen": "2026-12-18T12:15:41.048330+00:00"
+    "last_seen": "2026-12-19T11:42:16.431623+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.19115",
@@ -726,7 +877,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-13T21:06:13.009193+00:00",
-    "last_seen": "2026-12-18T12:15:41.048330+00:00"
+    "last_seen": "2026-12-19T11:42:16.431623+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1?rss=1",
@@ -1292,7 +1443,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-07T18:49:21.739360+00:00",
-    "last_seen": "2026-12-18T12:15:41.048330+00:00"
+    "last_seen": "2026-12-19T11:42:16.431623+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.07777",
@@ -2958,7 +3109,7 @@
       "protein design"
     ],
     "first_seen": "2026-11-20T15:06:01.743168+00:00",
-    "last_seen": "2026-12-18T12:15:41.048330+00:00"
+    "last_seen": "2026-12-19T11:42:16.431623+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2610.26829",
@@ -6110,7 +6261,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-18T12:15:41.048330+00:00"
+    "last_seen": "2026-12-19T11:42:16.431623+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/06/custom-computing-for-the-next-generation-of-protein-design/",
@@ -6123,7 +6274,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-18T12:15:41.048330+00:00"
+    "last_seen": "2026-12-19T11:42:16.431623+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/",
@@ -6136,7 +6287,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-18T12:15:41.048330+00:00"
+    "last_seen": "2026-12-19T11:42:16.431623+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/02/gbp511-vaccine-clinical-trial-begins/",
@@ -6149,7 +6300,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-18T12:15:41.048330+00:00"
+    "last_seen": "2026-12-19T11:42:16.431623+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
@@ -6163,7 +6314,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-18T12:15:41.048330+00:00"
+    "last_seen": "2026-12-19T11:42:16.431623+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts/",
@@ -6178,7 +6329,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-18T12:15:41.048330+00:00"
+    "last_seen": "2026-12-19T11:42:16.431623+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature/",
@@ -6191,7 +6342,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-18T12:15:41.048330+00:00"
+    "last_seen": "2026-12-19T11:42:16.431623+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/10/delivering-protein-nanoparticle-vaccines-via-mrna/",
