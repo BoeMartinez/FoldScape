@@ -1,5 +1,33 @@
 [
   {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773933v1?rss=1",
+    "title": "Acid chloride-based proximity labeling maps dynamic protein neighborhoods",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Protein function depends on local neighborhoods that are transient, crowded and destroyed by the cell disruption often required to analyze them. Existing proximity labeling methods either act too slowly to capture minute-scale dynamics or impose oxidative or photochemical stress. Here we introduce BAP-ID (Bioorthogonal Acylating agents for Proximity labeling and IDentification), which pairs a targetable bacterial esterase (BS2) with a masked acid chloride probe. Local enzymatic unmasking generates a short-lived acid chloride that acylates solvent-exposed nucleophiles on nearby proteins within ",
+    "published": "2026-12-19T00:00:00+00:00",
+    "matched": [
+      "binder",
+      "protein",
+      "proteome"
+    ],
+    "first_seen": "2026-12-20T11:50:25.007354+00:00",
+    "last_seen": "2026-12-20T11:50:25.007354+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774359v1?rss=1",
+    "title": "An Extended Hydrogen-Bond Network Underpins MazF Endoribonuclease Activity",
+    "source": "bioRxiv Biochemistry",
+    "summary": "The MazF toxin encodes a sequence-specific endoribonuclease that cleaves single-stranded RNA in vivo, playing an important role in mitigating DNA damage and reducing cell mortality, as well as playing a role in bacterial pathogenicity. Mechanistically, MazF lacks the histidine general acid/base motif observed in other ribonucleases (RNases), providing a mechanistic model for non-canonical transphosphorylation. However, the precise mechanistic details of MazF catalysis remain unresolved. Prior work has suggested an arginine-dependent proton relay mechanism to replace the canonical histidine; ho",
+    "published": "2026-12-19T00:00:00+00:00",
+    "matched": [
+      "molecular dynamics",
+      "residue",
+      "sequence"
+    ],
+    "first_seen": "2026-12-20T11:50:25.007354+00:00",
+    "last_seen": "2026-12-20T11:50:25.007354+00:00"
+  },
+  {
     "url": "https://arxiv.org/abs/2612.27676",
     "title": "Scalable and universal biomolecular inverse folding with ComplexMPNN",
     "source": "arXiv q-bio.BM",
@@ -60,7 +88,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-19T11:42:16.431623+00:00",
-    "last_seen": "2026-12-19T11:42:16.431623+00:00"
+    "last_seen": "2026-12-20T11:50:25.007354+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774732v1?rss=1",
@@ -77,7 +105,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-19T11:42:16.431623+00:00",
-    "last_seen": "2026-12-19T11:42:16.431623+00:00"
+    "last_seen": "2026-12-20T11:50:25.007354+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.772873v1?rss=1",
@@ -92,7 +120,7 @@
       "proteome"
     ],
     "first_seen": "2026-12-19T11:42:16.431623+00:00",
-    "last_seen": "2026-12-19T11:42:16.431623+00:00"
+    "last_seen": "2026-12-20T11:50:25.007354+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775133v1?rss=1",
@@ -107,7 +135,7 @@
       "ligand"
     ],
     "first_seen": "2026-12-19T11:42:16.431623+00:00",
-    "last_seen": "2026-12-19T11:42:16.431623+00:00"
+    "last_seen": "2026-12-20T11:50:25.007354+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774830v1?rss=1",
@@ -151,7 +179,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-19T11:42:16.431623+00:00",
-    "last_seen": "2026-12-19T11:42:16.431623+00:00"
+    "last_seen": "2026-12-20T11:50:25.007354+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775095v1?rss=1",
@@ -165,7 +193,7 @@
       "protein"
     ],
     "first_seen": "2026-12-19T11:42:16.431623+00:00",
-    "last_seen": "2026-12-19T11:42:16.431623+00:00"
+    "last_seen": "2026-12-20T11:50:25.007354+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774941v1?rss=1",
@@ -181,7 +209,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-19T11:42:16.431623+00:00",
-    "last_seen": "2026-12-19T11:42:16.431623+00:00"
+    "last_seen": "2026-12-20T11:50:25.007354+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774979v1?rss=1",
@@ -194,7 +222,7 @@
       "protein"
     ],
     "first_seen": "2026-12-19T11:42:16.431623+00:00",
-    "last_seen": "2026-12-19T11:42:16.431623+00:00"
+    "last_seen": "2026-12-20T11:50:25.007354+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.25498",
@@ -355,7 +383,7 @@
       "protein"
     ],
     "first_seen": "2026-12-18T12:15:41.048330+00:00",
-    "last_seen": "2026-12-19T11:42:16.431623+00:00"
+    "last_seen": "2026-12-20T11:50:25.007354+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.23719",
@@ -877,7 +905,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-13T21:06:13.009193+00:00",
-    "last_seen": "2026-12-19T11:42:16.431623+00:00"
+    "last_seen": "2026-12-20T11:50:25.007354+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1?rss=1",
@@ -1443,7 +1471,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-07T18:49:21.739360+00:00",
-    "last_seen": "2026-12-19T11:42:16.431623+00:00"
+    "last_seen": "2026-12-20T11:50:25.007354+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.07777",
@@ -3109,7 +3137,7 @@
       "protein design"
     ],
     "first_seen": "2026-11-20T15:06:01.743168+00:00",
-    "last_seen": "2026-12-19T11:42:16.431623+00:00"
+    "last_seen": "2026-12-20T11:50:25.007354+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2610.26829",
@@ -6261,7 +6289,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-19T11:42:16.431623+00:00"
+    "last_seen": "2026-12-20T11:50:25.007354+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/06/custom-computing-for-the-next-generation-of-protein-design/",
@@ -6274,7 +6302,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-19T11:42:16.431623+00:00"
+    "last_seen": "2026-12-20T11:50:25.007354+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/",
@@ -6287,7 +6315,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-19T11:42:16.431623+00:00"
+    "last_seen": "2026-12-20T11:50:25.007354+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/02/gbp511-vaccine-clinical-trial-begins/",
@@ -6300,7 +6328,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-19T11:42:16.431623+00:00"
+    "last_seen": "2026-12-20T11:50:25.007354+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
@@ -6314,7 +6342,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-19T11:42:16.431623+00:00"
+    "last_seen": "2026-12-20T11:50:25.007354+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts/",
@@ -6329,7 +6357,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-19T11:42:16.431623+00:00"
+    "last_seen": "2026-12-20T11:50:25.007354+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature/",
@@ -6342,7 +6370,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-19T11:42:16.431623+00:00"
+    "last_seen": "2026-12-20T11:50:25.007354+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/10/delivering-protein-nanoparticle-vaccines-via-mrna/",
