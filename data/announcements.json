@@ -1,5 +1,52 @@
 [
   {
+    "url": "https://arxiv.org/abs/2612.00998",
+    "title": "MRes-PIFM: Physics-Informed Flow Matching for Multi-Resolution Molecular Backmapping",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.00998v2 Announce Type: replace Abstract: Molecular dynamics (MD) simulations often employ coarse-grained (CG) models to access larger spatial and temporal scales. However, recovering all-atom (AA) structures from CG representations, commonly referred to as backmapping, remains critical for accurate energetic, thermodynamic, and kinetic analyses. Existing generative backmapping methods struggle to simultaneously satisfy CG constraints, generalize across CG resolutions, and preserve physical realism. We introduce MRes-PIFM, a physics-informed, SE(3)-equivariant flow-matching framework",
+    "published": "2026-12-21T05:00:00+00:00",
+    "matched": [
+      "folding",
+      "molecular dynamics",
+      "protein"
+    ],
+    "first_seen": "2026-12-21T14:38:03.097573+00:00",
+    "last_seen": "2026-12-21T14:38:03.097573+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773608v1?rss=1",
+    "title": "From Sequence to Mechanism: Interpretable Machine Learning and Multiscale Molecular Analysis of Spectral Tuning in Microbial Rhodopsins",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Microbial rhodopsins are light-sensitive membrane proteins widely used in optogenetics and bioengineering. Their functional properties are largely determined by the absorption maximum ({lambda}max), making accurate prediction and mechanistic understanding of spectral tuning essential for rational protein engineering. Experimental characterization of {lambda}max remains labor-intensive, whereas computational approaches such as molecular dynamics and hybrid quantum mechanics/molecular mechanics calculations are computationally demanding and difficult to scale. Although machine learning (ML) mode",
+    "published": "2026-12-21T00:00:00+00:00",
+    "matched": [
+      "molecular dynamics",
+      "protein",
+      "protein engineering",
+      "residue",
+      "sequence"
+    ],
+    "first_seen": "2026-12-21T14:38:03.097573+00:00",
+    "last_seen": "2026-12-21T14:38:03.097573+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775093v1?rss=1",
+    "title": "De novo designed protein induces p53-mediated anticancer activity",
+    "source": "bioRxiv Biochemistry",
+    "summary": "The tumor suppressor p53 is frequently inactivated in tumors through mechanisms such as mutation or through suppression of wild-type (WT) p53 by its negative regulator MDM2. Restoring WT p53 activity by inhibiting the MDM2-p53 interaction is therefore a promising therapeutic strategy. However, current approaches rely on small-molecule and peptide antagonists of MDM2, and none has resulted in an approved therapy. An alternative is to target the p53 transactivation domain (TAD) itself. Because the TAD is intrinsically disordered, it has remained undruggable by traditional structure-based approac",
+    "published": "2026-12-20T00:00:00+00:00",
+    "matched": [
+      "binder",
+      "crystal structure",
+      "de novo protein",
+      "peptide",
+      "protein",
+      "protein design"
+    ],
+    "first_seen": "2026-12-21T14:38:03.097573+00:00",
+    "last_seen": "2026-12-21T14:38:03.097573+00:00"
+  },
+  {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773933v1?rss=1",
     "title": "Acid chloride-based proximity labeling maps dynamic protein neighborhoods",
     "source": "bioRxiv Biochemistry",
@@ -11,7 +58,7 @@
       "proteome"
     ],
     "first_seen": "2026-12-20T11:50:25.007354+00:00",
-    "last_seen": "2026-12-20T11:50:25.007354+00:00"
+    "last_seen": "2026-12-21T14:38:03.097573+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774359v1?rss=1",
@@ -25,7 +72,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-20T11:50:25.007354+00:00",
-    "last_seen": "2026-12-20T11:50:25.007354+00:00"
+    "last_seen": "2026-12-21T14:38:03.097573+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.27676",
@@ -88,7 +135,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-19T11:42:16.431623+00:00",
-    "last_seen": "2026-12-20T11:50:25.007354+00:00"
+    "last_seen": "2026-12-21T14:38:03.097573+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774732v1?rss=1",
@@ -105,7 +152,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-19T11:42:16.431623+00:00",
-    "last_seen": "2026-12-20T11:50:25.007354+00:00"
+    "last_seen": "2026-12-21T14:38:03.097573+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.772873v1?rss=1",
@@ -179,7 +226,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-19T11:42:16.431623+00:00",
-    "last_seen": "2026-12-20T11:50:25.007354+00:00"
+    "last_seen": "2026-12-21T14:38:03.097573+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775095v1?rss=1",
@@ -193,7 +240,7 @@
       "protein"
     ],
     "first_seen": "2026-12-19T11:42:16.431623+00:00",
-    "last_seen": "2026-12-20T11:50:25.007354+00:00"
+    "last_seen": "2026-12-21T14:38:03.097573+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774941v1?rss=1",
@@ -209,7 +256,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-19T11:42:16.431623+00:00",
-    "last_seen": "2026-12-20T11:50:25.007354+00:00"
+    "last_seen": "2026-12-21T14:38:03.097573+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774979v1?rss=1",
@@ -222,7 +269,7 @@
       "protein"
     ],
     "first_seen": "2026-12-19T11:42:16.431623+00:00",
-    "last_seen": "2026-12-20T11:50:25.007354+00:00"
+    "last_seen": "2026-12-21T14:38:03.097573+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.25498",
@@ -383,7 +430,7 @@
       "protein"
     ],
     "first_seen": "2026-12-18T12:15:41.048330+00:00",
-    "last_seen": "2026-12-20T11:50:25.007354+00:00"
+    "last_seen": "2026-12-21T14:38:03.097573+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.23719",
@@ -905,7 +952,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-13T21:06:13.009193+00:00",
-    "last_seen": "2026-12-20T11:50:25.007354+00:00"
+    "last_seen": "2026-12-21T14:38:03.097573+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1?rss=1",
@@ -1471,7 +1518,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-07T18:49:21.739360+00:00",
-    "last_seen": "2026-12-20T11:50:25.007354+00:00"
+    "last_seen": "2026-12-21T14:38:03.097573+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.07777",
@@ -3137,7 +3184,7 @@
       "protein design"
     ],
     "first_seen": "2026-11-20T15:06:01.743168+00:00",
-    "last_seen": "2026-12-20T11:50:25.007354+00:00"
+    "last_seen": "2026-12-21T14:38:03.097573+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2610.26829",
@@ -6289,7 +6336,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-20T11:50:25.007354+00:00"
+    "last_seen": "2026-12-21T14:38:03.097573+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/06/custom-computing-for-the-next-generation-of-protein-design/",
@@ -6302,7 +6349,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-20T11:50:25.007354+00:00"
+    "last_seen": "2026-12-21T14:38:03.097573+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/",
@@ -6315,7 +6362,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-20T11:50:25.007354+00:00"
+    "last_seen": "2026-12-21T14:38:03.097573+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/02/gbp511-vaccine-clinical-trial-begins/",
@@ -6328,7 +6375,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-20T11:50:25.007354+00:00"
+    "last_seen": "2026-12-21T14:38:03.097573+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
@@ -6342,7 +6389,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-20T11:50:25.007354+00:00"
+    "last_seen": "2026-12-21T14:38:03.097573+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts/",
@@ -6357,7 +6404,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-20T11:50:25.007354+00:00"
+    "last_seen": "2026-12-21T14:38:03.097573+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature/",
@@ -6370,7 +6417,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-20T11:50:25.007354+00:00"
+    "last_seen": "2026-12-21T14:38:03.097573+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/10/delivering-protein-nanoparticle-vaccines-via-mrna/",
