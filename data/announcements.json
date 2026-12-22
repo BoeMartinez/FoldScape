@@ -1,5 +1,117 @@
 [
   {
+    "url": "https://arxiv.org/abs/2612.31412",
+    "title": "BindSeed: an agentic cross-species molecular-surface seed platform for de novo protein binder design",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.31412v1 Announce Type: new Abstract: Protein molecular surfaces encode determinants of molecular recognition, but MaSIF-seed-based binder design remains difficult to deploy at scale. We present BindSeed, a cross-species resource of reusable molecular-surface seeds for surface- fingerprint-guided protein binder design. The resource contains 71,994 protein structures and 397,654 {\\alpha}-helical fragments from human, mouse, cat and dog. In a paired seed benchmark, BindSeed produced higher neural-network and descriptor scores than SURFACE-Bind at 14 of 15 and 13 of 15 matched sites, re",
+    "published": "2026-12-22T05:00:00+00:00",
+    "matched": [
+      "binder",
+      "de novo protein",
+      "folding",
+      "protein",
+      "protein structure",
+      "rfdiffusion"
+    ],
+    "first_seen": "2026-12-22T13:43:47.278333+00:00",
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.31601",
+    "title": "Are protein structures predicted by AlphaFold2 physically realistic or artificial?",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.31601v1 Announce Type: new Abstract: The Protein Data Bank (PDB) is the world's largest archive of protein structures derived from experimental data and provides important validation reports for new deposits. The validation of the latest version of AlphaFold2 with the same highly permissive thresholds as in commonly used MolProbity software detected unrealistic geometry in all (more than 241 million) predictions. The issues include deviations of bond lengths and angles from their expected values, and serious atomic clashes with overlaps of van der Waals balls of at least 0.4 Angstro",
+    "published": "2026-12-22T05:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "folding",
+      "protein",
+      "protein structure"
+    ],
+    "first_seen": "2026-12-22T13:43:47.278333+00:00",
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.32021",
+    "title": "A Fold Within a Fold: Protecting Sensitive Biomolecular Designs via Protein Steganography",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.32021v1 Announce Type: cross Abstract: AI-driven protein design increasingly relies on multi-stage workflows in which backbones and sequences pass among generative models, inverse-folding tools, structure predictors, shared infrastructure, and collaborators. These intermediate artifacts encode fold-level design intent and can seed candidate libraries, making them valuable biomolecular assets. Yet exchanging them in explicit backbone or sequence form exposes the underlying asset's identity and design intent. We introduce protein steganography, a protein-native representation layer th",
+    "published": "2026-12-22T05:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "folding",
+      "protein",
+      "protein design",
+      "proteinmpnn",
+      "sequence"
+    ],
+    "first_seen": "2026-12-22T13:43:47.278333+00:00",
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.33788",
+    "title": "Online Search-Augmented Reinforcement Post-Training for All-Atom Protein Design",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.33788v1 Announce Type: cross Abstract: Improving pretrained all-atom protein generators toward downstream biophysical objectives remains challenging. Reinforcement-based post-training can adapt the generator but is expensive for long denoising trajectories, while inference-time search improves candidate quality without updating the model. We introduce Search-Augmented Reinforcement Post-Training (SARP), which combines trajectory-free endpoint-based reinforcement with temporary supervision on high-reward endpoints discovered through reward-guided search. Across small-molecule binder,",
+    "published": "2026-12-22T05:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "binder",
+      "enzyme",
+      "ligand",
+      "protein",
+      "protein design"
+    ],
+    "first_seen": "2026-12-22T13:43:47.278333+00:00",
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2506.17857",
+    "title": "AbRank: A Benchmark for Generalizable Antibody-Antigen Binding Prediction",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2506.17857v3 Announce Type: replace Abstract: Accurate prediction of antibody-antigen binding affinity can guide therapeutic design and vaccine development. Yet fragmented datasets, measurement noise, heterogeneous assays and study-specific splits make it difficult to assess how well predictors generalize to unfamiliar antibodies and antigens. We introduce AbRank, a unified benchmark integrating 430,636 experimental measurements across 192 antigen groups and 851 structural scaffolds. Its ranking-based framework accounts for experimental uncertainty and encompasses three complementary tas",
+    "published": "2026-12-22T05:00:00+00:00",
+    "matched": [
+      "antibody",
+      "binder",
+      "binding affinity"
+    ],
+    "first_seen": "2026-12-22T13:43:47.278333+00:00",
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2609.36354",
+    "title": "Explainability from Training with Applications to TCR-Epitope Prediction",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2609.36354v2 Announce Type: replace-cross Abstract: Deep learning models have achieved strong performance in artificial intelligence for science, yet their black-box nature limits our understanding of how they learn scientific tasks. Existing methods for interpretability provide limited insight into how models organize evidence and evolve during learning. We introduce Explainability from Training (EFT), a model-agnostic paradigm that traces model interpretation during training to explain why models rely on specific features and how they organize these features as predictive evidence. We ",
+    "published": "2026-12-22T05:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "boltz",
+      "epitope",
+      "peptide"
+    ],
+    "first_seen": "2026-12-22T13:43:47.278333+00:00",
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.773859v1?rss=1",
+    "title": "A structural atlas of catalytic-site organisation across the human papain fold",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Human papain-fold proteins catalyse reactions ranging from peptide-bond hydrolysis to protein crosslinking and acyl transfer, yet how a common fold accommodates this functional diversity remains poorly understood. Here, we establish a structural atlas of the human papain fold to examine how catalytic and substrate-contacting residues are organised. Using AlphaFold models and all-against-all structural alignments, we compare 170 human papain-fold domains and assign 164 to 20 structural families. We find that the nucleophile occupies a largely conserved structural position. By contrast, the cata",
+    "published": "2026-12-22T00:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "catalytic",
+      "enzyme",
+      "ligand",
+      "peptide",
+      "protein"
+    ],
+    "first_seen": "2026-12-22T13:43:47.278333+00:00",
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+  },
+  {
     "url": "https://arxiv.org/abs/2612.00998",
     "title": "MRes-PIFM: Physics-Informed Flow Matching for Multi-Resolution Molecular Backmapping",
     "source": "arXiv q-bio.BM",
@@ -30,6 +142,110 @@
     "last_seen": "2026-12-21T14:38:03.097573+00:00"
   },
   {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775582v1?rss=1",
+    "title": "Scoring-Function Decomposition Reveals Divergent Binding-Site Rankings in RNA-Targeted Virtual Screening of SARS-CoV-2 SL4",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "RNA-targeted virtual screening is confounded by heterogeneous binding sites and empirical scoring functions, yet how these factors influence compound prioritization within a single RNA target remains poorly characterized. Using SARS-CoV-2 stem-loop 4 (SL4; PDB entry 8CQ1), we screened 2,003 compounds with documented ROBIN nucleic acid-target activity against four structurally distinct regions of the same hairpin. Five cross-region candidates were characterized by density functional theory, site-specific re-docking, structural-class analysis, and chemical-space profiling. The aggregate RxDock s",
+    "published": "2026-12-21T00:00:00+00:00",
+    "matched": [
+      "binding affinity",
+      "docking",
+      "molecular dynamics"
+    ],
+    "first_seen": "2026-12-22T13:43:47.278333+00:00",
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775253v1?rss=1",
+    "title": "Data Leakage and Evaluation Bias in Protein Function Prediction with Protein Language Models",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Protein language models (PLMs) have been widely reported to outperform traditional alignment-based methods for protein function prediction, even for sequences in the \"twilight zone\" of low sequence identity. However, these claims rest on evaluation protocols that may systematically inflate performance through two mechanisms: multi-label bias in the F1-score and data leakage from pretraining corpora. Recent work has begun to quantify leakage in property prediction and protein-protein interaction tasks, but its consequences for protein function prediction remain under-examined. We conducted a co",
+    "published": "2026-12-21T00:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein language model",
+      "sequence"
+    ],
+    "first_seen": "2026-12-22T13:43:47.278333+00:00",
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.774794v1?rss=1",
+    "title": "Generative AI models imprint signatures on protein sequences",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "As AI-designed proteins increasingly enter biological research, tracing their origins is vital for provenance transparency, reliable data reuse and biosecurity oversight, yet how much origin information persists in amino-acid sequences alone remains unclear. Here we use protein language model representations to investigate sequence-based detection and source attribution across 30 generators. Under the original generation settings, our detectors distinguish AI-generated from natural proteins with a mean AUROC of 0.968 across generators excluded from training. Detection remains strong after matc",
+    "published": "2026-12-21T00:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein language model",
+      "sequence"
+    ],
+    "first_seen": "2026-12-22T13:43:47.278333+00:00",
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773527v1?rss=1",
+    "title": "Explainable and Confidence-Aware Reverse Vaccinology for Prioritizing a MultiEpitope Vaccine Candidate against Multidrug-Resistant Elizabethkingia miricola",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Antimicrobial resistance has increased the need for preventive strategies against emerging multidrug-resistant opportunistic pathogens, including Elizabethkingia miricola. Being an emerging opportunistic pathogen of poorly understood nature, E. miricola requires an urgent need to study possible preventive measures. However, vaccine development against E. miricola remains limited, particularly with respect to systematic antigen prioritization and explainable machine-learning-assisted epitope selection. This study aimed to identify and prioritize potential vaccine candidates against E. miricola ",
+    "published": "2026-12-21T00:00:00+00:00",
+    "matched": [
+      "docking",
+      "epitope",
+      "molecular dynamics",
+      "protein",
+      "proteome",
+      "sequence"
+    ],
+    "first_seen": "2026-12-22T13:43:47.278333+00:00",
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775322v1?rss=1",
+    "title": "Closed-end gene prediction generates antisense shadow candidates in the human gut microbiome protein catalog",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Many proteins encoded by gut bacteria lack functional annotation. Among these, orphan genes, which lack detectable homologs outside their species, have attracted interest as a potential source of adaptation and new protein functions. However, some predicted orphan genes may result from gene prediction errors. In this study, we clustered the 631,104 predicted orphan proteins using sparse autoencoder (SAE) features derived from the protein language model ESMC-6B. Proteins in two of the four clusters were often found in highly fragmented metagenome-assembled genomes (MAGs) and were enriched for p",
+    "published": "2026-12-21T00:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein language model",
+      "sequence"
+    ],
+    "first_seen": "2026-12-22T13:43:47.278333+00:00",
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.774087v1?rss=1",
+    "title": "In Silico Profiling of Pollutant Interactions with Mitochondrial Proteins and a Graphene Oxide-Based Carbonaceous Surface Model",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Polycyclic aromatic hydrocarbons (PAHs) are ubiquitous contaminants of incomplete combustion, associated with carbonaceous particulate matter, transformation products and airborne nanoparticulate-associated emerging contaminants. These pollutants can cause mitochondrial toxicity, while association with carbonaceous particles may affect their biological availability. Recent work on nanoplastics and airborne nanoparticulates indicates particle-specific effects on mitochondrial homeostasis, oxidative stress and mitoepigenetic responses, and our earlier observations showed distinct mitochondrial o",
+    "published": "2026-12-21T00:00:00+00:00",
+    "matched": [
+      "docking",
+      "ligand",
+      "molecular dynamics",
+      "protein"
+    ],
+    "first_seen": "2026-12-22T13:43:47.278333+00:00",
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773885v1?rss=1",
+    "title": "All-atom biomolecular foundation models learn biological handedness, not 3D chirality",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Three-dimensional chirality governs drug potency and macromolecular folding, yet whether all-atom foundation models learn chiral physics or reflect biological handedness bias remains untested. Across six open-weight architectures and four scales, every model silently rewrites disfavored stereoisomers into pocket-preferred hands (chiral laundering), inverting distomers 2.3- to 5.3-fold more often than eutomers. Reading this rewriting direction alone selects the active enantiomer in 43 of 51 activity cliffs and generalizes to 2024-2026 patents, while the same prior disrupts de novo design, atrop",
+    "published": "2026-12-21T00:00:00+00:00",
+    "matched": [
+      "boltz",
+      "folding",
+      "ligand",
+      "peptide",
+      "protein"
+    ],
+    "first_seen": "2026-12-22T13:43:47.278333+00:00",
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+  },
+  {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775093v1?rss=1",
     "title": "De novo designed protein induces p53-mediated anticancer activity",
     "source": "bioRxiv Biochemistry",
@@ -44,7 +260,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-21T14:38:03.097573+00:00",
-    "last_seen": "2026-12-21T14:38:03.097573+00:00"
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773933v1?rss=1",
@@ -58,7 +274,7 @@
       "proteome"
     ],
     "first_seen": "2026-12-20T11:50:25.007354+00:00",
-    "last_seen": "2026-12-21T14:38:03.097573+00:00"
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774359v1?rss=1",
@@ -72,7 +288,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-20T11:50:25.007354+00:00",
-    "last_seen": "2026-12-21T14:38:03.097573+00:00"
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.27676",
@@ -226,7 +442,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-19T11:42:16.431623+00:00",
-    "last_seen": "2026-12-21T14:38:03.097573+00:00"
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775095v1?rss=1",
@@ -240,7 +456,7 @@
       "protein"
     ],
     "first_seen": "2026-12-19T11:42:16.431623+00:00",
-    "last_seen": "2026-12-21T14:38:03.097573+00:00"
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774941v1?rss=1",
@@ -256,7 +472,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-19T11:42:16.431623+00:00",
-    "last_seen": "2026-12-21T14:38:03.097573+00:00"
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774979v1?rss=1",
@@ -269,7 +485,7 @@
       "protein"
     ],
     "first_seen": "2026-12-19T11:42:16.431623+00:00",
-    "last_seen": "2026-12-21T14:38:03.097573+00:00"
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.25498",
@@ -952,7 +1168,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-13T21:06:13.009193+00:00",
-    "last_seen": "2026-12-21T14:38:03.097573+00:00"
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1?rss=1",
@@ -1518,7 +1734,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-07T18:49:21.739360+00:00",
-    "last_seen": "2026-12-21T14:38:03.097573+00:00"
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.07777",
@@ -3184,7 +3400,7 @@
       "protein design"
     ],
     "first_seen": "2026-11-20T15:06:01.743168+00:00",
-    "last_seen": "2026-12-21T14:38:03.097573+00:00"
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2610.26829",
@@ -6336,7 +6552,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-21T14:38:03.097573+00:00"
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/06/custom-computing-for-the-next-generation-of-protein-design/",
@@ -6349,7 +6565,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-21T14:38:03.097573+00:00"
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/",
@@ -6362,7 +6578,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-21T14:38:03.097573+00:00"
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/02/gbp511-vaccine-clinical-trial-begins/",
@@ -6375,7 +6591,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-21T14:38:03.097573+00:00"
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
@@ -6389,7 +6605,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-21T14:38:03.097573+00:00"
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts/",
@@ -6404,7 +6620,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-21T14:38:03.097573+00:00"
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature/",
@@ -6417,7 +6633,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-21T14:38:03.097573+00:00"
+    "last_seen": "2026-12-22T13:43:47.278333+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/10/delivering-protein-nanoparticle-vaccines-via-mrna/",
