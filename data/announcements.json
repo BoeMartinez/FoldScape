@@ -1,5 +1,49 @@
 [
   {
+    "url": "https://arxiv.org/abs/2612.25498",
+    "title": "Allosteric pathways revisited: conduction without a dominant path",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.25498v2 Announce Type: replace Abstract: Allostery allows a perturbation at one site to alter protein function at a distant site, but how propagation relates to function, and whether it follows one dominant pathway, remain unsettled. We revisit anisotropic thermal diffusion (ATD), a non-equilibrium molecular dynamics method tracking kinetic energy redistribution after heating one residue. We build residue networks from force-field interaction energies, structural contacts, and ESM Cambrian language-model substitution responses from sequence alone. The graph Laplacian gives transient",
+    "published": "2026-12-23T05:00:00+00:00",
+    "matched": [
+      "ligand",
+      "molecular dynamics",
+      "protein",
+      "residue",
+      "sequence"
+    ],
+    "first_seen": "2026-12-17T12:40:01.960023+00:00",
+    "last_seen": "2026-12-23T13:22:13.059690+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.37254",
+    "title": "AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.37254v1 Announce Type: new Abstract: Learning from protein surfaces is a powerful paradigm comprising two stages: constructing a geometric representation and learning from it. Triangulated molecular surfaces have played a central role in the former, enabling strong predictive performance at the cost of computationally demanding preprocessing. To remove this bottleneck, we introduce AlphaSurf, a simplicial complex proxy for molecular surfaces derived from the boundary of the $\\alpha$-complex. Our proxy is optimal in size and computational time, while preserving the essential geometri",
+    "published": "2026-12-23T05:00:00+00:00",
+    "matched": [
+      "molecular dynamics",
+      "protein"
+    ],
+    "first_seen": "2026-12-23T13:22:13.059690+00:00",
+    "last_seen": "2026-12-23T13:22:13.059690+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.37480",
+    "title": "Non-parametric diffusion models for proteins",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.37480v1 Announce Type: cross Abstract: Most modern generative protein design methods rely on neural networks. Can new proteins instead be generated directly from data? Diffusion models offer a natural setting for non-parametric generation: recurring local geometry in proteins can guide denoising across scales without copying training structures. We introduce OracleDiff, a family of protein diffusion models that constructs an approximate denoiser from known structures. At each step, OracleDiff retrieves and averages fragments across unrelated proteins to assemble new structures. With",
+    "published": "2026-12-23T05:00:00+00:00",
+    "matched": [
+      "folding",
+      "protein",
+      "protein design",
+      "sequence"
+    ],
+    "first_seen": "2026-12-23T13:22:13.059690+00:00",
+    "last_seen": "2026-12-23T13:22:13.059690+00:00"
+  },
+  {
     "url": "https://arxiv.org/abs/2612.31412",
     "title": "BindSeed: an agentic cross-species molecular-surface seed platform for de novo protein binder design",
     "source": "arXiv q-bio.BM",
@@ -109,7 +153,7 @@
       "protein"
     ],
     "first_seen": "2026-12-22T13:43:47.278333+00:00",
-    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+    "last_seen": "2026-12-23T13:22:13.059690+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.00998",
@@ -153,7 +197,7 @@
       "molecular dynamics"
     ],
     "first_seen": "2026-12-22T13:43:47.278333+00:00",
-    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+    "last_seen": "2026-12-23T13:22:13.059690+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775253v1?rss=1",
@@ -167,7 +211,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-22T13:43:47.278333+00:00",
-    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+    "last_seen": "2026-12-23T13:22:13.059690+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.774794v1?rss=1",
@@ -181,7 +225,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-22T13:43:47.278333+00:00",
-    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+    "last_seen": "2026-12-23T13:22:13.059690+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773527v1?rss=1",
@@ -198,7 +242,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-22T13:43:47.278333+00:00",
-    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+    "last_seen": "2026-12-23T13:22:13.059690+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775322v1?rss=1",
@@ -212,7 +256,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-22T13:43:47.278333+00:00",
-    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+    "last_seen": "2026-12-23T13:22:13.059690+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.774087v1?rss=1",
@@ -227,7 +271,7 @@
       "protein"
     ],
     "first_seen": "2026-12-22T13:43:47.278333+00:00",
-    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+    "last_seen": "2026-12-23T13:22:13.059690+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773885v1?rss=1",
@@ -243,7 +287,7 @@
       "protein"
     ],
     "first_seen": "2026-12-22T13:43:47.278333+00:00",
-    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+    "last_seen": "2026-12-23T13:22:13.059690+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775093v1?rss=1",
@@ -260,7 +304,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-21T14:38:03.097573+00:00",
-    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+    "last_seen": "2026-12-23T13:22:13.059690+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773933v1?rss=1",
@@ -274,7 +318,7 @@
       "proteome"
     ],
     "first_seen": "2026-12-20T11:50:25.007354+00:00",
-    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+    "last_seen": "2026-12-23T13:22:13.059690+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774359v1?rss=1",
@@ -288,7 +332,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-20T11:50:25.007354+00:00",
-    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+    "last_seen": "2026-12-23T13:22:13.059690+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.27676",
@@ -442,7 +486,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-19T11:42:16.431623+00:00",
-    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+    "last_seen": "2026-12-23T13:22:13.059690+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775095v1?rss=1",
@@ -456,7 +500,7 @@
       "protein"
     ],
     "first_seen": "2026-12-19T11:42:16.431623+00:00",
-    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+    "last_seen": "2026-12-23T13:22:13.059690+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774941v1?rss=1",
@@ -472,7 +516,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-19T11:42:16.431623+00:00",
-    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+    "last_seen": "2026-12-23T13:22:13.059690+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774979v1?rss=1",
@@ -485,23 +529,7 @@
       "protein"
     ],
     "first_seen": "2026-12-19T11:42:16.431623+00:00",
-    "last_seen": "2026-12-22T13:43:47.278333+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.25498",
-    "title": "Allosteric pathways revisited: conduction without a dominant path",
-    "source": "arXiv q-bio.BM",
-    "summary": "arXiv:2612.25498v1 Announce Type: new Abstract: Allostery allows a perturbation at one site to alter protein function at a distant site, but how propagation relates to the change in function remains poorly understood, and whether it follows one dominant pathway is unclear. We revisit anisotropic thermal diffusion (ATD), a non-equilibrium molecular dynamics method tracking kinetic energy redistribution after heating one residue. Inspired by ATD, we construct residue networks from three types of information: force-field interaction energies, structural contacts, and protein language-model substi",
-    "published": "2026-12-17T05:00:00+00:00",
-    "matched": [
-      "ligand",
-      "molecular dynamics",
-      "protein",
-      "residue",
-      "sequence"
-    ],
-    "first_seen": "2026-12-17T12:40:01.960023+00:00",
-    "last_seen": "2026-12-17T12:40:01.960023+00:00"
+    "last_seen": "2026-12-23T13:22:13.059690+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.25654",
@@ -1168,7 +1196,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-13T21:06:13.009193+00:00",
-    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+    "last_seen": "2026-12-23T13:22:13.059690+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1?rss=1",
@@ -1734,7 +1762,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-07T18:49:21.739360+00:00",
-    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+    "last_seen": "2026-12-23T13:22:13.059690+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.07777",
@@ -3400,7 +3428,7 @@
       "protein design"
     ],
     "first_seen": "2026-11-20T15:06:01.743168+00:00",
-    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+    "last_seen": "2026-12-23T13:22:13.059690+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2610.26829",
@@ -6552,7 +6580,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+    "last_seen": "2026-12-23T13:22:13.059690+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/06/custom-computing-for-the-next-generation-of-protein-design/",
@@ -6565,7 +6593,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+    "last_seen": "2026-12-23T13:22:13.059690+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/",
@@ -6578,7 +6606,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+    "last_seen": "2026-12-23T13:22:13.059690+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/02/gbp511-vaccine-clinical-trial-begins/",
@@ -6591,7 +6619,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+    "last_seen": "2026-12-23T13:22:13.059690+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
@@ -6605,7 +6633,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+    "last_seen": "2026-12-23T13:22:13.059690+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts/",
@@ -6620,7 +6648,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+    "last_seen": "2026-12-23T13:22:13.059690+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature/",
@@ -6633,7 +6661,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-22T13:43:47.278333+00:00"
+    "last_seen": "2026-12-23T13:22:13.059690+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/10/delivering-protein-nanoparticle-vaccines-via-mrna/",
