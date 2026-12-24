@@ -6,7 +6,7 @@
       "description": "Open source code for AlphaFold 2.",
       "url": "https://github.com/google-deepmind/alphafold",
       "stars": 14994,
-      "forks": 2971,
+      "forks": 2972,
       "last_updated": "2026-04-22T17:58:21+00:00",
       "created_at": "2021-06-17T14:06:06+00:00",
       "language": "Python",
@@ -26,10 +26,10 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:19:58.072293",
-      "star_velocity_7d": 11,
+      "first_tracked": "2026-12-24T13:29:34.268163",
+      "star_velocity_7d": 9,
       "star_velocity_30d": 0,
-      "trending": true
+      "trending": false
     }
   },
   {
@@ -38,7 +38,7 @@
       "name": "alphafold3",
       "description": "AlphaFold 3 inference pipeline.",
       "url": "https://github.com/google-deepmind/alphafold3",
-      "stars": 8908,
+      "stars": 8915,
       "forks": 1438,
       "last_updated": "2026-12-21T12:14:01+00:00",
       "created_at": "2024-11-11T10:38:11+00:00",
@@ -59,8 +59,8 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:19:59.844180",
-      "star_velocity_7d": 32,
+      "first_tracked": "2026-12-24T13:29:35.923674",
+      "star_velocity_7d": 35,
       "star_velocity_30d": 0,
       "trending": true
     }
@@ -96,7 +96,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:20:01.567014",
+      "first_tracked": "2026-12-24T13:29:37.578707",
       "star_velocity_7d": 3,
       "star_velocity_30d": 0,
       "trending": false
@@ -136,7 +136,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:20:03.413514",
+      "first_tracked": "2026-12-24T13:29:39.326627",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -187,7 +187,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:20:05.232571",
+      "first_tracked": "2026-12-24T13:29:41.004386",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -229,7 +229,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:20:06.932591",
+      "first_tracked": "2026-12-24T13:29:42.648733",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -262,7 +262,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:20:08.571661",
+      "first_tracked": "2026-12-24T13:29:44.259686",
       "star_velocity_7d": 4,
       "star_velocity_30d": 0,
       "trending": false
@@ -295,7 +295,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:20:10.272405",
+      "first_tracked": "2026-12-24T13:29:45.876874",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -328,7 +328,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:20:12.001608",
+      "first_tracked": "2026-12-24T13:29:47.493400",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -341,7 +341,7 @@
       "description": "AFusion: AlphaFold 3 GUI & Toolkit with Visualization",
       "url": "https://github.com/Hanziwww/AlphaFold3-GUI",
       "stars": 177,
-      "forks": 19,
+      "forks": 20,
       "last_updated": "2025-09-21T03:58:28+00:00",
       "created_at": "2024-11-14T12:16:14+00:00",
       "language": "Python",
@@ -361,7 +361,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:20:13.715066",
+      "first_tracked": "2026-12-24T13:29:49.075261",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -394,7 +394,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:20:15.402748",
+      "first_tracked": "2026-12-24T13:29:50.662664",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -427,7 +427,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:20:17.110030",
+      "first_tracked": "2026-12-24T13:29:52.308399",
       "star_velocity_7d": 1,
       "star_velocity_30d": 0,
       "trending": false
@@ -468,7 +468,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:20:18.887787",
+      "first_tracked": "2026-12-24T13:29:53.948469",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -501,7 +501,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:20:20.612319",
+      "first_tracked": "2026-12-24T13:29:55.562122",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -534,7 +534,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:20:22.465844",
+      "first_tracked": "2026-12-24T13:29:57.194028",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -567,8 +567,8 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:20:25.345866",
-      "star_velocity_7d": 1,
+      "first_tracked": "2026-12-24T13:29:59.736487",
+      "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
     }
@@ -600,7 +600,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:20:26.991709",
+      "first_tracked": "2026-12-24T13:30:01.360514",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -638,7 +638,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:20:30.776762",
+      "first_tracked": "2026-12-24T13:30:05.132879",
       "star_velocity_7d": 1,
       "star_velocity_30d": 0,
       "trending": false
@@ -677,7 +677,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:20:32.489684",
+      "first_tracked": "2026-12-24T13:30:06.884975",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -720,8 +720,8 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:20:36.067487",
-      "star_velocity_7d": 313,
+      "first_tracked": "2026-12-24T13:30:10.465797",
+      "star_velocity_7d": 317,
       "star_velocity_30d": 0,
       "trending": true
     }
@@ -765,7 +765,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:20:37.839033",
+      "first_tracked": "2026-12-24T13:30:12.133588",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -811,7 +811,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:20:40.808366",
+      "first_tracked": "2026-12-24T13:30:15.017468",
       "star_velocity_7d": 2,
       "star_velocity_30d": 0,
       "trending": false
@@ -865,8 +865,8 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:20:42.573942",
-      "star_velocity_7d": 3,
+      "first_tracked": "2026-12-24T13:30:16.712645",
+      "star_velocity_7d": 2,
       "star_velocity_30d": 0,
       "trending": false
     }
@@ -898,7 +898,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:20:44.275616",
+      "first_tracked": "2026-12-24T13:30:18.361840",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -931,7 +931,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:20:46.003886",
+      "first_tracked": "2026-12-24T13:30:19.988660",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -972,7 +972,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:20:47.821395",
+      "first_tracked": "2026-12-24T13:30:21.805010",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -1005,7 +1005,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:20:49.500584",
+      "first_tracked": "2026-12-24T13:30:23.480887",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -1038,8 +1038,8 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:20:51.172860",
-      "star_velocity_7d": 1,
+      "first_tracked": "2026-12-24T13:30:25.077300",
+      "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
     }
@@ -1071,7 +1071,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:20:52.905414",
+      "first_tracked": "2026-12-24T13:30:26.699782",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -1085,7 +1085,7 @@
       "url": "https://github.com/moritztng/tt-bio",
       "stars": 147,
       "forks": 18,
-      "last_updated": "2026-12-23T13:01:03+00:00",
+      "last_updated": "2026-12-24T10:07:46+00:00",
       "created_at": "2025-03-23T21:08:48+00:00",
       "language": "Python",
       "license": "MIT License",
@@ -1113,7 +1113,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:20:54.656467",
+      "first_tracked": "2026-12-24T13:30:28.302166",
       "star_velocity_7d": 2,
       "star_velocity_30d": 0,
       "trending": false
@@ -1146,7 +1146,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:20:56.384054",
+      "first_tracked": "2026-12-24T13:30:29.961298",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -1182,7 +1182,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:00.363419",
+      "first_tracked": "2026-12-24T13:30:33.612151",
       "star_velocity_7d": -1,
       "star_velocity_30d": 0,
       "trending": false
@@ -1194,7 +1194,7 @@
       "name": "BindCraft",
       "description": "User friendly and accurate binder design pipeline",
       "url": "https://github.com/martinpacesa/BindCraft",
-      "stars": 1284,
+      "stars": 1285,
       "forks": 285,
       "last_updated": "2026-09-21T09:13:05+00:00",
       "created_at": "2024-09-18T10:45:09+00:00",
@@ -1221,8 +1221,8 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:02.097125",
-      "star_velocity_7d": 1,
+      "first_tracked": "2026-12-24T13:30:35.333037",
+      "star_velocity_7d": 2,
       "star_velocity_30d": 0,
       "trending": false
     }
@@ -1233,8 +1233,8 @@
       "name": "ColabDesign",
       "description": "Making Protein Design accessible to all via Google Colab! ",
       "url": "https://github.com/sokrypton/ColabDesign",
-      "stars": 958,
-      "forks": 238,
+      "stars": 959,
+      "forks": 239,
       "last_updated": "2026-10-14T02:57:57+00:00",
       "created_at": "2022-02-02T03:43:06+00:00",
       "language": "Python",
@@ -1254,8 +1254,8 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:03.849813",
-      "star_velocity_7d": 2,
+      "first_tracked": "2026-12-24T13:30:36.960699",
+      "star_velocity_7d": 3,
       "star_velocity_30d": 0,
       "trending": false
     }
@@ -1287,7 +1287,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:05.510559",
+      "first_tracked": "2026-12-24T13:30:38.662624",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -1299,7 +1299,7 @@
       "name": "RFD4-Proteina",
       "description": "Generative biopolymer design with rich conditioning. ",
       "url": "https://github.com/RosettaCommons/RFD4-Proteina",
-      "stars": 671,
+      "stars": 670,
       "forks": 109,
       "last_updated": "2026-12-13T22:59:20+00:00",
       "created_at": "2026-09-25T20:54:32+00:00",
@@ -1320,8 +1320,8 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:07.211158",
-      "star_velocity_7d": 5,
+      "first_tracked": "2026-12-24T13:30:40.257993",
+      "star_velocity_7d": 4,
       "star_velocity_30d": 0,
       "trending": false
     }
@@ -1353,8 +1353,8 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:08.902832",
-      "star_velocity_7d": 3,
+      "first_tracked": "2026-12-24T13:30:41.927430",
+      "star_velocity_7d": 2,
       "star_velocity_30d": 0,
       "trending": false
     }
@@ -1386,7 +1386,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:10.671365",
+      "first_tracked": "2026-12-24T13:30:43.614781",
       "star_velocity_7d": 1,
       "star_velocity_30d": 0,
       "trending": false
@@ -1398,8 +1398,8 @@
       "name": "awesome-bio-agent-skills",
       "description": "A curated collection of AI agent skills for biomedical research, covering genomics, proteomics, single-cell analysis, clinical AI, and protein design.",
       "url": "https://github.com/BioTender-max/awesome-bio-agent-skills",
-      "stars": 249,
-      "forks": 46,
+      "stars": 251,
+      "forks": 47,
       "last_updated": "2026-12-19T15:03:32+00:00",
       "created_at": "2026-05-25T15:23:19+00:00",
       "language": "Python",
@@ -1440,8 +1440,8 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:12.469679",
-      "star_velocity_7d": 6,
+      "first_tracked": "2026-12-24T13:30:45.282454",
+      "star_velocity_7d": 8,
       "star_velocity_30d": 0,
       "trending": false
     }
@@ -1477,7 +1477,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:14.173056",
+      "first_tracked": "2026-12-24T13:30:46.994400",
       "star_velocity_7d": 2,
       "star_velocity_30d": 0,
       "trending": false
@@ -1510,7 +1510,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:15.913780",
+      "first_tracked": "2026-12-24T13:30:48.628135",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -1548,7 +1548,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:17.655432",
+      "first_tracked": "2026-12-24T13:30:50.282887",
       "star_velocity_7d": 1,
       "star_velocity_30d": 0,
       "trending": false
@@ -1560,7 +1560,7 @@
       "name": "protein-design-skills",
       "description": "Claude Code skills for protein design",
       "url": "https://github.com/adaptyvbio/protein-design-skills",
-      "stars": 176,
+      "stars": 177,
       "forks": 26,
       "last_updated": "2026-06-11T20:17:33+00:00",
       "created_at": "2026-01-15T19:56:25+00:00",
@@ -1586,8 +1586,8 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:19.450494",
-      "star_velocity_7d": 0,
+      "first_tracked": "2026-12-24T13:30:51.971477",
+      "star_velocity_7d": 1,
       "star_velocity_30d": 0,
       "trending": false
     }
@@ -1624,7 +1624,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:21.253439",
+      "first_tracked": "2026-12-24T13:30:53.792693",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -1657,7 +1657,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:22.965569",
+      "first_tracked": "2026-12-24T13:30:55.385854",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -1690,7 +1690,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:24.664772",
+      "first_tracked": "2026-12-24T13:30:57.072763",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -1730,7 +1730,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:26.412178",
+      "first_tracked": "2026-12-24T13:30:58.714717",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -1767,7 +1767,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:28.141248",
+      "first_tracked": "2026-12-24T13:31:00.350929",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -1800,7 +1800,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:29.810850",
+      "first_tracked": "2026-12-24T13:31:02.026736",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -1835,7 +1835,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:31.590173",
+      "first_tracked": "2026-12-24T13:31:03.692550",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -1883,7 +1883,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:33.333901",
+      "first_tracked": "2026-12-24T13:31:05.334497",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -1895,8 +1895,8 @@
       "name": "AiCE",
       "description": "Predicting high-fitness mutations based on protein inverse folding models",
       "url": "https://github.com/ScorpioLea/AiCE",
-      "stars": 1160,
-      "forks": 187,
+      "stars": 1166,
+      "forks": 193,
       "last_updated": "2025-09-30T03:16:29+00:00",
       "created_at": "2025-01-30T12:38:57+00:00",
       "language": "Jupyter Notebook",
@@ -1916,8 +1916,8 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:36.030746",
-      "star_velocity_7d": 10,
+      "first_tracked": "2026-12-24T13:31:07.888301",
+      "star_velocity_7d": 16,
       "star_velocity_30d": 0,
       "trending": true
     }
@@ -1952,8 +1952,8 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:37.798295",
-      "star_velocity_7d": 2,
+      "first_tracked": "2026-12-24T13:31:09.541092",
+      "star_velocity_7d": 1,
       "star_velocity_30d": 0,
       "trending": false
     }
@@ -1964,7 +1964,7 @@
       "name": "SaProt",
       "description": "Saprot: Protein Language Model with Structural Alphabet (AA+3Di)",
       "url": "https://github.com/westlake-repl/SaProt",
-      "stars": 650,
+      "stars": 651,
       "forks": 75,
       "last_updated": "2026-03-08T13:25:39+00:00",
       "created_at": "2023-10-02T03:02:54+00:00",
@@ -1998,8 +1998,8 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:41.028236",
-      "star_velocity_7d": 0,
+      "first_tracked": "2026-12-24T13:31:12.796522",
+      "star_velocity_7d": 1,
       "star_velocity_30d": 0,
       "trending": false
     }
@@ -2044,7 +2044,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:42.762765",
+      "first_tracked": "2026-12-24T13:31:14.445092",
       "star_velocity_7d": -1,
       "star_velocity_30d": 0,
       "trending": false
@@ -2079,7 +2079,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:44.443696",
+      "first_tracked": "2026-12-24T13:31:16.044931",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -2091,7 +2091,7 @@
       "name": "ProstT5",
       "description": "Bilingual Language Model for Protein Sequence and Structure",
       "url": "https://github.com/mheinzinger/ProstT5",
-      "stars": 335,
+      "stars": 334,
       "forks": 39,
       "last_updated": "2026-03-06T08:01:04+00:00",
       "created_at": "2023-07-21T14:03:42+00:00",
@@ -2112,8 +2112,8 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:46.083834",
-      "star_velocity_7d": 1,
+      "first_tracked": "2026-12-24T13:31:17.653004",
+      "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
     }
@@ -2145,7 +2145,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:47.757591",
+      "first_tracked": "2026-12-24T13:31:19.311979",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -2192,7 +2192,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:49.427144",
+      "first_tracked": "2026-12-24T13:31:21.067789",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -2225,7 +2225,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:51.109080",
+      "first_tracked": "2026-12-24T13:31:22.677249",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -2237,7 +2237,7 @@
       "name": "SaprotHub",
       "description": "Making Protein Language Modeling Accessible to All Biologists",
       "url": "https://github.com/westlake-repl/SaprotHub",
-      "stars": 172,
+      "stars": 173,
       "forks": 21,
       "last_updated": "2026-12-21T03:44:40+00:00",
       "created_at": "2024-05-02T08:27:21+00:00",
@@ -2271,8 +2271,8 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:52.868016",
-      "star_velocity_7d": 0,
+      "first_tracked": "2026-12-24T13:31:24.373099",
+      "star_velocity_7d": 1,
       "star_velocity_30d": 0,
       "trending": false
     }
@@ -2308,7 +2308,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:54.583902",
+      "first_tracked": "2026-12-24T13:31:26.074001",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -2347,7 +2347,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:56.312906",
+      "first_tracked": "2026-12-24T13:31:27.700934",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -2359,8 +2359,8 @@
       "name": "CodonFM",
       "description": "A family of codon-resolution language models trained on 130 million protein-coding sequences from over 20,000 species.",
       "url": "https://github.com/NVIDIA-BioNeMo/CodonFM",
-      "stars": 130,
-      "forks": 21,
+      "stars": 131,
+      "forks": 20,
       "last_updated": "2026-12-11T19:57:15+00:00",
       "created_at": "2025-10-13T20:10:40+00:00",
       "language": "Python",
@@ -2380,8 +2380,8 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:58.029828",
-      "star_velocity_7d": 1,
+      "first_tracked": "2026-12-24T13:31:29.387100",
+      "star_velocity_7d": 2,
       "star_velocity_30d": 0,
       "trending": false
     }
@@ -2413,7 +2413,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:21:59.736543",
+      "first_tracked": "2026-12-24T13:31:31.018133",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false
@@ -2446,7 +2446,7 @@
       "output_formats": []
     },
     "tracking": {
-      "first_tracked": "2026-12-23T13:22:01.456912",
+      "first_tracked": "2026-12-24T13:31:32.642943",
       "star_velocity_7d": 0,
       "star_velocity_30d": 0,
       "trending": false

@@ -1,5 +1,37 @@
 [
   {
+    "url": "https://arxiv.org/abs/2612.31601",
+    "title": "Are protein structures predicted by AlphaFold2 physically realistic or artificial?",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.31601v2 Announce Type: replace Abstract: The Protein Data Bank (PDB) is the world's largest archive of protein structures derived from experimental data and provides important validation reports for new deposits. The validation of the latest version of AlphaFold2 with the same highly permissive thresholds as in commonly used MolProbity software detected deviations in bond lengths and angles from expected values, and serious atomic clashes with van der Waals overlaps of at least 0.4 Angstroms in almost all predictions. These reality checks bring structural biology back to science and",
+    "published": "2026-12-24T05:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "folding",
+      "protein",
+      "protein structure"
+    ],
+    "first_seen": "2026-12-22T13:43:47.278333+00:00",
+    "last_seen": "2026-12-24T13:31:43.682759+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.38435",
+    "title": "Post-hoc detection of AI-generated proteins from sequence alone",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.38435v1 Announce Type: new Abstract: Artificial intelligence tools for de novo protein design are revolutionizing biology. As generation of proteins with diverse functions continues to advance, dual-use concerns of this technology for bypassing biosecurity screening become increasingly relevant. These concerns motivate methods for assessing the provenance of protein sequences. Statistical watermarking, the main approach to provenance, requires cooperation during development of the generator model and is ineffective against the widespread open source ecosystem of design tools. Theref",
+    "published": "2026-12-24T05:00:00+00:00",
+    "matched": [
+      "de novo protein",
+      "ligand",
+      "protein",
+      "protein design",
+      "proteinmpnn",
+      "rfdiffusion"
+    ],
+    "first_seen": "2026-12-24T13:31:43.682759+00:00",
+    "last_seen": "2026-12-24T13:31:43.682759+00:00"
+  },
+  {
     "url": "https://arxiv.org/abs/2612.25498",
     "title": "Allosteric pathways revisited: conduction without a dominant path",
     "source": "arXiv q-bio.BM",
@@ -56,21 +88,6 @@
       "protein",
       "protein structure",
       "rfdiffusion"
-    ],
-    "first_seen": "2026-12-22T13:43:47.278333+00:00",
-    "last_seen": "2026-12-22T13:43:47.278333+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.31601",
-    "title": "Are protein structures predicted by AlphaFold2 physically realistic or artificial?",
-    "source": "arXiv q-bio.BM",
-    "summary": "arXiv:2612.31601v1 Announce Type: new Abstract: The Protein Data Bank (PDB) is the world's largest archive of protein structures derived from experimental data and provides important validation reports for new deposits. The validation of the latest version of AlphaFold2 with the same highly permissive thresholds as in commonly used MolProbity software detected unrealistic geometry in all (more than 241 million) predictions. The issues include deviations of bond lengths and angles from their expected values, and serious atomic clashes with overlaps of van der Waals balls of at least 0.4 Angstro",
-    "published": "2026-12-22T05:00:00+00:00",
-    "matched": [
-      "alphafold",
-      "folding",
-      "protein",
-      "protein structure"
     ],
     "first_seen": "2026-12-22T13:43:47.278333+00:00",
     "last_seen": "2026-12-22T13:43:47.278333+00:00"
@@ -1196,7 +1213,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-13T21:06:13.009193+00:00",
-    "last_seen": "2026-12-23T13:22:13.059690+00:00"
+    "last_seen": "2026-12-24T13:31:43.682759+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1?rss=1",
@@ -1762,7 +1779,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-07T18:49:21.739360+00:00",
-    "last_seen": "2026-12-23T13:22:13.059690+00:00"
+    "last_seen": "2026-12-24T13:31:43.682759+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.07777",
@@ -3428,7 +3445,7 @@
       "protein design"
     ],
     "first_seen": "2026-11-20T15:06:01.743168+00:00",
-    "last_seen": "2026-12-23T13:22:13.059690+00:00"
+    "last_seen": "2026-12-24T13:31:43.682759+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2610.26829",
@@ -6580,7 +6597,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-23T13:22:13.059690+00:00"
+    "last_seen": "2026-12-24T13:31:43.682759+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/06/custom-computing-for-the-next-generation-of-protein-design/",
@@ -6593,7 +6610,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-23T13:22:13.059690+00:00"
+    "last_seen": "2026-12-24T13:31:43.682759+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/",
@@ -6606,7 +6623,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-23T13:22:13.059690+00:00"
+    "last_seen": "2026-12-24T13:31:43.682759+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/02/gbp511-vaccine-clinical-trial-begins/",
@@ -6619,7 +6636,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-23T13:22:13.059690+00:00"
+    "last_seen": "2026-12-24T13:31:43.682759+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
@@ -6633,7 +6650,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-23T13:22:13.059690+00:00"
+    "last_seen": "2026-12-24T13:31:43.682759+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts/",
@@ -6648,7 +6665,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-23T13:22:13.059690+00:00"
+    "last_seen": "2026-12-24T13:31:43.682759+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature/",
@@ -6661,7 +6678,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-23T13:22:13.059690+00:00"
+    "last_seen": "2026-12-24T13:31:43.682759+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/10/delivering-protein-nanoparticle-vaccines-via-mrna/",
