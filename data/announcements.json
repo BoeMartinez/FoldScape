@@ -32,6 +32,20 @@
     "last_seen": "2026-12-24T13:31:43.682759+00:00"
   },
   {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776244v1?rss=1",
+    "title": "Pre-trained language models broaden Anti-CRISPR discovery and uncover two novel families",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Anti-CRISPRs (Acrs) are difficult to identify from genomic data because they are rare, rapidly evolving, and often lack recognizable sequence conservation, making false positives a major bottleneck in experimental screening. Based on sequence-structure fusion, a rare-event discovery method was developed for Acr identification under genomic imbalance, together with structure-guided matching to prioritize likely inhibitory types. Applied to large-scale genomic data, 30 SpyCas9-targeting candidates were prioritized for experimental testing. Seven candidates exhibited inhibitory activity and repre",
+    "published": "2026-12-24T00:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "protein",
+      "sequence"
+    ],
+    "first_seen": "2026-12-25T13:20:35.915091+00:00",
+    "last_seen": "2026-12-25T13:20:35.915091+00:00"
+  },
+  {
     "url": "https://arxiv.org/abs/2612.25498",
     "title": "Allosteric pathways revisited: conduction without a dominant path",
     "source": "arXiv q-bio.BM",
@@ -74,6 +88,49 @@
     ],
     "first_seen": "2026-12-23T13:22:13.059690+00:00",
     "last_seen": "2026-12-23T13:22:13.059690+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776190v1?rss=1",
+    "title": "Universal proteome-scale protein structure alignment with ICARUS2",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Databases such as the AlphaFold Database and ESM Atlas hold hundreds of millions of protein models, requiring fast structural comparison. Rapid search tools treat chains as rigid and collinear, missing conformational motions, circular permutations and domain swaps, whereas alternatives are task-specific. Here we present ICARUS2, a general method that splits proteins into compact rigid units and assembles them in any order when added bodies exceed chance. Without task-specific options, ICARUS2 matches or significantly outperforms specialized tools. Pairwise alignment takes 20 ms and recovers 85",
+    "published": "2026-12-23T00:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "protein",
+      "protein structure",
+      "proteome",
+      "residue"
+    ],
+    "first_seen": "2026-12-25T13:20:35.915091+00:00",
+    "last_seen": "2026-12-25T13:20:35.915091+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775966v1?rss=1",
+    "title": "A Closed-Form Expectation for Intra-Strand Parity Indices and the Limits of Their Use as G-Quadruplex Descriptors",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Intra-strand parity indices compare the frequency of a short word with that of its exact reverse. A ratio-form index subtracts the summed absolute difference between paired words, over their summed total, from unity. While such indices serve as sequence descriptors, the expectation of a ratio-form index as a function of length and composition has had no closed form. We derive that expectation, with large-sample limit E[nMSI] [-&gt;]1-(C/({surd}N)) and a composition-dependent constant for sliding windows, so a fixed cut-off encodes length and composition as much as symmetry. The numerator count",
+    "published": "2026-12-23T00:00:00+00:00",
+    "matched": [
+      "folding",
+      "sequence"
+    ],
+    "first_seen": "2026-12-25T13:20:35.915091+00:00",
+    "last_seen": "2026-12-25T13:20:35.915091+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776049v1?rss=1",
+    "title": "Weak ligase-substrate complexes as templates for molecular glue discovery",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Molecular glue degraders induce proximity between target proteins and E3 ubiquitin ligases, yet their discovery remains largely empirical. Identifying compatible protein pairs and potential glue-binding sites without prior ligand information remains challenging. Here, we describe a structure-first strategy for molecular glue discovery based on identifying ligandable pockets within pre-existing protein-protein interfaces. We applied this approach to the interaction between the CRL4DCAF15 ubiquitin ligase and its substrate RBM39. Using cryo-electron microscopy, we determined structures of apo CR",
+    "published": "2026-12-23T00:00:00+00:00",
+    "matched": [
+      "ligand",
+      "molecular dynamics",
+      "protein"
+    ],
+    "first_seen": "2026-12-25T13:20:35.915091+00:00",
+    "last_seen": "2026-12-25T13:20:35.915091+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.31412",
@@ -171,6 +228,65 @@
     ],
     "first_seen": "2026-12-22T13:43:47.278333+00:00",
     "last_seen": "2026-12-23T13:22:13.059690+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775929v1?rss=1",
+    "title": "AbRank: A Benchmark for Generalizable Antibody-Antigen Binding Prediction",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Accurate prediction of antibody-antigen binding affinity can guide therapeutic design and vaccine development. Yet fragmented datasets, measurement noise, heterogeneous assays and study-specific splits make it difficult to assess how well predictors generalize to unfamiliar antibodies and antigens. We introduce AbRank, a unified benchmark integrating 430,636 experimental measurements across 192 antigen groups and 851 structural scaffolds. Its ranking-based framework accounts for experimental uncertainty and encompasses three complementary tasks: affinity maturation, candidate selection (includ",
+    "published": "2026-12-22T00:00:00+00:00",
+    "matched": [
+      "antibody",
+      "binder",
+      "binding affinity"
+    ],
+    "first_seen": "2026-12-25T13:20:35.915091+00:00",
+    "last_seen": "2026-12-25T13:20:35.915091+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775625v1?rss=1",
+    "title": "Conformational plasticity of the binding cavity influences ligand recognition in Bacillus cereus TSPO",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "The Translocator Protein (TSPO) is an 18 kDa outer mitochondrial protein and a reference Positron Emission Tomography (PET) biomarker of neuroinflammatory and neurodegenerative diseases. How TSPO recognizes its chemically diverse ligands, and how its conformational dynamics shape the ligand recognition, remain poorly understood. We address this in Bacillus cereus TSPO (BcTSPO), a bacterial homologue less characterized than its mammalian counterparts for its ligand interaction and physiological role. X-ray structures have been determined for BcTSPO in apo and holo forms and show a tertiary fold",
+    "published": "2026-12-22T00:00:00+00:00",
+    "matched": [
+      "boltz",
+      "ligand",
+      "protein"
+    ],
+    "first_seen": "2026-12-25T13:20:35.915091+00:00",
+    "last_seen": "2026-12-25T13:20:35.915091+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775797v1?rss=1",
+    "title": "From Peptide to Peptibody: Fully Proteinogenic Compstatin Analogs Enable Strategies for Fusion Protein Design",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Compstatins, macrocyclic peptide inhibitors of the complement system, remain the only C3-targeted therapeutic class to have reached clinical use to date. Analog Cp05, the active principle of the approved drug pegcetacoplan, is used as bivalent construct with a central 40-kDa PEG linker to reduce renal clearance. While improving half-life, the construct also results in disadvantages regarding production, administration, and potential PEG-related adverse events. Advances in biotechnological drug design offer a plethora of alternative strategies for extending peptide half-life, but their applicat",
+    "published": "2026-12-22T00:00:00+00:00",
+    "matched": [
+      "amino acid",
+      "antibody",
+      "binding affinity",
+      "peptide",
+      "protein",
+      "protein design"
+    ],
+    "first_seen": "2026-12-25T13:20:35.915091+00:00",
+    "last_seen": "2026-12-25T13:20:35.915091+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775881v1?rss=1",
+    "title": "Electronic Signatures of Antagonist and Inverse Agonist Binding at the Cu(I) Site of the Plant Ethylene Receptor ETR1",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Ethylene is a gaseous plant hormone that regulates key developmental processes, including fruit ripening, and is perceived by copper-dependent ethylene receptors. Despite its central biological and agricultural importance, the molecular basis by which ethylene and other ligands modulate signaling remains unclear, because no experimental high-resolution structure of ethylene receptors' transmembrane domains is available. To investigate ethylene's binding effect on the protein, we combine 40 s of unbiased ligand-diffusion molecular dynamics simulations on two structural models of the ETR1 transm",
+    "published": "2026-12-22T00:00:00+00:00",
+    "matched": [
+      "ligand",
+      "molecular dynamics",
+      "protein"
+    ],
+    "first_seen": "2026-12-25T13:20:35.915091+00:00",
+    "last_seen": "2026-12-25T13:20:35.915091+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.00998",
@@ -321,7 +437,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-21T14:38:03.097573+00:00",
-    "last_seen": "2026-12-23T13:22:13.059690+00:00"
+    "last_seen": "2026-12-25T13:20:35.915091+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773933v1?rss=1",
@@ -335,7 +451,7 @@
       "proteome"
     ],
     "first_seen": "2026-12-20T11:50:25.007354+00:00",
-    "last_seen": "2026-12-23T13:22:13.059690+00:00"
+    "last_seen": "2026-12-25T13:20:35.915091+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774359v1?rss=1",
@@ -1213,7 +1329,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-13T21:06:13.009193+00:00",
-    "last_seen": "2026-12-24T13:31:43.682759+00:00"
+    "last_seen": "2026-12-25T13:20:35.915091+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1?rss=1",
@@ -1779,7 +1895,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-07T18:49:21.739360+00:00",
-    "last_seen": "2026-12-24T13:31:43.682759+00:00"
+    "last_seen": "2026-12-25T13:20:35.915091+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.07777",
@@ -3445,7 +3561,7 @@
       "protein design"
     ],
     "first_seen": "2026-11-20T15:06:01.743168+00:00",
-    "last_seen": "2026-12-24T13:31:43.682759+00:00"
+    "last_seen": "2026-12-25T13:20:35.915091+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2610.26829",
@@ -6597,7 +6713,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-24T13:31:43.682759+00:00"
+    "last_seen": "2026-12-25T13:20:35.915091+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/06/custom-computing-for-the-next-generation-of-protein-design/",
@@ -6610,7 +6726,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-24T13:31:43.682759+00:00"
+    "last_seen": "2026-12-25T13:20:35.915091+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/",
@@ -6623,7 +6739,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-24T13:31:43.682759+00:00"
+    "last_seen": "2026-12-25T13:20:35.915091+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/02/gbp511-vaccine-clinical-trial-begins/",
@@ -6636,7 +6752,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-24T13:31:43.682759+00:00"
+    "last_seen": "2026-12-25T13:20:35.915091+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
@@ -6650,7 +6766,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-24T13:31:43.682759+00:00"
+    "last_seen": "2026-12-25T13:20:35.915091+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts/",
@@ -6665,7 +6781,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-24T13:31:43.682759+00:00"
+    "last_seen": "2026-12-25T13:20:35.915091+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature/",
@@ -6678,7 +6794,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-24T13:31:43.682759+00:00"
+    "last_seen": "2026-12-25T13:20:35.915091+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/10/delivering-protein-nanoparticle-vaccines-via-mrna/",
