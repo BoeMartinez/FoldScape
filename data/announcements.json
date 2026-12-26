@@ -1,5 +1,60 @@
 [
   {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775544v1?rss=1",
+    "title": "US-Flexalign: a unified platform for flexible structure alignment of proteins and RNAs",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "The rapid expansion of structural data in the post-AlphaFold era, coupled with intrinsic macromolecular flexibility, poses significant challenges for conventional rigid-body alignment methods to detect remote homologs across conformational shifts. This issue is particularly pronounced for RNAs and RNA-protein complexes, which generally demonstrate a greater level of flexibility compared to proteins. Here, we present US-Flexalign, the first universal platform for the flexible structural alignment of proteins and RNAs within a unified TM-score framework. US-Flexalign integrates an incremental ri",
+    "published": "2026-12-25T00:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "protein"
+    ],
+    "first_seen": "2026-12-26T12:40:59.608749+00:00",
+    "last_seen": "2026-12-26T12:40:59.608749+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774799v1?rss=1",
+    "title": "CoVEvoAgent: linking a quantitative protein language model to traceable LLM reporting for SARS-CoV-2 genomic surveillance",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Genomic surveillance of fast-evolving viruses generates sequences far faster than their functional consequences can be interpreted. Surveillance claims often lack traceable numerical support: protein language models (PLMs) predict mutation effects without report-level auditability, and reporting systems retrieve evidence without auditing numerical claims. We therefore propose CoVEvoAgent, a surveillance system for SARS-CoV-2 with three components: CoVEvo, a sequence-only PLM; an external evaluation layer; and a traceable reporting layer. Built on ESM2-650M, CoVEvo is trained in two stages: dom",
+    "published": "2026-12-25T00:00:00+00:00",
+    "matched": [
+      "antibody",
+      "protein",
+      "protein language model",
+      "sequence"
+    ],
+    "first_seen": "2026-12-26T12:40:59.608749+00:00",
+    "last_seen": "2026-12-26T12:40:59.608749+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775061v1?rss=1",
+    "title": "PLM-EditBench: Disentangling Where to Edit and How to Updatein LLM-Guided Parameter Modification of Protein Language Models",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "A large language model (LLM) can choose which parameters of a protein language model to edit and how to update them. We introduce PLM-EditBench to measure the contribution of each decision across four protein language models and 20 non-generative prediction tasks comprising 25,236 test items. We compare updates at matched locations and vary location while holding the update rule fixed. Across 18 primary tasks, LLM-designed updates followed by 32 gradient steps improved the mean score by 2.248 percentage points over a fixed gradient protocol. Task-level differences were positive on all 18 tasks",
+    "published": "2026-12-25T00:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein language model"
+    ],
+    "first_seen": "2026-12-26T12:40:59.608749+00:00",
+    "last_seen": "2026-12-26T12:40:59.608749+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775033v1?rss=1",
+    "title": "SIMUV: A Mass Spectrometry Workflow to Detect de novo Protein Proximity Networks in Heart Tissue",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Protein-protein interactions are the engines of molecular functions in cardiac tissue, such as contraction/relaxation, calcium homeostasis, and bioenergetics. State-of-the-art methods to identify these interactions include complexome profiling (CP) and large-scale crosslinking mass spectrometry (XL-MS). However, the false-positive rates associated with individual methods increase the risk of unsuccessful downstream biochemical validation, thereby limiting scientific progress. Systematically cross-validating CP and XL-MS is a promising strategy to detect protein networks de novo. Here, we intro",
+    "published": "2026-12-25T00:00:00+00:00",
+    "matched": [
+      "de novo protein",
+      "peptide",
+      "protein"
+    ],
+    "first_seen": "2026-12-26T12:40:59.608749+00:00",
+    "last_seen": "2026-12-26T12:40:59.608749+00:00"
+  },
+  {
     "url": "https://arxiv.org/abs/2612.31601",
     "title": "Are protein structures predicted by AlphaFold2 physically realistic or artificial?",
     "source": "arXiv q-bio.BM",
@@ -43,7 +98,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-25T13:20:35.915091+00:00",
-    "last_seen": "2026-12-25T13:20:35.915091+00:00"
+    "last_seen": "2026-12-26T12:40:59.608749+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.25498",
@@ -103,7 +158,7 @@
       "residue"
     ],
     "first_seen": "2026-12-25T13:20:35.915091+00:00",
-    "last_seen": "2026-12-25T13:20:35.915091+00:00"
+    "last_seen": "2026-12-26T12:40:59.608749+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775966v1?rss=1",
@@ -116,7 +171,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-25T13:20:35.915091+00:00",
-    "last_seen": "2026-12-25T13:20:35.915091+00:00"
+    "last_seen": "2026-12-26T12:40:59.608749+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776049v1?rss=1",
@@ -130,7 +185,7 @@
       "protein"
     ],
     "first_seen": "2026-12-25T13:20:35.915091+00:00",
-    "last_seen": "2026-12-25T13:20:35.915091+00:00"
+    "last_seen": "2026-12-26T12:40:59.608749+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.31412",
@@ -272,7 +327,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-25T13:20:35.915091+00:00",
-    "last_seen": "2026-12-25T13:20:35.915091+00:00"
+    "last_seen": "2026-12-26T12:40:59.608749+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775881v1?rss=1",
@@ -286,7 +341,7 @@
       "protein"
     ],
     "first_seen": "2026-12-25T13:20:35.915091+00:00",
-    "last_seen": "2026-12-25T13:20:35.915091+00:00"
+    "last_seen": "2026-12-26T12:40:59.608749+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.00998",
@@ -437,7 +492,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-21T14:38:03.097573+00:00",
-    "last_seen": "2026-12-25T13:20:35.915091+00:00"
+    "last_seen": "2026-12-26T12:40:59.608749+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773933v1?rss=1",
@@ -451,7 +506,7 @@
       "proteome"
     ],
     "first_seen": "2026-12-20T11:50:25.007354+00:00",
-    "last_seen": "2026-12-25T13:20:35.915091+00:00"
+    "last_seen": "2026-12-26T12:40:59.608749+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774359v1?rss=1",
@@ -1329,7 +1384,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-13T21:06:13.009193+00:00",
-    "last_seen": "2026-12-25T13:20:35.915091+00:00"
+    "last_seen": "2026-12-26T12:40:59.608749+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1?rss=1",
@@ -1895,7 +1950,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-07T18:49:21.739360+00:00",
-    "last_seen": "2026-12-25T13:20:35.915091+00:00"
+    "last_seen": "2026-12-26T12:40:59.608749+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.07777",
@@ -3561,7 +3616,7 @@
       "protein design"
     ],
     "first_seen": "2026-11-20T15:06:01.743168+00:00",
-    "last_seen": "2026-12-25T13:20:35.915091+00:00"
+    "last_seen": "2026-12-26T12:40:59.608749+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2610.26829",
@@ -6713,7 +6768,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-25T13:20:35.915091+00:00"
+    "last_seen": "2026-12-26T12:40:59.608749+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/06/custom-computing-for-the-next-generation-of-protein-design/",
@@ -6726,7 +6781,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-25T13:20:35.915091+00:00"
+    "last_seen": "2026-12-26T12:40:59.608749+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/",
@@ -6739,7 +6794,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-25T13:20:35.915091+00:00"
+    "last_seen": "2026-12-26T12:40:59.608749+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/02/gbp511-vaccine-clinical-trial-begins/",
@@ -6752,7 +6807,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-25T13:20:35.915091+00:00"
+    "last_seen": "2026-12-26T12:40:59.608749+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
@@ -6766,7 +6821,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-25T13:20:35.915091+00:00"
+    "last_seen": "2026-12-26T12:40:59.608749+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts/",
@@ -6781,7 +6836,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-25T13:20:35.915091+00:00"
+    "last_seen": "2026-12-26T12:40:59.608749+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature/",
@@ -6794,7 +6849,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-25T13:20:35.915091+00:00"
+    "last_seen": "2026-12-26T12:40:59.608749+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/10/delivering-protein-nanoparticle-vaccines-via-mrna/",
