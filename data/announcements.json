@@ -1,5 +1,36 @@
 [
   {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776246v1?rss=1",
+    "title": "Ultrahigh-throughput screening and Low-N Machine Learning Deliver Comparable but Distinct Biocatalysts for Conjugation",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Directed evolution is a powerful approach for tailoring the properties of biocatalysts. However, conventional directed evolution workflows can be time-, labor- and resource-intensive. In recent years, ultrahigh-throughput screening (uHTS) and machine learning-assisted directed evolution (MLDE) have come to the forefront due to their ability to accelerate directed evolution efforts. These two approaches differ in that uHTS screens vast numbers of variants experimentally, whereas MLDE uses modest experimental data and in silico predictions to guide the search. While both methods have proven usef",
+    "published": "2026-12-28T00:00:00+00:00",
+    "matched": [
+      "enzyme",
+      "peptide",
+      "protein",
+      "protein engineering"
+    ],
+    "first_seen": "2026-12-28T15:55:00.907695+00:00",
+    "last_seen": "2026-12-28T15:55:00.907695+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776267v1?rss=1",
+    "title": "Mechanistic basis for the dual hydrolysis of ester and urethane bonds by a newly identified cutinase in polyurethane depolymerization",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Polyurethanes (PU) recycling is hindered by their structural heterogeneity. Although discovered cutinase or urethanases targeting to ester or urethane bond offer promise to establish a bio-based recycling approach for PU, known degradation enzymes that can simultaneously break down double bonds are still limited. Here, a difunctional cutinase ScCut1 that hydrolyzes both ester and urethane bonds in polyester PU was identified from Sarocladium sp. SC23. Product analysis and kinetic measurements connect polymer-chain cleavage with further hydrolysis of urethane-containing intermediates. A 2.0 ang",
+    "published": "2026-12-28T00:00:00+00:00",
+    "matched": [
+      "catalytic",
+      "crystal structure",
+      "enzyme",
+      "protein",
+      "proteinmpnn"
+    ],
+    "first_seen": "2026-12-28T15:55:00.907695+00:00",
+    "last_seen": "2026-12-28T15:55:00.907695+00:00"
+  },
+  {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774302v1?rss=1",
     "title": "Accelerating Enzyme Engineering with EnzymeOS: A Unified AI-Native Platform",
     "source": "bioRxiv Bioinformatics",
@@ -13,7 +44,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-27T12:53:29.874287+00:00",
-    "last_seen": "2026-12-27T12:53:29.874287+00:00"
+    "last_seen": "2026-12-28T15:55:00.907695+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775544v1?rss=1",
@@ -26,7 +57,7 @@
       "protein"
     ],
     "first_seen": "2026-12-26T12:40:59.608749+00:00",
-    "last_seen": "2026-12-27T12:53:29.874287+00:00"
+    "last_seen": "2026-12-28T15:55:00.907695+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774799v1?rss=1",
@@ -41,7 +72,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-26T12:40:59.608749+00:00",
-    "last_seen": "2026-12-27T12:53:29.874287+00:00"
+    "last_seen": "2026-12-28T15:55:00.907695+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775061v1?rss=1",
@@ -54,7 +85,7 @@
       "protein language model"
     ],
     "first_seen": "2026-12-26T12:40:59.608749+00:00",
-    "last_seen": "2026-12-27T12:53:29.874287+00:00"
+    "last_seen": "2026-12-28T15:55:00.907695+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775033v1?rss=1",
@@ -68,7 +99,7 @@
       "protein"
     ],
     "first_seen": "2026-12-26T12:40:59.608749+00:00",
-    "last_seen": "2026-12-27T12:53:29.874287+00:00"
+    "last_seen": "2026-12-28T15:55:00.907695+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.31601",
@@ -114,7 +145,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-25T13:20:35.915091+00:00",
-    "last_seen": "2026-12-27T12:53:29.874287+00:00"
+    "last_seen": "2026-12-28T15:55:00.907695+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.25498",
@@ -174,7 +205,7 @@
       "residue"
     ],
     "first_seen": "2026-12-25T13:20:35.915091+00:00",
-    "last_seen": "2026-12-27T12:53:29.874287+00:00"
+    "last_seen": "2026-12-28T15:55:00.907695+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775966v1?rss=1",
@@ -187,7 +218,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-25T13:20:35.915091+00:00",
-    "last_seen": "2026-12-27T12:53:29.874287+00:00"
+    "last_seen": "2026-12-28T15:55:00.907695+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776049v1?rss=1",
@@ -201,7 +232,7 @@
       "protein"
     ],
     "first_seen": "2026-12-25T13:20:35.915091+00:00",
-    "last_seen": "2026-12-27T12:53:29.874287+00:00"
+    "last_seen": "2026-12-28T15:55:00.907695+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.31412",
@@ -343,7 +374,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-25T13:20:35.915091+00:00",
-    "last_seen": "2026-12-27T12:53:29.874287+00:00"
+    "last_seen": "2026-12-28T15:55:00.907695+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775881v1?rss=1",
@@ -357,7 +388,7 @@
       "protein"
     ],
     "first_seen": "2026-12-25T13:20:35.915091+00:00",
-    "last_seen": "2026-12-27T12:53:29.874287+00:00"
+    "last_seen": "2026-12-28T15:55:00.907695+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.00998",
@@ -1400,7 +1431,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-13T21:06:13.009193+00:00",
-    "last_seen": "2026-12-27T12:53:29.874287+00:00"
+    "last_seen": "2026-12-28T15:55:00.907695+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1?rss=1",
@@ -1966,7 +1997,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-07T18:49:21.739360+00:00",
-    "last_seen": "2026-12-27T12:53:29.874287+00:00"
+    "last_seen": "2026-12-28T15:55:00.907695+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.07777",
@@ -3632,7 +3663,7 @@
       "protein design"
     ],
     "first_seen": "2026-11-20T15:06:01.743168+00:00",
-    "last_seen": "2026-12-27T12:53:29.874287+00:00"
+    "last_seen": "2026-12-28T15:55:00.907695+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2610.26829",
@@ -6784,7 +6815,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-27T12:53:29.874287+00:00"
+    "last_seen": "2026-12-28T15:55:00.907695+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/06/custom-computing-for-the-next-generation-of-protein-design/",
@@ -6797,7 +6828,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-27T12:53:29.874287+00:00"
+    "last_seen": "2026-12-28T15:55:00.907695+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/",
@@ -6810,7 +6841,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-27T12:53:29.874287+00:00"
+    "last_seen": "2026-12-28T15:55:00.907695+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/02/gbp511-vaccine-clinical-trial-begins/",
@@ -6823,7 +6854,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-27T12:53:29.874287+00:00"
+    "last_seen": "2026-12-28T15:55:00.907695+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
@@ -6837,7 +6868,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-27T12:53:29.874287+00:00"
+    "last_seen": "2026-12-28T15:55:00.907695+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts/",
@@ -6852,7 +6883,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-27T12:53:29.874287+00:00"
+    "last_seen": "2026-12-28T15:55:00.907695+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature/",
@@ -6865,7 +6896,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-27T12:53:29.874287+00:00"
+    "last_seen": "2026-12-28T15:55:00.907695+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/10/delivering-protein-nanoparticle-vaccines-via-mrna/",
