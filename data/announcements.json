@@ -1,5 +1,214 @@
 [
   {
+    "url": "https://arxiv.org/abs/2612.25498",
+    "title": "Allosteric pathways revisited: conduction without a dominant path",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.25498v3 Announce Type: replace Abstract: How an allosteric perturbation propagates, how that propagation relates to function, and whether a single pathway dominates remain unsettled. We revisit anisotropic thermal diffusion (ATD), a non-equilibrium molecular dynamics method tracking kinetic energy redistribution after heating one residue. We build residue networks from force-field interaction energies, structural contacts, and ESM Cambrian language-model substitution responses from sequence alone. The graph Laplacian gives transient diffusion and, under specified source and sink con",
+    "published": "2026-12-29T05:00:00+00:00",
+    "matched": [
+      "ligand",
+      "molecular dynamics",
+      "residue",
+      "sequence"
+    ],
+    "first_seen": "2026-12-17T12:40:01.960023+00:00",
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.27676",
+    "title": "Scalable and universal biomolecular inverse folding with ComplexMPNN",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.27676v2 Announce Type: replace Abstract: Inverse folding uses a target biomolecular structure to design sequences that can fold into it. In complexes, sequence design also needs to account for interactions between components. Here we present ComplexMPNN, a unified model for protein, RNA and DNA inverse folding. Its hierarchical encoder integrates structural and chemical information across the complex, and its coupled flow decoder refines sequences at selected positions. It can design individual chains or multiple components together and complete partially specified sequences. Across",
+    "published": "2026-12-29T05:00:00+00:00",
+    "matched": [
+      "folding",
+      "inverse folding",
+      "protein",
+      "sequence"
+    ],
+    "first_seen": "2026-12-18T12:15:41.048330+00:00",
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.43728",
+    "title": "Equilibrium Transfer Entropy and Calibrated Simplicial Hodge Diagnostics for Protein Allostery",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.43728v1 Announce Type: new Abstract: Directional transfer entropy networks and combinatorial Hodge decompositions are widely applied to infer protein allosteric pathways from equilibrium models and molecular dynamics trajectories, yet their behavior under microscopic detailed balance remains poorly calibrated. We prove that single-lag Gaussian net transfer entropy collapses into an acyclic conductance-weighted relaxation gradient on positive-conductance contact graphs without improving distal binding free-energy prediction beyond transfer-entropy-free Poisson geometry, while reversi",
+    "published": "2026-12-29T05:00:00+00:00",
+    "matched": [
+      "molecular dynamics",
+      "protein",
+      "residue"
+    ],
+    "first_seen": "2026-12-29T14:46:06.464707+00:00",
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.43781",
+    "title": "Mapping geometric attention in protein design with Orbital Attention",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.43781v1 Announce Type: new Abstract: Protein design models are commonly evaluated by sequence recovery and structural agreement, which do not reveal which features of the input structure inform their predictions. Here, we introduce Orbital Attention (OA), an attention mechanism whose scores are explicit functions of inter-residue distance and direction in a residue-local frame, allowing attention to be analyzed as a spatial map of backbone geometry. Integrated into ProteinMPNN, OA improves sequence recovery but not refolding performance. Its attention develops reproducible direction",
+    "published": "2026-12-29T05:00:00+00:00",
+    "matched": [
+      "folding",
+      "protein",
+      "protein design",
+      "proteinmpnn",
+      "residue",
+      "sequence"
+    ],
+    "first_seen": "2026-12-29T14:46:06.464707+00:00",
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.43806",
+    "title": "Developability-Guided Antibody Design Using FlashTAP",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.43806v1 Announce Type: new Abstract: Antibody design usually treats developability as a filter rather than an optimisation objective. This means designs which may otherwise have ideal binding properties might still be rejected due to developability issues. We integrate FlashTAP, a differentiable predictor for four classical developability metrics, at three inference-time intervention points: post-hoc repair, fixed-backbone inverse folding and de novo backbone hallucination. On a fixed 34-antibody panel carrying 71 native classical-TAP risk flags, post-hoc repair cleared up to 85% of",
+    "published": "2026-12-29T05:00:00+00:00",
+    "matched": [
+      "antibody",
+      "antibody design",
+      "folding",
+      "inverse folding",
+      "sequence"
+    ],
+    "first_seen": "2026-12-29T14:46:06.464707+00:00",
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.42104",
+    "title": "SPIN-BO: Source-Guided Protein-Protein Interaction Discovery for New Targets",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.42104v1 Announce Type: cross Abstract: Protein engineering often requires optimizing a common mutational library against multiple interaction partners, but experimentally mapping a complete interaction landscape for every new partner is costly. Existing landscapes from related partners offer valuable prior knowledge, yet transferring this knowledge is challenging because shared mutational trends coexist with partner-specific effects. We introduce SPIN-BO, a source-guided Bayesian optimization framework for discovering high-response variants against a new interaction partner under a ",
+    "published": "2026-12-29T05:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein engineering",
+      "protein language model"
+    ],
+    "first_seen": "2026-12-29T14:46:06.464707+00:00",
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.43002",
+    "title": "Encoder-Heavy and Sparse: Allocating Capacity in Encoder-Decoder Protein Language Models",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.43002v1 Announce Type: cross Abstract: Protein language models (PLMs) support structure prediction, function annotation and protein engineering. Most widely used PLMs are encoder-only; encoder-decoder PLMs such as ProtT5, Ankh and ProstT5 pair bidirectional sequence representations with conditional sequence prediction. How such a model should divide its capacity, between the encoder and the decoder and between dense and sparse Mixture-of-Experts (MoE) feed-forward layers, has not been measured across model scale and training data. We train 120 encoder-decoder PLMs spanning four scal",
+    "published": "2026-12-29T05:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein engineering",
+      "protein language model",
+      "sequence",
+      "structure prediction"
+    ],
+    "first_seen": "2026-12-29T14:46:06.464707+00:00",
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.44996",
+    "title": "CryoEmu: From Raw Cryo-EM Particles to All-Atom Biomolecular Ensembles via Pair-Representation Mixtures",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.44996v1 Announce Type: cross Abstract: Cryo-electron microscopy (cryo-EM) can capture individual copies of a molecular machine at many stages of its functional cycle. In routine single-particle analysis, the demands on expert time and computing resources often limit atomic modelling to a few well-populated states. We develop CryoEmu to model a broader range of conformations directly from particle images, without first reconstructing a density map for each state. CryoEmu represents an ensemble as a mixture model in the pair representation space of a pretrained biomolecular diffusion ",
+    "published": "2026-12-29T05:00:00+00:00",
+    "matched": [
+      "boltz"
+    ],
+    "first_seen": "2026-12-29T14:46:06.464707+00:00",
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.45361",
+    "title": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.45361v1 Announce Type: cross Abstract: Machine-learned force fields (MLFFs) have substantially reduced the cost of predicting quantum-mechanical forces, yet molecular dynamics remains limited by the need for sequential femtosecond integration steps. Here, we show that the same static datasets used to train general-purpose MLFFs suffice to train a transferable, large-timestep molecular propagator, without generating reference trajectories. Our approach learns universal Hamiltonian flow maps (UHFMs) by combining instantaneous force matching with temporal self-consistency across integr",
+    "published": "2026-12-29T05:00:00+00:00",
+    "matched": [
+      "ligand",
+      "molecular dynamics",
+      "protein"
+    ],
+    "first_seen": "2026-12-29T14:46:06.464707+00:00",
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775194v1?rss=1",
+    "title": "Topology-guided 3D structure modeling of canonical and non-canonical G-quadruplexes",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "G-quadruplexes (G4s) are non-canonical nucleic-acid structures built from stacks of G-tetrads. They function in replication, transcription, translation, and telomere maintenance and are promising therapeutic targets. Translating sequence and secondary-structure annotations into reliable three-dimensional representations remains difficult, particularly for non-canonical topologies. We present G4Composer, a topology-guided computational method for automated 3D modeling of canonical and non-canonical DNA and RNA G4s. It accepts a sequence together with a compact topological description and constr",
+    "published": "2026-12-29T00:00:00+00:00",
+    "matched": [
+      "docking",
+      "ligand",
+      "molecular dynamics",
+      "sequence"
+    ],
+    "first_seen": "2026-12-29T14:46:06.464707+00:00",
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776405v1?rss=1",
+    "title": "A curated atlas of protein binder candidates, assay labels and predicted interfaces",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Evaluating and training AI-driven protein binder design models requires standardized experimental benchmarks, yet public datasets frequently conflate disparate assay endpoints, molecular scaffolds, sampling ratios, and cross-release duplicates. Here, we present a curated, quality-controlled atlas of 22,690 binder candidates across 52 targets from nine public releases. To eliminate endpoint and scaffold confounding, the atlas segregates 12,000 functional CAR-T records from 10,690 binding-assay records and removes contaminating nanobodies, scFvs, peptides, and other non-minibinder scaffolds, yie",
+    "published": "2026-12-29T00:00:00+00:00",
+    "matched": [
+      "binder",
+      "de novo protein",
+      "peptide",
+      "protein",
+      "protein design",
+      "sequence"
+    ],
+    "first_seen": "2026-12-29T14:46:06.464707+00:00",
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776488v1?rss=1",
+    "title": "Unbiased simulations capture low-pH opening and sodium permeation in human ASIC1a",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Acid-sensing ion channels (ASICs) are proton gated sodium channels, but how acidification drives their opening is unresolved at atomic detail. Here we report, to our knowledge, the first unbiased atomistic simulations in which a closed ASIC opens and conducts Na+; upon acidification. We simulated the full-length human ASIC1a trimer in a membrane (ten trajectories, 141 microseconds analysed), updating protonation states along each trajectory from Poisson Boltzmann pKa calculations, and compared this scheme with constant-pH molecular dynamics. Na+ conduction occurred in two of six trajectories a",
+    "published": "2026-12-29T00:00:00+00:00",
+    "matched": [
+      "boltz",
+      "molecular dynamics"
+    ],
+    "first_seen": "2026-12-29T14:46:06.464707+00:00",
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776396v1?rss=1",
+    "title": "Towards a map of the universe of zinc-proteins: a structural classification of the zinc-binding sites of 1.3 million proteins",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Zinc-binding proteins are widespread across the tree of life, yet the structural diversity of their metal-binding environments remains largely unexplored. Here, we leverage predicted protein structures and protein language models (PLMs) to investigate the structural organisation of the zinc proteome on a large scale. Across 1,715 representative proteomes, we identified 1,766,530 putative zinc-binding sites in 1,324,272 proteins. Site-centred PLM embeddings captured remarkable structural similarities among zinc-binding environments, even in proteins sharing limited overall sequence identity. Us",
+    "published": "2026-12-29T00:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein language model",
+      "protein structure",
+      "proteome",
+      "sequence"
+    ],
+    "first_seen": "2026-12-29T14:46:06.464707+00:00",
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776503v1?rss=1",
+    "title": "Structural basis for PI3KC3-C1-WIPI2 Positive Feedback in Autophagy",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Autophagy initiation has been proposed to proceed through a series of self-reinforcing positive feedback loops involving the PI3KC3-C1 lipid kinase complex, the PI3P-binding WIPI proteins, and other factors. The existence of a feedback loop in which PI3KC3-C1 produces PI3P, PI3P recruits WIPI2, and membrane-associated WIPI2 accelerates further PI3P production by PI3KC3-C1 has been demonstrated biochemically. However, its role in cells has not been established. Here, we elucidated the structural basis for this circuit using AlphaFold modeling coupled to molecular dynamics (MD) simulation and ve",
+    "published": "2026-12-29T00:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "molecular dynamics",
+      "protein",
+      "residue"
+    ],
+    "first_seen": "2026-12-29T14:46:06.464707+00:00",
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+  },
+  {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776246v1?rss=1",
     "title": "Ultrahigh-throughput screening and Low-N Machine Learning Deliver Comparable but Distinct Biocatalysts for Conjugation",
     "source": "bioRxiv Biochemistry",
@@ -12,7 +221,7 @@
       "protein engineering"
     ],
     "first_seen": "2026-12-28T15:55:00.907695+00:00",
-    "last_seen": "2026-12-28T15:55:00.907695+00:00"
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776267v1?rss=1",
@@ -28,7 +237,97 @@
       "proteinmpnn"
     ],
     "first_seen": "2026-12-28T15:55:00.907695+00:00",
-    "last_seen": "2026-12-28T15:55:00.907695+00:00"
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775410v1?rss=1",
+    "title": "Conformal Guarantees for RNA Secondary Structure Prediction Break Under Family-Level Distribution Shift",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Base-pair probabilities from RNA secondary structure predictors are often used as confidence scores, but they do not say how many true pairs a set of high-probability pairs will miss. Conformal risk control (CRC) can bound this miss rate for any predictor, provided that calibration and test sequences are exchangeable. We tested whether this bound survives the shift to RNA families not seen during calibration. We applied CRC to base-pair probabilities from RNAfold and MXfold2 and controlled the per-sequence false negative rate (FNR). On ArchiveII, after removing sequences with at least 80% iden",
+    "published": "2026-12-28T00:00:00+00:00",
+    "matched": [
+      "sequence",
+      "structure prediction"
+    ],
+    "first_seen": "2026-12-29T14:46:06.464707+00:00",
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775444v1?rss=1",
+    "title": "SG-Seek: Sensitive and Efficient Protein Structure Search through a Superposition Graph",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Motivation: Structure databases now hold hundreds of millions of entries, too many to align a query with every structure, as exhaustive aligners do. Most database-search methods align only targets selected by comparing structural letters or embeddings; this selection can discard remote homologues, the main reason to search by structure. Large-scale search needs an efficient route to these homologues that does not depend on how similar their letters or embeddings are to the query. Results: We present SG-Seek, which walks a two-level graph index built from superpositions among database structure",
+    "published": "2026-12-28T00:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein structure"
+    ],
+    "first_seen": "2026-12-29T14:46:06.464707+00:00",
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775900v1?rss=1",
+    "title": "Design of controllable protein function with SwitchCraft",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Natural proteins exhibit diverse functions, continuously modulated by molecular interactions, yet computational protein design has largely focused on single-state, constitutively active proteins. Here, we introduce SwitchCraft, a framework for designing ligand-modulated protein functions by jointly optimizing a shared sequence across multiple molecular states. We evaluate SwitchCraft through a computational motif-scaffolding benchmark, designing positive and negative allostery by preserving or disrupting target motifs upon ligand binding across diverse molecular effectors. We then experimental",
+    "published": "2026-12-28T00:00:00+00:00",
+    "matched": [
+      "folding",
+      "ligand",
+      "protein",
+      "protein design",
+      "sequence"
+    ],
+    "first_seen": "2026-12-29T14:46:06.464707+00:00",
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776524v1?rss=1",
+    "title": "Promera-2: few-shot antibody design with an open-source generative model",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Generative antibody design promises to enable the rapid exploration of therapeutic ideas, but open-source tools have trailed proprietary models in terms of experimental validation, capabilities, and reliability. We release Promera-2, a nanobody design pipeline that aims to substantially close this gap. Promera-2 consists of a co-folding model tailored for backprop-based design, inference scaling algorithms for sequence refinement, and techniques that optimize a principled tradeoff between design quality and diversity. In a broad experimental validation on therapeutically relevant targets, Prom",
+    "published": "2026-12-28T00:00:00+00:00",
+    "matched": [
+      "antibody",
+      "antibody design",
+      "folding",
+      "nanobody",
+      "protein",
+      "sequence"
+    ],
+    "first_seen": "2026-12-29T14:46:06.464707+00:00",
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776443v1?rss=1",
+    "title": "Cryo-EM structures of spider and insect vitellogenins repurposed for green camouflage",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Vitellogenins are essential yet structurally underexplored yolk precursors with diverse functions, including a recently emerged link to green animal coloration. Here, we isolated ~360 kilodalton pigmenting vitellogenins from two distantly related arthropods, the green spider Micrommata virescens and the Melanchra persicariae caterpillar, and determined their cryoelectron microscopy structures at 2.2 and 2.8 [A] resolution, respectively. Despite only 16% sequence identity, both are homodimeric, gauntlet-shaped lipo-glyco-metallo-proteins, structurally divergent from the recently reported vitell",
+    "published": "2026-12-28T00:00:00+00:00",
+    "matched": [
+      "cryo-em structure",
+      "protein",
+      "sequence"
+    ],
+    "first_seen": "2026-12-29T14:46:06.464707+00:00",
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776181v1?rss=1",
+    "title": "Generation of RuBisCO enzymes with nature-level activity using fine-tuned ProtGPT2",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Protein language models can generate active enzymes for small, single-domain folds. Whether they can produce large, oligomeric enzymes with complex catalytic cycles is unclear. We addressed this by targeting RuBisCO, a central enzyme in the Calvin cycle. ProtGPT2 was fine-tuned on bacterial form II RuBisCO sequences and used to generate more than 1.7 million candidates, which were reduced to five by successive filtering on criteria relating to sequence, structure, and complex formation. Three of these expressed solubly and were catalytically active. Two reached apparent turnover numbers compar",
+    "published": "2026-12-28T00:00:00+00:00",
+    "matched": [
+      "catalytic",
+      "crystal structure",
+      "enzyme",
+      "protein",
+      "protein language model",
+      "sequence"
+    ],
+    "first_seen": "2026-12-29T14:46:06.464707+00:00",
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774302v1?rss=1",
@@ -99,7 +398,7 @@
       "protein"
     ],
     "first_seen": "2026-12-26T12:40:59.608749+00:00",
-    "last_seen": "2026-12-28T15:55:00.907695+00:00"
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.31601",
@@ -146,22 +445,6 @@
     ],
     "first_seen": "2026-12-25T13:20:35.915091+00:00",
     "last_seen": "2026-12-28T15:55:00.907695+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.25498",
-    "title": "Allosteric pathways revisited: conduction without a dominant path",
-    "source": "arXiv q-bio.BM",
-    "summary": "arXiv:2612.25498v2 Announce Type: replace Abstract: Allostery allows a perturbation at one site to alter protein function at a distant site, but how propagation relates to function, and whether it follows one dominant pathway, remain unsettled. We revisit anisotropic thermal diffusion (ATD), a non-equilibrium molecular dynamics method tracking kinetic energy redistribution after heating one residue. We build residue networks from force-field interaction energies, structural contacts, and ESM Cambrian language-model substitution responses from sequence alone. The graph Laplacian gives transient",
-    "published": "2026-12-23T05:00:00+00:00",
-    "matched": [
-      "ligand",
-      "molecular dynamics",
-      "protein",
-      "residue",
-      "sequence"
-    ],
-    "first_seen": "2026-12-17T12:40:01.960023+00:00",
-    "last_seen": "2026-12-23T13:22:13.059690+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.37254",
@@ -232,7 +515,7 @@
       "protein"
     ],
     "first_seen": "2026-12-25T13:20:35.915091+00:00",
-    "last_seen": "2026-12-28T15:55:00.907695+00:00"
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.31412",
@@ -568,21 +851,6 @@
     ],
     "first_seen": "2026-12-20T11:50:25.007354+00:00",
     "last_seen": "2026-12-23T13:22:13.059690+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.27676",
-    "title": "Scalable and universal biomolecular inverse folding with ComplexMPNN",
-    "source": "arXiv q-bio.BM",
-    "summary": "arXiv:2612.27676v1 Announce Type: new Abstract: Inverse folding uses a target biomolecular structure to design sequences that can fold into it. In complexes, sequence design also needs to account for interactions between components. Here we present ComplexMPNN, a unified model for protein, RNA and DNA inverse folding. Its hierarchical encoder integrates structural and chemical information across the complex, and its coupled flow decoder refines sequences at selected positions. It can design individual chains or multiple components together and complete partially specified sequences. Across mon",
-    "published": "2026-12-18T05:00:00+00:00",
-    "matched": [
-      "folding",
-      "inverse folding",
-      "protein",
-      "sequence"
-    ],
-    "first_seen": "2026-12-18T12:15:41.048330+00:00",
-    "last_seen": "2026-12-18T12:15:41.048330+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.28900",
@@ -1431,7 +1699,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-13T21:06:13.009193+00:00",
-    "last_seen": "2026-12-28T15:55:00.907695+00:00"
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1?rss=1",
@@ -1997,7 +2265,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-07T18:49:21.739360+00:00",
-    "last_seen": "2026-12-28T15:55:00.907695+00:00"
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.07777",
@@ -3663,7 +3931,7 @@
       "protein design"
     ],
     "first_seen": "2026-11-20T15:06:01.743168+00:00",
-    "last_seen": "2026-12-28T15:55:00.907695+00:00"
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2610.26829",
@@ -6815,7 +7083,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-28T15:55:00.907695+00:00"
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/06/custom-computing-for-the-next-generation-of-protein-design/",
@@ -6828,7 +7096,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-28T15:55:00.907695+00:00"
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/",
@@ -6841,7 +7109,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-28T15:55:00.907695+00:00"
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/02/gbp511-vaccine-clinical-trial-begins/",
@@ -6854,7 +7122,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-28T15:55:00.907695+00:00"
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
@@ -6868,7 +7136,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-28T15:55:00.907695+00:00"
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts/",
@@ -6883,7 +7151,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-28T15:55:00.907695+00:00"
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature/",
@@ -6896,7 +7164,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-28T15:55:00.907695+00:00"
+    "last_seen": "2026-12-29T14:46:06.464707+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/10/delivering-protein-nanoparticle-vaccines-via-mrna/",
