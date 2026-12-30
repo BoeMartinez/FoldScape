@@ -1,5 +1,83 @@
 [
   {
+    "url": "https://arxiv.org/abs/2612.45825",
+    "title": "TalkFold: Steering Pretrained Co-folding Models with Frontier Language Models",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.45825v1 Announce Type: new Abstract: Co-folding models accurately predict biomolecular complexes, yet steering them requires residue-indexed restraints or task-specific training. We introduce TalkFold, allowing frontier large language models (LLMs) to control pretrained predictors from natural language without training. An LLM inspects an initial predicted structure and its pairwise distance distribution (distogram) to ground prompts into distance clauses. We update the predictor's pair representations through its frozen distogram head to satisfy these clauses and regenerate structu",
+    "published": "2026-12-30T05:00:00+00:00",
+    "matched": [
+      "folding",
+      "residue"
+    ],
+    "first_seen": "2026-12-30T13:53:32.038861+00:00",
+    "last_seen": "2026-12-30T13:53:32.038861+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.46350",
+    "title": "EpiFlow: Preference-Aligned Discrete Flow Matching for Target-Conditioned Epitope Design",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.46350v1 Announce Type: new Abstract: AI-driven peptide design has emerged as a prominent frontier for immunotherapy, especially cancer vaccines and T-cell therapies. However, given the intricate binding specificity of the major histocompatibility complex (MHC), current generative approaches struggle to balance precise target conditioning with biophysical validity, thereby limiting their therapeutic utility. To address this, we introduce EpiFlow, a framework for target-conditioned epitope design that integrates discrete flow matching based on protein language models (PLMs) with post-",
+    "published": "2026-12-30T05:00:00+00:00",
+    "matched": [
+      "binding affinity",
+      "epitope",
+      "peptide",
+      "peptide design",
+      "protein",
+      "protein language model"
+    ],
+    "first_seen": "2026-12-30T13:53:32.038861+00:00",
+    "last_seen": "2026-12-30T13:53:32.038861+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.46659",
+    "title": "Stronger Baselines for Text-Guided Protein Design",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.46659v1 Announce Type: cross Abstract: Conditional protein design aims to generate protein sequences that satisfy functional requirements. Text-guided protein design specifies those functional constraints using natural language. Recent approaches usually train large generative models, including structure-conditioned sequence decoding and text-to-sequence generation, for this problem. Despite the progress in this style of multi-modal modeling, evaluating candidate protein designs in this open-ended setting almost always relies on computational surrogates, making it difficult to asses",
+    "published": "2026-12-30T05:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein design",
+      "protein language model",
+      "sequence"
+    ],
+    "first_seen": "2026-12-30T13:53:32.038861+00:00",
+    "last_seen": "2026-12-30T13:53:32.038861+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775475v1?rss=1",
+    "title": "Pretrained protein representations encode signals of structural model quality",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Accurate assessment of predicted protein structures is essential for distinguishing reliable models from structural errors, yet it remains unclear how structural quality is encoded in the representations learned by pretrained protein models. Here, we systematically investigate residue-level representations from six pretrained models spanning sequence-only, structure-aware, inverse-folding, structure-conditioned and multimodal paradigms. We find that structural quality is systematically reflected in the representation spaces of structure-dependent models, but this sensitivity does not necessari",
+    "published": "2026-12-30T00:00:00+00:00",
+    "matched": [
+      "folding",
+      "protein",
+      "protein structure",
+      "residue",
+      "sequence"
+    ],
+    "first_seen": "2026-12-30T13:53:32.038861+00:00",
+    "last_seen": "2026-12-30T13:53:32.038861+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.774136v1?rss=1",
+    "title": "Training-free augmentation for 100% physical validity",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Co-folding models now place biomolecular complexes close to their experimental structures, and leave the local physics unresolved: atoms of different chains occupy the same space, stereocentres are built inverted, and ligand geometry is distorted. Such a structure has to be repaired before it can be minimised into a molecular dynamics run or entered into a free-energy calculation, and its interface reads as an artefact. We formulate physical validity as a feasibility problem. One set of constraints preserves local bond geometry and planarity, while the other imposes lower bounds on interatomic",
+    "published": "2026-12-30T00:00:00+00:00",
+    "matched": [
+      "antibody",
+      "boltz",
+      "folding",
+      "ligand",
+      "molecular dynamics",
+      "protein"
+    ],
+    "first_seen": "2026-12-30T13:53:32.038861+00:00",
+    "last_seen": "2026-12-30T13:53:32.038861+00:00"
+  },
+  {
     "url": "https://arxiv.org/abs/2612.25498",
     "title": "Allosteric pathways revisited: conduction without a dominant path",
     "source": "arXiv q-bio.BM",
@@ -206,7 +284,38 @@
       "residue"
     ],
     "first_seen": "2026-12-29T14:46:06.464707+00:00",
-    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+    "last_seen": "2026-12-30T13:53:32.038861+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775204v1?rss=1",
+    "title": "Meta-proteome-scale prediction of HLA-DQ presentation identifies candidates for molecular mimicry",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Peptide presentation is central to acquired immunity. A proteome contains hundreds of millions of peptide-length windows, and which of them are presented to CD4+ T cells depends on proteolysis as well as binding. Predicting this across a whole proteome has remained out of reach. Molecular mimicry is one question that needs proteome-wide answers: microbial peptides resembling host ones are common at short match lengths, and resemblance alone does not say which could matter. The question is sharpest at HLA-DQ, strongly associated with autoimmunity and the one with the least data behind it. We pr",
+    "published": "2026-12-29T00:00:00+00:00",
+    "matched": [
+      "binder",
+      "ligand",
+      "peptide",
+      "protein",
+      "proteome",
+      "residue"
+    ],
+    "first_seen": "2026-12-30T13:53:32.038861+00:00",
+    "last_seen": "2026-12-30T13:53:32.038861+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776583v1?rss=1",
+    "title": "Protein function prediction across T2T genomes via self improving multimodal reasoning",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Telomere-to-telomere (T2T) genome assemblies resolve entire genes while leaving the functions of their products unknown. Here we introduce FARMER, a protein function prediction method combining multimodal evidence reasoning with agentic self-improvement. A specialised decision model ranks candidate Gene Ontology terms using evidence from sequence alignments, structural matches, protein language models and curated annotations. During development, agents analysed prediction errors and revised the rules for selecting evidence and ranking competing functions. With the retrieved proteins and decisi",
+    "published": "2026-12-29T00:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein language model",
+      "sequence"
+    ],
+    "first_seen": "2026-12-30T13:53:32.038861+00:00",
+    "last_seen": "2026-12-30T13:53:32.038861+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776246v1?rss=1",
@@ -221,7 +330,7 @@
       "protein engineering"
     ],
     "first_seen": "2026-12-28T15:55:00.907695+00:00",
-    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+    "last_seen": "2026-12-30T13:53:32.038861+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776267v1?rss=1",
@@ -237,7 +346,7 @@
       "proteinmpnn"
     ],
     "first_seen": "2026-12-28T15:55:00.907695+00:00",
-    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+    "last_seen": "2026-12-30T13:53:32.038861+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775410v1?rss=1",
@@ -310,7 +419,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-29T14:46:06.464707+00:00",
-    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+    "last_seen": "2026-12-30T13:53:32.038861+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776181v1?rss=1",
@@ -327,7 +436,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-29T14:46:06.464707+00:00",
-    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+    "last_seen": "2026-12-30T13:53:32.038861+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774302v1?rss=1",
@@ -398,7 +507,7 @@
       "protein"
     ],
     "first_seen": "2026-12-26T12:40:59.608749+00:00",
-    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+    "last_seen": "2026-12-30T13:53:32.038861+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.31601",
@@ -1699,7 +1808,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-13T21:06:13.009193+00:00",
-    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+    "last_seen": "2026-12-30T13:53:32.038861+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1?rss=1",
@@ -2265,7 +2374,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-07T18:49:21.739360+00:00",
-    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+    "last_seen": "2026-12-30T13:53:32.038861+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.07777",
@@ -3931,7 +4040,7 @@
       "protein design"
     ],
     "first_seen": "2026-11-20T15:06:01.743168+00:00",
-    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+    "last_seen": "2026-12-30T13:53:32.038861+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2610.26829",
@@ -7083,7 +7192,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+    "last_seen": "2026-12-30T13:53:32.038861+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/06/custom-computing-for-the-next-generation-of-protein-design/",
@@ -7096,7 +7205,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+    "last_seen": "2026-12-30T13:53:32.038861+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/",
@@ -7109,7 +7218,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+    "last_seen": "2026-12-30T13:53:32.038861+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/02/gbp511-vaccine-clinical-trial-begins/",
@@ -7122,7 +7231,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+    "last_seen": "2026-12-30T13:53:32.038861+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
@@ -7136,7 +7245,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+    "last_seen": "2026-12-30T13:53:32.038861+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts/",
@@ -7151,7 +7260,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+    "last_seen": "2026-12-30T13:53:32.038861+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature/",
@@ -7164,7 +7273,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-29T14:46:06.464707+00:00"
+    "last_seen": "2026-12-30T13:53:32.038861+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/10/delivering-protein-nanoparticle-vaccines-via-mrna/",
