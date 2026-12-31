@@ -1,5 +1,61 @@
 [
   {
+    "url": "https://arxiv.org/abs/2612.47335",
+    "title": "OFold: Scaling and Balancing Biomolecular Structure Prediction with Geometric MoE",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.47335v1 Announce Type: new Abstract: Unified biomolecular structure prediction faces a fundamental challenge: improving accuracy across diverse molecular modalities without sacrificing performance on others. Biomolecules share fundamental physicochemical interactions at the atomic scale, yet exhibit distinct structural and conformational characteristics at larger scales. Here, we introduce OFold, a geometric Mixture-of-Experts (MoE) framework for unified biomolecular structure prediction. At its core, OFormer integrates shared and dynamically routed experts across atomic, token, and",
+    "published": "2026-12-31T05:00:00+00:00",
+    "matched": [
+      "peptide",
+      "protein",
+      "structure prediction"
+    ],
+    "first_seen": "2026-12-31T14:05:34.000860+00:00",
+    "last_seen": "2026-12-31T14:05:34.000860+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.48764",
+    "title": "Beyond AI structure prediction: Resolving ambiguity with an adaptive Bayesian loop of NMR experiments",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.48764v1 Announce Type: cross Abstract: Generative models and language-model agents now propose molecular structures directly from one-dimensional NMR spectra. When several candidates showing slightly different connectivity or stereochemistry fit the same spectra, more computation cannot supply the missing evidence. So we ask: What experiment can decide among the candidates in the shortest time? For every candidate, spin-dynamics simulations predict what a certain menu of short selective pulse sequences would show experimentally. The most informative one per spectrometer time is sele",
+    "published": "2026-12-31T05:00:00+00:00",
+    "matched": [
+      "sequence",
+      "structure prediction"
+    ],
+    "first_seen": "2026-12-31T14:05:34.000860+00:00",
+    "last_seen": "2026-12-31T14:05:34.000860+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777575v1?rss=1",
+    "title": "When Recombinant Membrane Protein Purification Misleads: Unexpected optimization of bacterial cAMP receptor and Zin-T/YodA proteins in membrane mimetics for solution NMR spectroscopy.",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Purification of recombinant proteins from E. coli is highly desirable due to our ability to incorporate isotope labels via growth media and the overall level of expression. However, this has been especially challenging for intact membrane proteins or protein constructs which contain the transmembrane region. EphA2 is a single-pass transmembrane receptor tyrosine kinase that regulates diverse cellular processes, including cell migration, proliferation, adhesion, and tumor progression. The receptor also becomes proteolyzed around the membrane and we sought to study such fragments. To investigate",
+    "published": "2026-12-31T00:00:00+00:00",
+    "matched": [
+      "folding",
+      "protein",
+      "sequence"
+    ],
+    "first_seen": "2026-12-31T14:05:34.000860+00:00",
+    "last_seen": "2026-12-31T14:05:34.000860+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775498v1?rss=1",
+    "title": "Key Interaction Networks for Structural and Hydration Influences in Proteins (KINSHIP): A Unified Graph-Theory Analysis Framework",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Protein function is regulated by complex networks of molecular interactions, providing the structure and flexibility necessary for correct folding, motion, and in the case of enzymes, catalysis. Understanding and quantifying these interactions, for instance through the creation of residue interaction networks (RINs) or solvent interaction networks, has become extremely popular. However, there remain few tools for unified complete network analysis in proteins and other macromolecules. We present here a new tool, KINSHIP (Key Interactions Networks for Structural and Hydration Influences in Prote",
+    "published": "2026-12-31T00:00:00+00:00",
+    "matched": [
+      "enzyme",
+      "folding",
+      "protein",
+      "residue"
+    ],
+    "first_seen": "2026-12-31T14:05:34.000860+00:00",
+    "last_seen": "2026-12-31T14:05:34.000860+00:00"
+  },
+  {
     "url": "https://arxiv.org/abs/2612.45825",
     "title": "TalkFold: Steering Pretrained Co-folding Models with Frontier Language Models",
     "source": "arXiv q-bio.BM",
@@ -76,6 +132,79 @@
     ],
     "first_seen": "2026-12-30T13:53:32.038861+00:00",
     "last_seen": "2026-12-30T13:53:32.038861+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.765766v1?rss=1",
+    "title": "Assessing protein redesign by general-purpose language models to inform biosecurity",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Natural-language interfaces could broaden access to protein design through direct sequence generation and assistance with Biological Design Tools (BDTs). Biosecurity assessment therefore requires evidence about the capabilities these interfaces provide under different levels of tool access and expert support. We developed two complementary in silico evaluations without BDTs or prediction feedback during sequence generation. V1 tests whether models can mutate a protein while retaining predicted structural similarity, solubility and intrinsic disorder. Across 26 models, four templates and 520 re",
+    "published": "2026-12-30T00:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein design",
+      "sequence"
+    ],
+    "first_seen": "2026-12-31T14:05:34.000860+00:00",
+    "last_seen": "2026-12-31T14:05:34.000860+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775594v1?rss=1",
+    "title": "GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Specialized models have transformed protein structure prediction and design, yet incorporating new molecular constraints often requires modifying the software or retraining the model. Here we show that general-purpose language models in the GPT-6 family can perform diverse protein modeling and design tasks using only reasoning and code, with natural language as a common means of specifying molecular constraints. We experimentally evaluated a pre-release version of GPT-6.2 on de novo backbone generation and inverse folding. GPT-designed backbones paired with SolubleMPNN sequences yielded minibi",
+    "published": "2026-12-30T00:00:00+00:00",
+    "matched": [
+      "antibody",
+      "binder",
+      "docking",
+      "folding",
+      "inverse folding",
+      "ligand"
+    ],
+    "first_seen": "2026-12-31T14:05:34.000860+00:00",
+    "last_seen": "2026-12-31T14:05:34.000860+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777134v1?rss=1",
+    "title": "Glycosylation-dependent regulation of ectonucleoside triphosphate diphosphohydrolase 5 activity",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Ectonucleoside triphosphate diphosphohydrolase 5 (ENTPD5) is an endoplasmic reticulum (ER) UDPase implicated in glycoprotein quality control and cancer progression. However, the effects of its N-glycosylation on its biochemical properties remain unclear. Here, recombinant ENTPD5 was expressed in the methylotrophic yeast Pichia pastoris and purified as high-mannose and hyper-mannose forms. Mutational analysis identified Asn232, but not Asn368, as the major N-glycosylation site under the expression conditions used. Sequence alignment further showed that the corresponding N-glycosylation sequon i",
+    "published": "2026-12-30T00:00:00+00:00",
+    "matched": [
+      "catalytic",
+      "folding",
+      "protein",
+      "sequence"
+    ],
+    "first_seen": "2026-12-31T14:05:34.000860+00:00",
+    "last_seen": "2026-12-31T14:05:34.000860+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.776507v1?rss=1",
+    "title": "Selective modulation of G protein coupled receptor signaling through the third intracellular loop",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Despite the structure-to-function relationship of the core GPCR fold being well understood, the disordered termini and loop regions that span the seven alpha helices of the GPCR fold are broadly uncharacterized. One such disordered region is the third intracellular loop (ICL3) that allosterically regulates both the strength and specificity of the receptor signaling response. The unique sequence composition of ICL3 differentiates individual receptor subtypes, making it an attractive feature to consider for drug discovery. However, the lack of protein structure in ICL3 makes this premise challen",
+    "published": "2026-12-30T00:00:00+00:00",
+    "matched": [
+      "protein",
+      "protein structure",
+      "sequence"
+    ],
+    "first_seen": "2026-12-31T14:05:34.000860+00:00",
+    "last_seen": "2026-12-31T14:05:34.000860+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.775986v1?rss=1",
+    "title": "Structural basis of archaeal ribosome-associated quality control",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Ribosome-associated quality control (RQC) safeguards protein homeostasis by resolving stalled ribosomes bearing aberrant nascent chains. Although Rqc2/NEMF-family proteins orchestrate RQC across bacteria and eukaryotes, the structural organization of the archaeal machinery remains unknown. Here, we determined cryo-EM structures of the archaeal RQC factor aRqc2 bound to the large ribosomal subunit from Sulfolobus acidocaldarius, capturing peptidyl-tRNA in P-site-like and A/P-site-like conformations. The structures reveal a conserved architecture in which the NFACT domains engage peptidyl-tRNA, ",
+    "published": "2026-12-30T00:00:00+00:00",
+    "matched": [
+      "cryo-em structure",
+      "protein"
+    ],
+    "first_seen": "2026-12-31T14:05:34.000860+00:00",
+    "last_seen": "2026-12-31T14:05:34.000860+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.25498",
@@ -284,7 +413,7 @@
       "residue"
     ],
     "first_seen": "2026-12-29T14:46:06.464707+00:00",
-    "last_seen": "2026-12-30T13:53:32.038861+00:00"
+    "last_seen": "2026-12-31T14:05:34.000860+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775204v1?rss=1",
@@ -419,7 +548,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-29T14:46:06.464707+00:00",
-    "last_seen": "2026-12-30T13:53:32.038861+00:00"
+    "last_seen": "2026-12-31T14:05:34.000860+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776181v1?rss=1",
@@ -1808,7 +1937,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-13T21:06:13.009193+00:00",
-    "last_seen": "2026-12-30T13:53:32.038861+00:00"
+    "last_seen": "2026-12-31T14:05:34.000860+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1?rss=1",
@@ -2374,7 +2503,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-07T18:49:21.739360+00:00",
-    "last_seen": "2026-12-30T13:53:32.038861+00:00"
+    "last_seen": "2026-12-31T14:05:34.000860+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.07777",
@@ -4040,7 +4169,7 @@
       "protein design"
     ],
     "first_seen": "2026-11-20T15:06:01.743168+00:00",
-    "last_seen": "2026-12-30T13:53:32.038861+00:00"
+    "last_seen": "2026-12-31T14:05:34.000860+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2610.26829",
@@ -7192,7 +7321,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-30T13:53:32.038861+00:00"
+    "last_seen": "2026-12-31T14:05:34.000860+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/06/custom-computing-for-the-next-generation-of-protein-design/",
@@ -7205,7 +7334,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-30T13:53:32.038861+00:00"
+    "last_seen": "2026-12-31T14:05:34.000860+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/",
@@ -7218,7 +7347,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-30T13:53:32.038861+00:00"
+    "last_seen": "2026-12-31T14:05:34.000860+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/02/gbp511-vaccine-clinical-trial-begins/",
@@ -7231,7 +7360,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-30T13:53:32.038861+00:00"
+    "last_seen": "2026-12-31T14:05:34.000860+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
@@ -7245,7 +7374,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-30T13:53:32.038861+00:00"
+    "last_seen": "2026-12-31T14:05:34.000860+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts/",
@@ -7260,7 +7389,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-30T13:53:32.038861+00:00"
+    "last_seen": "2026-12-31T14:05:34.000860+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature/",
@@ -7273,7 +7402,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-30T13:53:32.038861+00:00"
+    "last_seen": "2026-12-31T14:05:34.000860+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/10/delivering-protein-nanoparticle-vaccines-via-mrna/",
