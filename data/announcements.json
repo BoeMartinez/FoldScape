@@ -1,5 +1,46 @@
 [
   {
+    "url": "https://arxiv.org/abs/2612.49822",
+    "title": "Deep generative modeling of protein-ligand induced fit with Riemannian diffusion bridges",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.49822v1 Announce Type: new Abstract: Predicting how a ligand binds to a protein requires locating the binding site and accommodating conformational changes in both molecules. Here we introduce Rifit, a generative model of protein-ligand induced fit that predicts the bound complex from the structures of the individual partners without prior knowledge of the binding site. Rifit learns interactions between ligand atoms and residues across the protein and reuses them as a Riemannian diffusion bridge adjusts both molecules. We trained the model on diverse starting conformations generated",
+    "published": "2027-01-01T05:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "ligand",
+      "protein",
+      "residue"
+    ],
+    "first_seen": "2027-01-01T14:44:27.529496+00:00",
+    "last_seen": "2027-01-01T14:44:27.529496+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.50359",
+    "title": "A Structure-Aware Pre-trained Language Model Can Improve RNA Secondary Structure Prediction",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2612.50359v1 Announce Type: cross Abstract: Accurate prediction of RNA secondary structure is a fundamental yet challenging task in computational biology, crucial for deciphering RNA's functional capabilities. While recent deep learning methods show promise, they are often limited by their failure to explicitly integrate structural information during pre-training and by the scale of their models and datasets. Here, we introduce the Secondary Structure-Aware RNA Language Model (SSR-LM), a 650M-parameter language model pre-trained on 1.1 billion RNA sequences. Our Secondary Structure-Aware",
+    "published": "2027-01-01T05:00:00+00:00",
+    "matched": [
+      "sequence",
+      "structure prediction"
+    ],
+    "first_seen": "2027-01-01T14:44:27.529496+00:00",
+    "last_seen": "2027-01-01T14:44:27.529496+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2609.24907",
+    "title": "Nucleosome simulations suggest mechanisms of electrostatically-driven mesoscale chromatin evolution",
+    "source": "arXiv q-bio.BM",
+    "summary": "arXiv:2609.24907v2 Announce Type: replace-cross Abstract: Nucleosomes are structures made up of proteins called histones that bind and compact DNA, driving the mesoscale organization of the chromatin polymer. Although histone proteins have diversified over evolutionary time, their contributions to the corresponding diversification of chromatin structure are poorly understood. Here, we mine protein databases for histones and create \\emph{in silico} nucleosomes for 3241 organisms spanning $>$1.5B years of evolution. Using a combination of electrostatic calculations and coarse-grained molecular d",
+    "published": "2027-01-01T05:00:00+00:00",
+    "matched": [
+      "molecular dynamics",
+      "protein"
+    ],
+    "first_seen": "2027-01-01T14:44:27.529496+00:00",
+    "last_seen": "2027-01-01T14:44:27.529496+00:00"
+  },
+  {
     "url": "https://arxiv.org/abs/2612.47335",
     "title": "OFold: Scaling and Balancing Biomolecular Structure Prediction with Geometric MoE",
     "source": "arXiv q-bio.BM",
@@ -38,7 +79,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-31T14:05:34.000860+00:00",
-    "last_seen": "2026-12-31T14:05:34.000860+00:00"
+    "last_seen": "2027-01-01T14:44:27.529496+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775498v1?rss=1",
@@ -53,7 +94,80 @@
       "residue"
     ],
     "first_seen": "2026-12-31T14:05:34.000860+00:00",
-    "last_seen": "2026-12-31T14:05:34.000860+00:00"
+    "last_seen": "2027-01-01T14:44:27.529496+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777537v1?rss=1",
+    "title": "Structure-informed protein language models for generalizable prediction of protein-protein binding affinity",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Predicting the standard binding free energy ({Delta}G) of protein-protein complexes from three-dimensional structures remains a central challenge in molecular biophysics. Although deep learning predictors often report high correlations on historical benchmarks, dataset leakage and unverified affinity labels obscure true generalization on unfamiliar interfaces. Here, we quantify these limitations and introduce SIPPI, a structure-informed protein-protein interaction affinity predictor. SIPPI, trained on 2,186 homology-filtered complexes, integrates pretrained evolutionary representations with th",
+    "published": "2026-12-31T00:00:00+00:00",
+    "matched": [
+      "binding affinity",
+      "protein",
+      "protein language model"
+    ],
+    "first_seen": "2027-01-01T14:44:27.529496+00:00",
+    "last_seen": "2027-01-01T14:44:27.529496+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777457v1?rss=1",
+    "title": "Why AI-designed protein binders look so acidic",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "AI-designed miniprotein binders look strikingly unusual: compared with natural proteins and antibodies, they are strongly acidic and depleted in aromatic residues. At first glance, this pattern might seem like a recipe for target binding. To test that idea, we cleaned 318 misclassified nanobodies, scFvs, and peptides out of public benchmarks and compared 1,435 successful minibinders directly against 5,036 failed designs ([&ge;]30 residues) and 1,251 size-matched natural -helical domains. The answer is clear: failed designs are just as acidic and aromatic-poor as successful binders (median pI 5",
+    "published": "2026-12-31T00:00:00+00:00",
+    "matched": [
+      "binder",
+      "folding",
+      "inverse folding",
+      "peptide",
+      "protein",
+      "residue"
+    ],
+    "first_seen": "2027-01-01T14:44:27.529496+00:00",
+    "last_seen": "2027-01-01T14:44:27.529496+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777663v1?rss=1",
+    "title": "PepAffBench, a benchmark for peptide-protein binding affinity prediction and candidate selection",
+    "source": "bioRxiv Bioinformatics",
+    "summary": "Measurements of peptide-target binding affinity guide hit selection and lead optimization in drug discovery. Large peptide libraries often contain more candidates than can be tested individually. Reliable computational rankings could help identify which peptides to test first. PepAffBench compares methods on the same candidates, records peptide chemistry and distinguishes binding affinity from measures of inhibition. The benchmark comprises 8,023 peptide-protein pairs across 672 protein families. We evaluated eleven methods spanning machine learning, docking, co-folding and structural scoring.",
+    "published": "2026-12-31T00:00:00+00:00",
+    "matched": [
+      "binding affinity",
+      "docking",
+      "folding",
+      "peptide",
+      "protein"
+    ],
+    "first_seen": "2027-01-01T14:44:27.529496+00:00",
+    "last_seen": "2027-01-01T14:44:27.529496+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.776806v1?rss=1",
+    "title": "Cryo-EM Reveals Assembly of Human OAS2 into S-Patterned Oligomers",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Three related oligoadenylate synthetases OAS1, OAS2 and OAS3 (OASs) recognize harmful double-stranded RNA (dsRNA) inside human cells. The binding of dsRNA alters the conformation of the OASs and initiates synthesis of signaling 2'-5'-linked oligoadenylates (2-5A) that activate the downstream 2-5A receptor RNase L and switch the cells from homeostasis to antiviral and antiproliferative states. OAS1 and OAS3 are monomeric cytosolic receptors. In contrast, OAS2 forms a stable homodimer and is obligatorily associated with the Golgi membrane via myristoylated N-termini. To understand the mechanism ",
+    "published": "2026-12-31T00:00:00+00:00",
+    "matched": [
+      "cryo-em structure"
+    ],
+    "first_seen": "2027-01-01T14:44:27.529496+00:00",
+    "last_seen": "2027-01-01T14:44:27.529496+00:00"
+  },
+  {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777430v1?rss=1",
+    "title": "In silico investigation of CACNA1C missense variant effects on dihydropyridine binding in L-type CaV1.2 channels",
+    "source": "bioRxiv Biochemistry",
+    "summary": "Precision medicine aims to match each patient with a safe, effective therapy, yet experimentally characterizing how genetic variants alter drug response remains a major bottleneck. Here, we establish a computational structural biology workflow to evaluate how missense variants in CACNA1C, encoding the cardiac and vascular L-type calcium channel CaV1.2, modulate dihydropyridine (DHP) calcium channel blocker binding. We modeled wild-type (WT) CaV1.2, the benidipine-resistant control Q1060M, and three pathogenic channelopathy variants--G402S, E1135K (clinically E1115K), and I1186T (I1166T)--using",
+    "published": "2026-12-31T00:00:00+00:00",
+    "matched": [
+      "alphafold",
+      "docking",
+      "molecular dynamics"
+    ],
+    "first_seen": "2027-01-01T14:44:27.529496+00:00",
+    "last_seen": "2027-01-01T14:44:27.529496+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.45825",
@@ -177,7 +291,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-31T14:05:34.000860+00:00",
-    "last_seen": "2026-12-31T14:05:34.000860+00:00"
+    "last_seen": "2027-01-01T14:44:27.529496+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.776507v1?rss=1",
@@ -191,7 +305,7 @@
       "sequence"
     ],
     "first_seen": "2026-12-31T14:05:34.000860+00:00",
-    "last_seen": "2026-12-31T14:05:34.000860+00:00"
+    "last_seen": "2027-01-01T14:44:27.529496+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.775986v1?rss=1",
@@ -204,7 +318,7 @@
       "protein"
     ],
     "first_seen": "2026-12-31T14:05:34.000860+00:00",
-    "last_seen": "2026-12-31T14:05:34.000860+00:00"
+    "last_seen": "2027-01-01T14:44:27.529496+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.25498",
@@ -413,7 +527,7 @@
       "residue"
     ],
     "first_seen": "2026-12-29T14:46:06.464707+00:00",
-    "last_seen": "2026-12-31T14:05:34.000860+00:00"
+    "last_seen": "2027-01-01T14:44:27.529496+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775204v1?rss=1",
@@ -1937,7 +2051,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-13T21:06:13.009193+00:00",
-    "last_seen": "2026-12-31T14:05:34.000860+00:00"
+    "last_seen": "2027-01-01T14:44:27.529496+00:00"
   },
   {
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1?rss=1",
@@ -2503,7 +2617,7 @@
       "protein design"
     ],
     "first_seen": "2026-12-07T18:49:21.739360+00:00",
-    "last_seen": "2026-12-31T14:05:34.000860+00:00"
+    "last_seen": "2027-01-01T14:44:27.529496+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.07777",
@@ -4169,7 +4283,7 @@
       "protein design"
     ],
     "first_seen": "2026-11-20T15:06:01.743168+00:00",
-    "last_seen": "2026-12-31T14:05:34.000860+00:00"
+    "last_seen": "2027-01-01T14:44:27.529496+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2610.26829",
@@ -7321,7 +7435,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-31T14:05:34.000860+00:00"
+    "last_seen": "2027-01-01T14:44:27.529496+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/06/custom-computing-for-the-next-generation-of-protein-design/",
@@ -7334,7 +7448,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-31T14:05:34.000860+00:00"
+    "last_seen": "2027-01-01T14:44:27.529496+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/",
@@ -7347,7 +7461,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-31T14:05:34.000860+00:00"
+    "last_seen": "2027-01-01T14:44:27.529496+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2026/02/gbp511-vaccine-clinical-trial-begins/",
@@ -7360,7 +7474,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-31T14:05:34.000860+00:00"
+    "last_seen": "2027-01-01T14:44:27.529496+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
@@ -7374,7 +7488,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-31T14:05:34.000860+00:00"
+    "last_seen": "2027-01-01T14:44:27.529496+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts/",
@@ -7389,7 +7503,7 @@
       "rfdiffusion"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-31T14:05:34.000860+00:00"
+    "last_seen": "2027-01-01T14:44:27.529496+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature/",
@@ -7402,7 +7516,7 @@
       "protein design"
     ],
     "first_seen": "2026-10-17T22:30:22.075748+00:00",
-    "last_seen": "2026-12-31T14:05:34.000860+00:00"
+    "last_seen": "2027-01-01T14:44:27.529496+00:00"
   },
   {
     "url": "https://www.ipd.uw.edu/2025/10/delivering-protein-nanoparticle-vaccines-via-mrna/",
